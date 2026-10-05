@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Aplikasi ini tidak menampilkan iklan dan tidak menjual informasi Anda kepada pihak ketiga.</p>
 <p>Informasi pendapatan, pengurangan, dan lainnya yang Anda masukkan hanya diproses di perangkat dan tidak pernah dikirimkan ke server pengembang.</p>
 <h2>2. Informasi yang Kami Tangani</h2>
-<p>2-1.</p>
-<p>Informasi yang Anda masukkan • Pendapatan tahunan kepala rumah tangga dan pasangan (gaji/pendapatan bisnis) • Jumlah dan kategori usia tanggungan • Berbagai pengurangan pendapatan (biaya medis, premi asuransi sosial, bantuan timbal balik usaha kecil, dll.</p>
-<p>) • Klasifikasi kotamadya pajak daerah (fitur Premium) • Nama/catatan skenario yang disimpan 2-2.</p>
-<p><strong>iOS:</strong> Informasi yang dikumpulkan secara otomatis • Tanggal instalasi pertama/jumlah peluncuran aplikasi (untuk memahami penggunaan fitur, hanya di perangkat) • Status pembelian langganan (ditentukan oleh Apple StoreKit) 2-3.</p>
-<p>Informasi yang tidak dikumpulkan • Informasi identitas pribadi seperti nama, alamat, nomor telepon, alamat email • Data lokasi GPS • Kontak/buku alamat • Pengenal iklan (IDFA) • Data biometrik • Riwayat penjelajahan / penggunaan aplikasi lain • Data yang disinkronkan ke cloud (aplikasi ini tidak melakukan transmisi server apa pun)</p>
+<p><strong>2-1. Informasi yang Anda masukkan</strong></p>
+<ul>
+<li>Penghasilan tahunan Anda dan pasangan</li>
+<li>Jumlah dan kelompok usia tanggungan</li>
+<li>Catatan gaji bulanan, upah per jam, dan jam kerja</li>
+<li>Nama dan kondisi skenario yang disimpan</li>
+</ul>
+<p><strong>2-2. Informasi yang ditangani otomatis di perangkat</strong></p>
+<ul>
+<li><strong>iOS:</strong> Apakah Anda telah membeli Pro (ditentukan oleh Apple StoreKit)</li>
+<li><strong>iOS:</strong> Diagnostik error dan performa yang dikumpulkan Apple MetricKit di perangkat (tetap di perangkat kecuali Anda mengekspornya)</li>
+</ul>
+<p><strong>2-3. Informasi yang tidak kami kumpulkan</strong></p>
+<ul>
+<li>Nama, alamat, nomor telepon, email, atau informasi identitas lain</li>
+<li>Lokasi</li>
+<li>Kontak</li>
+<li>ID iklan (IDFA)</li>
+<li>Riwayat penjelajahan atau penggunaan aplikasi lain</li>
+</ul>
 <h2>3. Tujuan Penggunaan Informasi</h2>
-<p>Informasi yang ditangani hanya digunakan untuk tujuan berikut.</p>
-<p><strong>iOS:</strong> • Menghitung dan menyajikan pajak penghasilan, pajak daerah, dan premi asuransi sosial berdasarkan sistem 2026, dan menampilkan gaji bersih • Perbandingan dan penyimpanan skenario berbasis rumah tangga • Notifikasi lokal saat mendekati &quot;ambang batas pendapatan&quot; • Menentukan penerapan langganan (melalui StoreKit)</p>
+<p>Informasi hanya digunakan untuk tujuan berikut.</p>
+<ul>
+<li>Menghitung pajak penghasilan, pajak penduduk, dan asuransi sosial, serta menampilkan penghasilan bersih</li>
+<li>Memperkirakan akhir tahun dari catatan bulanan, serta membandingkan dan menyimpan skenario</li>
+<li>Notifikasi lokal menjelang ambang dan widget layar utama</li>
+<li><strong>iOS:</strong> Menentukan apakah Pro terbuka (melalui StoreKit)</li>
+</ul>
 <h2>4. Di Mana Data Disimpan</h2>
 <p>Data Anda disimpan di lokasi berikut.</p>
 <p>• Hanya di perangkat Anda: nilai yang dimasukkan dan skenario yang disimpan disimpan di UserDefaults dan FileManager (penyimpanan lokal di perangkat).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>PrivacyInfo.</p>
 <p>xcprivacy aplikasi ini menyatakan tidak ada pelacakan (NSPrivacyTracking), dan tidak melakukan pelacakan pihak ketiga apa pun.</p>
 <h2>5. Layanan Pihak Ketiga</h2>
-<p>Layanan pihak ketiga yang digunakan oleh aplikasi ini adalah sebagai berikut.</p>
-<p>Semuanya adalah layanan yang disediakan oleh Apple Inc.</p>
-<p><strong>iOS:</strong> Layanan | Penyedia | Tujuan / StoreKit / App Store | Apple Inc.</p>
-<p>| Pemrosesan pembelian langganan / UserNotifications | Apple Inc.</p>
-<p>| Notifikasi lokal saat mendekati &quot;ambang batas&quot; (pemrosesan di perangkat) Aplikasi ini menyediakan tautan ke halaman sistem eksternal (Badan Pajak Nasional, Layanan Pensiun Jepang, dll.</p>
-<p>), tetapi perilaku di situs tertaut tersebut diatur oleh kebijakan privasi masing-masing situs.</p>
-<p>Silakan merujuk ke apple.</p>
-<p>com/jp/legal/privacy untuk kebijakan privasi Apple.</p>
+<p><strong>iOS:</strong> Aplikasi ini memakai layanan pihak ketiga berikut, semuanya disediakan Apple Inc.</p>
+<table>
+<thead><tr><th>Layanan</th><th>Penyedia</th><th>Tujuan</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Membeli dan memulihkan Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Notifikasi lokal menjelang ambang (di perangkat)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget layar utama (di perangkat)</td></tr>
+</tbody>
+</table>
+<p>Aplikasi menautkan ke halaman resmi (Badan Pajak Nasional, Layanan Pensiun Jepang, dan lainnya); penanganan di situs tersebut mengikuti kebijakan privasi masing-masing. Kebijakan privasi Apple ada di apple.com/legal/privacy.</p>
 <h2>6. Periode Retensi Data</h2>
 <p><strong>iOS:</strong> Nilai yang dimasukkan dan skenario yang disimpan disimpan di perangkat hingga aplikasi ini dihapus dari perangkat Anda. Menghapus aplikasi akan menghapus semua data lokal (kecuali jika disertakan dalam cadangan iCloud).</p>
 <h2>7. Hak Anda</h2>

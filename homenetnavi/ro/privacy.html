@@ -564,14 +564,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>terților.</p>
 <p>Informațiile despre venit, deduceri și alte informații pe care le introduceți sunt procesate doar pe dispozitiv și nu sunt niciodată transmise către serverul dezvoltatorului.</p>
 <h2>2. Informații pe care le gestionăm</h2>
-<p>2-1.</p>
-<p>Informații pe care le introduceți • Venitul anual al capului gospodăriei și al soțului/soției (salariu/venit din afaceri) • Numărul și categoria de vârstă a persoanelor aflate în întreținere • Diverse deduceri de venit (cheltuieli medicale, contribuții de asigurări sociale, ajutor reciproc pentru întreprinderi mici, etc.</p>
-<p>) • Clasificarea municipală pentru impozitul local (funcție Premium) • Nume/note ale scenariilor salvate 2-2.</p>
-<p><strong>iOS:</strong> Informații colectate automat • Data primei instalări/numărul de lansări ale aplicației (pentru a înțelege utilizarea funcțiilor, doar pe dispozitiv) • Starea achiziției abonamentului (determinată de Apple StoreKit) 2-3.</p>
-<p>Informații care nu sunt colectate • Informații de identificare personală precum nume, adresă, număr de telefon, adresă de e-mail • Date de localizare GPS • Contacte/agendă • Identificator publicitar (IDFA) • Date biometrice • Istoricul de navigare / utilizarea altor aplicații • Date sincronizate în cloud (această aplicație nu efectuează nicio transmisie către server)</p>
+<p><strong>2-1. Informații pe care le introduceți</strong></p>
+<ul>
+<li>Venitul anual al dvs. și al partenerului</li>
+<li>Numărul și grupa de vârstă a persoanelor în întreținere</li>
+<li>Înregistrări ale salariului lunar, tariful orar și orele lucrate</li>
+<li>Numele și condițiile scenariilor salvate</li>
+</ul>
+<p><strong>2-2. Informații tratate automat pe dispozitiv</strong></p>
+<ul>
+<li><strong>iOS:</strong> Dacă ați cumpărat Pro (stabilit de Apple StoreKit)</li>
+<li><strong>iOS:</strong> Diagnostice de blocare și performanță agregate pe dispozitiv de Apple MetricKit (rămân pe dispozitiv dacă nu le exportați)</li>
+</ul>
+<p><strong>2-3. Informații pe care nu le colectăm</strong></p>
+<ul>
+<li>Nume, adresă, telefon, e-mail sau alte date de identificare</li>
+<li>Localizare</li>
+<li>Contacte</li>
+<li>Identificator de publicitate (IDFA)</li>
+<li>Istoric de navigare sau utilizarea altor aplicații</li>
+</ul>
 <h2>3. Scopul utilizării informațiilor</h2>
-<p>Informațiile gestionate sunt utilizate doar în următoarele scopuri.</p>
-<p><strong>iOS:</strong> • Calcularea și prezentarea impozitului pe venit, impozitului local și contribuțiilor de asigurări sociale pe baza sistemului pentru 2026, și afișarea salariului net • Comparare și salvare de scenarii pe bază de gospodărie • Notificări locale la apropierea de un &quot;prag de venit&quot; • Determinarea aplicării abonamentului (prin StoreKit)</p>
+<p>Informațiile sunt folosite doar în următoarele scopuri.</p>
+<ul>
+<li>Calcularea impozitului pe venit, a impozitului local și a asigurărilor sociale și afișarea venitului net</li>
+<li>Estimarea finalului de an din înregistrările lunare, compararea și salvarea scenariilor</li>
+<li>Alerte locale înainte de un prag și widgetul de pe ecranul principal</li>
+<li><strong>iOS:</strong> Stabilirea dacă Pro este deblocat (prin StoreKit)</li>
+</ul>
 <h2>4. Unde sunt stocate datele</h2>
 <p>Datele dvs.</p>
 <p>sunt stocate în următoarele locații.</p>
@@ -585,14 +605,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Fișierul PrivacyInfo.</p>
 <p>xcprivacy al acestei aplicații declară absența urmăririi (NSPrivacyTracking), și nu efectuează nicio urmărire de la terți.</p>
 <h2>5. Servicii terțe</h2>
-<p>Serviciile terțe utilizate de această aplicație sunt următoarele.</p>
-<p>Toate sunt servicii furnizate de Apple Inc.</p>
-<p><strong>iOS:</strong> Serviciu | Furnizor | Scop / StoreKit / App Store | Apple Inc.</p>
-<p>| Procesarea achiziției abonamentului / UserNotifications | Apple Inc.</p>
-<p>| Notificări locale la apropierea de un &quot;prag&quot; (procesare pe dispozitiv) Această aplicație oferă linkuri către pagini de sistem externe (Agenția Națională Fiscală, Serviciul de Pensii din Japonia, etc.</p>
-<p>), dar comportamentul de pe aceste site-uri legate este guvernat de propria politică de confidențialitate a fiecărui site.</p>
-<p>Vă rugăm să consultați apple.</p>
-<p>com/jp/legal/privacy pentru politica de confidențialitate a Apple.</p>
+<p><strong>iOS:</strong> Aplicația folosește următoarele servicii terțe, toate furnizate de Apple Inc.</p>
+<table>
+<thead><tr><th>Serviciu</th><th>Furnizor</th><th>Scop</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Achiziția și restaurarea Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Alerte locale înainte de un prag (pe dispozitiv)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget pe ecranul principal (pe dispozitiv)</td></tr>
+</tbody>
+</table>
+<p>Aplicația trimite la pagini oficiale (Agenția Națională de Impozite, Serviciul de Pensii al Japoniei etc.); pe acestea se aplică propriile politici de confidențialitate. Politica de confidențialitate Apple este la apple.com/legal/privacy.</p>
 <h2>6. Perioada de păstrare a datelor</h2>
 <p><strong>iOS:</strong> Valorile introduse și scenariile salvate sunt păstrate pe dispozitiv până când această aplicație este ștearsă de pe dispozitivul dvs. Ștergerea aplicației șterge toate datele locale (cu excepția cazului în care sunt incluse într-o copie de rezervă iCloud).</p>
 <h2>7. Drepturile dvs.</h2>

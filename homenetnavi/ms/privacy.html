@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Aplikasi ini tidak memaparkan sebarang iklan dan tidak menjual maklumat anda kepada pihak ketiga.</p>
 <p>Maklumat pendapatan, potongan, dan lain-lain yang anda masukkan diproses hanya pada peranti dan tidak pernah dihantar ke pelayan pemaju.</p>
 <h2>2. Maklumat yang Kami Kendalikan</h2>
-<p>2-1.</p>
-<p>Maklumat yang anda masukkan • Pendapatan tahunan ketua isi rumah dan pasangan (gaji/pendapatan perniagaan) • Bilangan dan kategori umur tanggungan • Pelbagai potongan pendapatan (perbelanjaan perubatan, premium insurans sosial, bantuan bersama perniagaan kecil, dll.</p>
-<p>) • Klasifikasi perbandaran cukai perbandaran (ciri Premium) • Nama/nota senario yang disimpan 2-2.</p>
-<p><strong>iOS:</strong> Maklumat yang dikumpul secara automatik • Tarikh pemasangan pertama/bilangan pelancaran aplikasi (untuk memahami penggunaan ciri, hanya pada peranti) • Status pembelian langganan (ditentukan oleh Apple StoreKit) 2-3.</p>
-<p>Maklumat yang tidak dikumpul • Maklumat yang boleh dikenal pasti secara peribadi seperti nama, alamat, nombor telefon, alamat e-mel • Data lokasi GPS • Kenalan/buku alamat • Pengecam pengiklanan (IDFA) • Data biometrik • Sejarah pelayaran / penggunaan aplikasi lain • Data disegerakkan ke awan (aplikasi ini tidak melakukan sebarang penghantaran pelayan)</p>
+<p><strong>2-1. Maklumat yang anda masukkan</strong></p>
+<ul>
+<li>Pendapatan tahunan anda dan pasangan</li>
+<li>Bilangan dan kumpulan umur tanggungan</li>
+<li>Rekod gaji bulanan, kadar sejam dan waktu bekerja</li>
+<li>Nama dan syarat senario yang disimpan</li>
+</ul>
+<p><strong>2-2. Maklumat yang dikendalikan secara automatik pada peranti</strong></p>
+<ul>
+<li><strong>iOS:</strong> Sama ada anda telah membeli Pro (ditentukan oleh Apple StoreKit)</li>
+<li><strong>iOS:</strong> Diagnostik ranap dan prestasi yang dihimpunkan Apple MetricKit pada peranti (kekal pada peranti melainkan anda mengeksportnya)</li>
+</ul>
+<p><strong>2-3. Maklumat yang tidak kami kumpul</strong></p>
+<ul>
+<li>Nama, alamat, nombor telefon, e-mel atau maklumat pengenalan lain</li>
+<li>Lokasi</li>
+<li>Kenalan</li>
+<li>Pengecam pengiklanan (IDFA)</li>
+<li>Sejarah penyemakan imbas atau penggunaan apl lain</li>
+</ul>
 <h2>3. Tujuan Penggunaan Maklumat</h2>
-<p>Maklumat yang dikendalikan digunakan hanya untuk tujuan berikut.</p>
-<p><strong>iOS:</strong> • Mengira dan membentangkan cukai pendapatan, cukai perbandaran, dan premium insurans sosial berdasarkan sistem 2026, dan memaparkan gaji bersih • Perbandingan dan penyimpanan senario berasaskan isi rumah • Pemberitahuan tempatan apabila menghampiri &quot;ambang pendapatan&quot; • Penentuan penggunaan langganan (melalui StoreKit)</p>
+<p>Maklumat hanya digunakan untuk tujuan berikut.</p>
+<ul>
+<li>Mengira cukai pendapatan, cukai pemastautin dan insurans sosial serta menunjukkan pendapatan bersih</li>
+<li>Mengunjur akhir tahun daripada rekod bulanan serta membanding dan menyimpan senario</li>
+<li>Amaran setempat sebelum ambang dan widget skrin utama</li>
+<li><strong>iOS:</strong> Menentukan sama ada Pro dibuka (melalui StoreKit)</li>
+</ul>
 <h2>4. Di Mana Data Disimpan</h2>
 <p>Data anda disimpan di lokasi berikut.</p>
 <p>• Hanya pada peranti anda: nilai yang dimasukkan dan senario yang disimpan disimpan dalam UserDefaults dan FileManager (storan tempatan pada peranti).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>PrivacyInfo.</p>
 <p>xcprivacy aplikasi ini mengisytiharkan tiada penjejakan (NSPrivacyTracking), dan ia tidak melakukan sebarang penjejakan pihak ketiga.</p>
 <h2>5. Perkhidmatan Pihak Ketiga</h2>
-<p>Perkhidmatan pihak ketiga yang digunakan oleh aplikasi ini adalah seperti berikut.</p>
-<p>Semuanya adalah perkhidmatan yang disediakan oleh Apple Inc.</p>
-<p><strong>iOS:</strong> Perkhidmatan | Penyedia | Tujuan / StoreKit / App Store | Apple Inc.</p>
-<p>| Pemprosesan pembelian langganan / UserNotifications | Apple Inc.</p>
-<p>| Pemberitahuan tempatan apabila menghampiri &quot;ambang&quot; (pemprosesan pada peranti) Aplikasi ini menyediakan pautan ke halaman sistem luaran (Agensi Cukai Kebangsaan, Perkhidmatan Pencen Jepun, dll.</p>
-<p>), tetapi tingkah laku di laman yang dipautkan tersebut tertakluk kepada dasar privasi laman masing-masing.</p>
-<p>Sila rujuk apple.</p>
-<p>com/jp/legal/privacy untuk dasar privasi Apple.</p>
+<p><strong>iOS:</strong> Apl ini menggunakan perkhidmatan pihak ketiga berikut, semuanya disediakan oleh Apple Inc.</p>
+<table>
+<thead><tr><th>Perkhidmatan</th><th>Pembekal</th><th>Tujuan</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Membeli dan memulihkan Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Amaran setempat sebelum ambang (pada peranti)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget skrin utama (pada peranti)</td></tr>
+</tbody>
+</table>
+<p>Apl memaut ke halaman rasmi (Agensi Cukai Kebangsaan, Perkhidmatan Pencen Jepun dan lain-lain); pengendalian di laman tersebut tertakluk kepada dasar privasi masing-masing. Dasar privasi Apple ada di apple.com/legal/privacy.</p>
 <h2>6. Tempoh Simpanan Data</h2>
 <p><strong>iOS:</strong> Nilai yang dimasukkan dan senario yang disimpan dikekalkan pada peranti sehingga aplikasi ini dipadamkan daripada peranti anda. Memadam aplikasi memadamkan semua data tempatan (kecuali apabila disertakan dalam sandaran iCloud).</p>
 <h2>7. Hak Anda</h2>

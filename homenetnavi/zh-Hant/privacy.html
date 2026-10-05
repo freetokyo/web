@@ -560,12 +560,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <h2>1. 引言</h2>
 <p>HomeNet Navi(以下簡稱「本應用程式」)是一款支援 2026 年制度的 iOS「收入門檻」模擬應用程式。本隱私政策說明使用本應用程式時處理的資訊類型、使用目的、儲存方式以及您的權利。本應用程式不顯示廣告,也不會將您的資訊出售給第三方。您輸入的收入、扣除等資訊僅在裝置端處理,絕不會傳輸到開發者的伺服器。</p>
 <h2>2. 我們處理的資訊</h2>
-<p>2-1.</p>
-<p>您輸入的資訊 • 戶主及配偶的年收入(薪資/營業收入) • 扶養家屬的人數及年齡 • 各種所得扣除(醫療費、社會保險費、小規模企業共濟等) • 地方稅的城市分類(高級功能) • 已儲存方案的名稱/備註 2-2.</p>
-<p><strong>iOS:</strong> 自動收集的資訊 • 首次安裝日期/應用程式啟動次數(用於了解功能使用情況,僅限裝置端) • 訂閱購買狀態(由 Apple StoreKit 判定) 2-3.</p>
-<p>不會收集的資訊 • 姓名、地址、電話號碼、電子郵件地址等個人身份資訊 • GPS 位置資料 • 通訊錄/地址簿 • 廣告識別碼(IDFA) • 生物識別資料 • 瀏覽歷史/其他應用程式使用歷史 • 同步到雲端的資料(本應用程式不進行任何伺服器傳輸)</p>
+<p><strong>2-1. 您輸入的資訊</strong></p>
+<ul>
+<li>您與配偶的年收入</li>
+<li>扶養親屬的人數與年齡層</li>
+<li>每月薪資紀錄、時薪與工時</li>
+<li>已儲存方案的名稱與條件</li>
+</ul>
+<p><strong>2-2. 在裝置上自動處理的資訊</strong></p>
+<ul>
+<li><strong>iOS:</strong> 是否已購買 Pro（由 Apple StoreKit 判斷）</li>
+<li><strong>iOS:</strong> Apple MetricKit 在裝置上彙整的當機與效能診斷資料（保存在裝置上，僅在您匯出時才會離開裝置）</li>
+</ul>
+<p><strong>2-3. 不蒐集的資訊</strong></p>
+<ul>
+<li>姓名、地址、電話號碼、電子郵件等可識別個人的資訊</li>
+<li>位置資訊</li>
+<li>聯絡人</li>
+<li>廣告識別碼（IDFA）</li>
+<li>瀏覽紀錄或其他 App 的使用情形</li>
+</ul>
 <h2>3. 資訊的使用目的</h2>
-<p><strong>iOS:</strong> 所處理的資訊僅用於以下目的。 • 基於 2026 年制度計算並顯示所得稅、地方稅及社會保險費,以及顯示實領工資 • 按家庭進行方案的比較與儲存 • 接近「收入門檻」時發出本地通知 • 判定訂閱的適用情況(透過 StoreKit)</p>
+<p>所處理的資訊僅用於以下目的。</p>
+<ul>
+<li>計算所得稅、住民稅與社會保險費並顯示實拿收入</li>
+<li>依每月紀錄預估年底結果，比較並儲存方案</li>
+<li>接近門檻時的本機通知與主畫面小工具</li>
+<li><strong>iOS:</strong> 判斷是否解鎖 Pro（透過 StoreKit）</li>
+</ul>
 <h2>4. 資料儲存位置</h2>
 <p>您的資料儲存在以下位置。</p>
 <p>• 僅限您的裝置:輸入的值和已儲存的方案儲存在 UserDefaults 和 FileManager(裝置本機儲存)中。</p>
@@ -577,7 +599,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>本應用程式的 PrivacyInfo.</p>
 <p>xcprivacy 檔案聲明不進行追蹤(NSPrivacyTracking),也不進行任何第三方追蹤。</p>
 <h2>5. 第三方服務</h2>
-<p><strong>iOS:</strong> 本應用程式使用的第三方服務如下。均為 Apple Inc. 提供的服務。 服務 | 提供商 | 用途 StoreKit / App Store | Apple Inc. | 處理訂閱購買 UserNotifications | Apple Inc. | 接近「門檻」時的本地通知(裝置端處理) 本應用程式提供指向外部制度網站(國稅廳、日本年金機構等)的連結,但這些連結網站上的行為遵循各自網站獨立的隱私政策。有關 Apple 的隱私政策,請參閱 apple.com/jp/legal/privacy。</p>
+<p><strong>iOS:</strong> 本 App 使用以下第三方服務，皆由 Apple Inc. 提供。</p>
+<table>
+<thead><tr><th>服務</th><th>提供者</th><th>用途</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>購買與回復 Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>接近門檻時的本機通知（裝置端處理）</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>主畫面小工具（裝置端處理）</td></tr>
+</tbody>
+</table>
+<p>本 App 提供連往官方制度頁面（日本國稅廳、日本年金機構等）的連結，連結網站上的處理依各網站的隱私權政策。Apple 的隱私權政策請參閱 apple.com/legal/privacy。</p>
 <h2>6. 資料保留期限</h2>
 <p><strong>iOS:</strong> 輸入的值和已儲存的方案會在裝置上保留,直至本應用程式從您的裝置中被刪除。刪除應用程式會刪除所有本機資料(除非包含在 iCloud 備份中)。</p>
 <h2>7. 您的權利</h2>

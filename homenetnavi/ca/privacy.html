@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Aquesta app no mostra publicitat i no ven la teva informació a tercers.</p>
 <p>La informació sobre ingressos, deduccions i altres que introdueixis es processa només al dispositiu i mai es transmet al servidor del desenvolupador.</p>
 <h2>2. Informació que gestionem</h2>
-<p>2-1.</p>
-<p>Informació que introdueixes • Ingrés anual del cap de família i del cònjuge (salari/ingressos empresarials) • Nombre i categoria d&#x27;edat dels dependents • Diverses deduccions d&#x27;ingressos (despeses mèdiques, cotitzacions a la seguretat social, mutualitat de petites empreses, etc.</p>
-<p>) • Classificació del municipi de l&#x27;impost de residents (funció Premium) • Noms/notes dels escenaris desats 2-2.</p>
-<p><strong>iOS:</strong> Informació recopilada automàticament • Data de la primera instal·lació/nombre d&#x27;inicis de l&#x27;app (per entendre l&#x27;ús de funcions, només al dispositiu) • Estat de compra de subscripció (determinat per Apple StoreKit) 2-3.</p>
-<p>Informació no recopilada • Informació personalment identificable com nom, adreça, telèfon, adreça de correu electrònic • Dades de localització GPS • Contactes/llibreta d&#x27;adreces • Identificador publicitari (IDFA) • Dades biomètriques • Historial de navegació / ús d&#x27;altres apps • Dades sincronitzades al núvol (aquesta app no realitza cap transmissió al servidor)</p>
+<p><strong>2-1. Informació que introduïu</strong></p>
+<ul>
+<li>Ingressos anuals vostres i del cònjuge</li>
+<li>Nombre i franja d&#x27;edat dels dependents</li>
+<li>Registres del sou mensual, preu per hora i hores treballades</li>
+<li>Noms i condicions dels escenaris desats</li>
+</ul>
+<p><strong>2-2. Informació tractada automàticament al dispositiu</strong></p>
+<ul>
+<li><strong>iOS:</strong> Si heu comprat Pro (ho determina Apple StoreKit)</li>
+<li><strong>iOS:</strong> Diagnòstics de bloquejos i rendiment que Apple MetricKit agrega al dispositiu (es queden al dispositiu tret que els exporteu)</li>
+</ul>
+<p><strong>2-3. Informació que no recollim</strong></p>
+<ul>
+<li>Nom, adreça, telèfon, correu electrònic o altres dades identificatives</li>
+<li>Ubicació</li>
+<li>Contactes</li>
+<li>Identificador publicitari (IDFA)</li>
+<li>Historial de navegació o ús d&#x27;altres apps</li>
+</ul>
 <h2>3. Finalitat de l&#x27;ús de la informació</h2>
-<p>La informació gestionada s&#x27;utilitza només per als següents propòsits.</p>
-<p><strong>iOS:</strong> • Calcular i presentar l&#x27;impost sobre la renda, l&#x27;impost de residents i les cotitzacions a la seguretat social basats en el sistema 2026, i mostrar el salari net • Comparació i desament d&#x27;escenaris basats en la llar • Notificacions locals en apropar-se a un &quot;llindar d&#x27;ingressos&quot; • Determinació de l&#x27;aplicació de la subscripció (via StoreKit)</p>
+<p>La informació només es fa servir per a les finalitats següents.</p>
+<ul>
+<li>Calcular l&#x27;impost sobre la renda, el de residència i la seguretat social, i mostrar els ingressos nets</li>
+<li>Preveure el final de l&#x27;any a partir dels registres mensuals, i comparar i desar escenaris</li>
+<li>Alertes locals a prop d&#x27;un llindar i el widget de la pantalla d&#x27;inici</li>
+<li><strong>iOS:</strong> Determinar si Pro està desbloquejat (mitjançant StoreKit)</li>
+</ul>
 <h2>4. On s&#x27;emmagatzemen les dades</h2>
 <p>Les teves dades s&#x27;emmagatzemen a les següents ubicacions.</p>
 <p>• Només al teu dispositiu: els valors introduïts i els escenaris desats s&#x27;emmagatzemen a UserDefaults i FileManager (emmagatzematge local al dispositiu).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>El PrivacyInfo.</p>
 <p>xcprivacy d&#x27;aquesta app declara que no hi ha seguiment (NSPrivacyTracking), i no realitza cap seguiment de tercers.</p>
 <h2>5. Serveis de tercers</h2>
-<p>Els serveis de tercers utilitzats per aquesta app són els següents.</p>
-<p>Tots són serveis proporcionats per Apple Inc.</p>
-<p><strong>iOS:</strong> Servei | Proveïdor | Finalitat / StoreKit / App Store | Apple Inc.</p>
-<p>| Processament de compra de subscripció / UserNotifications | Apple Inc.</p>
-<p>| Notificacions locals en apropar-se a un &quot;llindar&quot; (processament al dispositiu) Aquesta app proporciona enllaços a pàgines de sistemes externs (Agència Tributària Nacional, Servei de Pensions del Japó, etc.</p>
-<p>), però el comportament en aquests llocs enllaçats es regeix per la política de privadesa pròpia de cada lloc.</p>
-<p>Consulta apple.</p>
-<p>com/jp/legal/privacy per a la política de privadesa d&#x27;Apple.</p>
+<p><strong>iOS:</strong> Aquesta app fa servir els serveis de tercers següents, tots d&#x27;Apple Inc.</p>
+<table>
+<thead><tr><th>Servei</th><th>Proveïdor</th><th>Finalitat</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Compra i restauració de Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Alertes locals a prop d&#x27;un llindar (al dispositiu)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget de la pantalla d&#x27;inici (al dispositiu)</td></tr>
+</tbody>
+</table>
+<p>L&#x27;app enllaça amb pàgines oficials (Agència Tributària Nacional, Servei de Pensions del Japó, etc.); el que hi passi es regeix per les seves pròpies polítiques de privadesa. La política de privadesa d&#x27;Apple és a apple.com/legal/privacy.</p>
 <h2>6. Període de retenció de dades</h2>
 <p><strong>iOS:</strong> Els valors introduïts i els escenaris desats es mantenen al dispositiu fins que s&#x27;elimini aquesta app del teu dispositiu. Eliminar l&#x27;app elimina totes les dades locals (excepte quan s&#x27;incloguin en una còpia de seguretat d&#x27;iCloud).</p>
 <h2>7. Els teus drets</h2>

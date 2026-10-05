@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Ez az alkalmazás nem jelenít meg reklámokat, és nem adja el az Ön adatait harmadik feleknek.</p>
 <p>Az Ön által megadott jövedelem-, levonás- és egyéb információk csak az eszközön kerülnek feldolgozásra, és soha nem kerülnek továbbításra a fejlesztő szerverére.</p>
 <h2>2. Az általunk kezelt információk</h2>
-<p>2-1.</p>
-<p>Az Ön által megadott információk • A háztartásfő és a házastárs éves jövedelme (fizetés/üzleti jövedelem) • Az eltartottak száma és korkategóriája • Különböző jövedelemlevonások (orvosi költségek, társadalombiztosítási járulékok, kisvállalkozói kölcsönös segítségnyújtás stb.</p>
-<p>) • Helyi adó önkormányzati besorolása (Premium funkció) • Mentett forgatókönyvek nevei/jegyzetei 2-2.</p>
-<p><strong>iOS:</strong> Automatikusan gyűjtött információk • Az első telepítés dátuma/az alkalmazás indításainak száma (a funkcióhasználat megértéséhez, csak az eszközön) • Előfizetés-vásárlási állapot (az Apple StoreKit határozza meg) 2-3.</p>
-<p>Nem gyűjtött információk • Személyazonosításra alkalmas információk, mint például név, cím, telefonszám, e-mail cím • GPS helyadatok • Kapcsolatok/címjegyzék • Hirdetési azonosító (IDFA) • Biometrikus adatok • Böngészési előzmények / más alkalmazások használata • Felhőben szinkronizált adatok (ez az alkalmazás nem végez semmilyen szerverátvitelt)</p>
+<p><strong>2-1. Az Ön által megadott adatok</strong></p>
+<ul>
+<li>Az Ön és partnere éves jövedelme</li>
+<li>Az eltartottak száma és korcsoportja</li>
+<li>Havi bérek, órabér és munkaórák</li>
+<li>Mentett forgatókönyvek neve és feltételei</li>
+</ul>
+<p><strong>2-2. Az eszközön automatikusan kezelt adatok</strong></p>
+<ul>
+<li><strong>iOS:</strong> Megvásárolta-e a Prót (az Apple StoreKit állapítja meg)</li>
+<li><strong>iOS:</strong> Az Apple MetricKit által az eszközön összesített összeomlási és teljesítményadatok (az eszközön maradnak, hacsak nem exportálja őket)</li>
+</ul>
+<p><strong>2-3. Adatok, amelyeket nem gyűjtünk</strong></p>
+<ul>
+<li>Név, cím, telefonszám, e-mail vagy egyéb azonosító adat</li>
+<li>Helyadatok</li>
+<li>Névjegyek</li>
+<li>Hirdetési azonosító (IDFA)</li>
+<li>Böngészési előzmények vagy más appok használata</li>
+</ul>
 <h2>3. Az információk felhasználásának célja</h2>
-<p>A kezelt információkat kizárólag a következő célokra használjuk fel.</p>
-<p><strong>iOS:</strong> • Jövedelemadó, helyi adó és társadalombiztosítási járulékok kiszámítása és bemutatása a 2026-os rendszer alapján, valamint a nettó fizetés megjelenítése • Háztartás alapú forgatókönyv-összehasonlítás és -mentés • Helyi értesítések egy &quot;jövedelemhatár&quot; megközelítésekor • Az előfizetés alkalmazásának meghatározása (StoreKiten keresztül)</p>
+<p>Az adatokat csak a következő célokra használjuk.</p>
+<ul>
+<li>A jövedelemadó, a helyi adó és a társadalombiztosítás kiszámítása és a nettó jövedelem megjelenítése</li>
+<li>Év végi előrejelzés a havi adatokból, forgatókönyvek összevetése és mentése</li>
+<li>Helyi értesítések határ előtt és a kezdőképernyő-widget</li>
+<li><strong>iOS:</strong> Annak megállapítása, hogy a Pro fel van-e oldva (StoreKiten keresztül)</li>
+</ul>
 <h2>4. Hol tárolódnak az adatok</h2>
 <p>Az Ön adatai a következő helyeken tárolódnak.</p>
 <p>• Csak az Ön eszközén: a megadott értékek és mentett forgatókönyvek a UserDefaults és a FileManager (eszközön lévő helyi tárhely) formájában tárolódnak.</p>
@@ -582,15 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Ennek az alkalmazásnak a PrivacyInfo.</p>
 <p>xcprivacy fájlja nem jelent be nyomon követést (NSPrivacyTracking), és nem végez semmilyen harmadik féltől származó nyomon követést.</p>
 <h2>5. Harmadik féltől származó szolgáltatások</h2>
-<p>Az ezen alkalmazás által használt harmadik féltől származó szolgáltatások a következők.</p>
-<p>Mindegyik az Apple Inc.</p>
-<p>által nyújtott szolgáltatás.</p>
-<p><strong>iOS:</strong> Szolgáltatás | Szolgáltató | Cél / StoreKit / App Store | Apple Inc.</p>
-<p>| Előfizetés-vásárlás feldolgozása / UserNotifications | Apple Inc.</p>
-<p>| Helyi értesítések egy &quot;határ&quot; megközelítésekor (eszközön történő feldolgozás) Ez az alkalmazás linkeket biztosít külső rendszeroldalakhoz (Nemzeti Adóhivatal, Japán Nyugdíjszolgálat stb.</p>
-<p>), de az ezeken a linkelt oldalakon tanúsított viselkedést az egyes oldalak saját adatvédelmi szabályzata szabályozza.</p>
-<p>Az Apple adatvédelmi szabályzatáért kérjük, tekintse meg az apple.</p>
-<p>com/jp/legal/privacy oldalt.</p>
+<p><strong>iOS:</strong> Az app a következő külső szolgáltatásokat használja, mindegyiket az Apple Inc. biztosítja.</p>
+<table>
+<thead><tr><th>Szolgáltatás</th><th>Szolgáltató</th><th>Cél</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>A Pro megvásárlása és visszaállítása</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Helyi értesítések határ előtt (az eszközön)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Kezdőképernyő-widget (az eszközön)</td></tr>
+</tbody>
+</table>
+<p>Az app hivatalos oldalakra hivatkozik (Nemzeti Adóhivatal, Japán Nyugdíjszolgálat stb.); azokon a saját adatvédelmi szabályzatuk érvényes. Az Apple adatvédelmi szabályzata: apple.com/legal/privacy.</p>
 <h2>6. Adatmegőrzési időszak</h2>
 <p><strong>iOS:</strong> A megadott értékek és mentett forgatókönyvek az eszközön maradnak, amíg ezt az alkalmazást törlik az eszközéről. Az alkalmazás törlése törli az összes helyi adatot (kivéve, ha az iCloud biztonsági mentésben szerepel).</p>
 <h2>7. Az Ön jogai</h2>

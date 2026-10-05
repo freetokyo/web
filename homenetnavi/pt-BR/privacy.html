@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Este app não exibe anúncios e não vende suas informações a terceiros.</p>
 <p>As informações de renda, deduções e outras que você insere são processadas apenas no dispositivo e nunca transmitidas ao servidor do desenvolvedor.</p>
 <h2>2. Informações que Tratamos</h2>
-<p>2-1.</p>
-<p>Informações que você insere • Renda anual do chefe de família e do cônjuge (salário/renda empresarial) • Número e faixa etária dos dependentes • Várias deduções de renda (despesas médicas, contribuições previdenciárias, ajuda mútua de pequenas empresas, etc.</p>
-<p>) • Classificação municipal do imposto municipal (recurso Premium) • Nomes/notas dos cenários salvos 2-2.</p>
-<p><strong>iOS:</strong> Informações coletadas automaticamente • Data da primeira instalação/número de inicializações do app (para entender o uso de recursos, apenas no dispositivo) • Status de compra da assinatura (determinado pelo Apple StoreKit) 2-3.</p>
-<p>Informações não coletadas • Informações de identificação pessoal, como nome, endereço, telefone, e-mail • Dados de localização GPS • Contatos/catálogo de endereços • Identificador de publicidade (IDFA) • Dados biométricos • Histórico de navegação / uso de outros apps • Dados sincronizados na nuvem (este app não realiza nenhuma transmissão ao servidor)</p>
+<p><strong>2-1. Informações que você insere</strong></p>
+<ul>
+<li>Renda anual sua e do cônjuge</li>
+<li>Número e faixa etária dos dependentes</li>
+<li>Registros de salário mensal, valor da hora e horas trabalhadas</li>
+<li>Nomes e condições dos cenários salvos</li>
+</ul>
+<p><strong>2-2. Informações tratadas automaticamente no aparelho</strong></p>
+<ul>
+<li><strong>iOS:</strong> Se você comprou o Pro (determinado pelo Apple StoreKit)</li>
+<li><strong>iOS:</strong> Diagnósticos de falhas e desempenho agregados no aparelho pelo Apple MetricKit (ficam no aparelho e só saem se você exportar)</li>
+</ul>
+<p><strong>2-3. Informações que não coletamos</strong></p>
+<ul>
+<li>Nome, endereço, telefone, e-mail ou outros dados de identificação</li>
+<li>Localização</li>
+<li>Contatos</li>
+<li>Identificador de publicidade (IDFA)</li>
+<li>Histórico de navegação ou uso de outros apps</li>
+</ul>
 <h2>3. Finalidade do Uso das Informações</h2>
-<p>As informações tratadas são usadas apenas para os seguintes fins.</p>
-<p><strong>iOS:</strong> • Cálculo e apresentação do imposto de renda, imposto municipal e contribuições previdenciárias com base no sistema de 2026, e exibição do salário líquido • Comparação e salvamento de cenários com base na família • Notificações locais ao se aproximar de um &quot;limiar de renda&quot; • Determinação da aplicação da assinatura (via StoreKit)</p>
+<p>As informações são usadas apenas para os fins a seguir.</p>
+<ul>
+<li>Calcular imposto de renda, imposto de residência e previdência, e mostrar a renda líquida</li>
+<li>Prever o fim do ano a partir dos registros mensais, e comparar e salvar cenários</li>
+<li>Alertas locais perto de um limite e o widget da tela inicial</li>
+<li><strong>iOS:</strong> Determinar se o Pro está liberado (via StoreKit)</li>
+</ul>
 <h2>4. Onde os Dados são Armazenados</h2>
 <p>Seus dados são armazenados nos seguintes locais.</p>
 <p>• Somente no seu dispositivo: valores inseridos e cenários salvos são armazenados em UserDefaults e FileManager (armazenamento local no dispositivo).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>O PrivacyInfo.</p>
 <p>xcprivacy deste app declara nenhum rastreamento (NSPrivacyTracking), e não realiza nenhum rastreamento de terceiros.</p>
 <h2>5. Serviços de Terceiros</h2>
-<p>Os serviços de terceiros usados por este app são os seguintes.</p>
-<p>Todos são serviços fornecidos pela Apple Inc.</p>
-<p><strong>iOS:</strong> Serviço | Fornecedor | Finalidade / StoreKit / App Store | Apple Inc.</p>
-<p>| Processamento de compra de assinatura / UserNotifications | Apple Inc.</p>
-<p>| Notificações locais ao se aproximar de um &quot;limiar&quot; (processamento no dispositivo) Este app fornece links para páginas de sistema externas (Agência Nacional de Impostos, Serviço de Pensões do Japão, etc.</p>
-<p>), mas o comportamento nesses sites vinculados é regido pela política de privacidade própria de cada site.</p>
-<p>Consulte apple.</p>
-<p>com/jp/legal/privacy para a política de privacidade da Apple.</p>
+<p><strong>iOS:</strong> Este app usa os seguintes serviços de terceiros, todos fornecidos pela Apple Inc.</p>
+<table>
+<thead><tr><th>Serviço</th><th>Fornecedor</th><th>Finalidade</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Compra e restauração do Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Alertas locais perto de um limite (no aparelho)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget da tela inicial (no aparelho)</td></tr>
+</tbody>
+</table>
+<p>O app leva a páginas oficiais (Agência Nacional de Impostos, Serviço de Previdência do Japão etc.); o que acontece nesses sites segue as políticas de privacidade deles. A política de privacidade da Apple está em apple.com/legal/privacy.</p>
 <h2>6. Período de Retenção de Dados</h2>
 <p><strong>iOS:</strong> Os valores inseridos e os cenários salvos são retidos no dispositivo até que este app seja excluído do seu dispositivo. Excluir o app exclui todos os dados locais (exceto quando incluído em um backup do iCloud).</p>
 <h2>7. Seus Direitos</h2>

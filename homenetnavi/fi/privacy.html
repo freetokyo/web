@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Tämä sovellus ei näytä mainoksia eikä myy tietojasi kolmansille osapuolille.</p>
 <p>Syöttämäsi tulo-, vähennys- ja muut tiedot käsitellään vain laitteella, eikä niitä koskaan lähetetä kehittäjän palvelimelle.</p>
 <h2>2. Käsittelemämme tiedot</h2>
-<p>2-1.</p>
-<p>Syöttämäsi tiedot • Talouden pään ja puolison vuositulot (palkka/yritystulo) • Huollettavien lukumäärä ja ikäluokka • Erilaiset tulovähennykset (sairauskulut, sosiaalivakuutusmaksut, pienyritysten keskinäinen apu jne.</p>
-<p>) • Kunnallisveron kuntaluokitus (Premium-ominaisuus) • Tallennettujen skenaarioiden nimet/muistiinpanot 2-2.</p>
-<p><strong>iOS:</strong> Automaattisesti kerätyt tiedot • Ensimmäinen asennuspäivä/sovelluksen käynnistysten määrä (ominaisuuksien käytön ymmärtämiseksi, vain laitteella) • Tilauksen ostotila (Apple StoreKit määrittää) 2-3.</p>
-<p>Tiedot, joita ei kerätä • Henkilökohtaisesti tunnistettavat tiedot, kuten nimi, osoite, puhelinnumero, sähköpostiosoite • GPS-sijaintitiedot • Yhteystiedot/osoitekirja • Mainostunniste (IDFA) • Biometriset tiedot • Selaushistoria / muiden sovellusten käyttö • Pilveen synkronoidut tiedot (tämä sovellus ei suorita mitään palvelinlähetystä)</p>
+<p><strong>2-1. Itse syöttämäsi tiedot</strong></p>
+<ul>
+<li>Sinun ja puolisosi vuositulot</li>
+<li>Huollettavien määrä ja ikäryhmä</li>
+<li>Kuukausipalkan kirjaukset, tuntipalkka ja työtunnit</li>
+<li>Tallennettujen skenaarioiden nimet ja ehdot</li>
+</ul>
+<p><strong>2-2. Laitteella automaattisesti käsiteltävät tiedot</strong></p>
+<ul>
+<li><strong>iOS:</strong> Oletko ostanut Pron (Apple StoreKit määrittää)</li>
+<li><strong>iOS:</strong> Apple MetricKitin laitteella kokoamat kaatumis- ja suorituskykytiedot (pysyvät laitteella, ellet vie niitä)</li>
+</ul>
+<p><strong>2-3. Tiedot, joita emme kerää</strong></p>
+<ul>
+<li>Nimi, osoite, puhelinnumero, sähköposti tai muut tunnistetiedot</li>
+<li>Sijainti</li>
+<li>Yhteystiedot</li>
+<li>Mainostunniste (IDFA)</li>
+<li>Selaushistoria tai muiden sovellusten käyttö</li>
+</ul>
 <h2>3. Tietojen käyttötarkoitus</h2>
-<p>Käsiteltyjä tietoja käytetään vain seuraaviin tarkoituksiin.</p>
-<p><strong>iOS:</strong> • Tuloveron, kunnallisveron ja sosiaalivakuutusmaksujen laskeminen ja esittäminen vuoden 2026 järjestelmän perusteella sekä nettopalkan näyttäminen • Talouspohjainen skenaarioiden vertailu ja tallennus • Paikalliset ilmoitukset lähestyttäessä &quot;tulorajaa&quot; • Tilauksen soveltamisen määrittäminen (StoreKitin kautta)</p>
+<p>Tietoja käytetään vain seuraaviin tarkoituksiin.</p>
+<ul>
+<li>Tuloveron, asukasveron ja sosiaalivakuutuksen laskeminen sekä nettotulojen näyttäminen</li>
+<li>Vuoden lopun ennustaminen kuukausikirjauksista sekä skenaarioiden vertailu ja tallennus</li>
+<li>Paikalliset ilmoitukset ennen rajaa ja kotinäytön widget</li>
+<li><strong>iOS:</strong> Sen määrittäminen, onko Pro avattu (StoreKitin kautta)</li>
+</ul>
 <h2>4. Missä tietoja säilytetään</h2>
 <p>Tietosi säilytetään seuraavissa paikoissa.</p>
 <p>• Vain laitteellasi: syötetyt arvot ja tallennetut skenaariot säilytetään UserDefaultsissa ja FileManagerissa (laitteen paikallinen tallennustila).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Tämän sovelluksen PrivacyInfo.</p>
 <p>xcprivacy ilmoittaa, ettei seurantaa (NSPrivacyTracking) tapahdu, eikä se suorita mitään kolmannen osapuolen seurantaa.</p>
 <h2>5. Kolmansien osapuolten palvelut</h2>
-<p>Tämän sovelluksen käyttämät kolmansien osapuolten palvelut ovat seuraavat.</p>
-<p>Kaikki ovat Apple Inc:n tarjoamia palveluita.</p>
-<p><strong>iOS:</strong> Palvelu | Tarjoaja | Tarkoitus / StoreKit / App Store | Apple Inc.</p>
-<p>| Tilauksen ostokäsittely / UserNotifications | Apple Inc.</p>
-<p>| Paikalliset ilmoitukset lähestyttäessä &quot;rajaa&quot; (käsittely laitteella) Tämä sovellus tarjoaa linkkejä ulkoisiin järjestelmäsivuihin (Kansallinen verovirasto, Japanin eläkepalvelu jne.</p>
-<p>), mutta käyttäytyminen näillä linkitetyillä sivustoilla noudattaa kunkin sivuston omaa tietosuojakäytäntöä.</p>
-<p>Katso Applen tietosuojakäytäntö osoitteesta apple.</p>
-<p>com/jp/legal/privacy.</p>
+<p><strong>iOS:</strong> Sovellus käyttää seuraavia kolmannen osapuolen palveluja, joista kaikki ovat Apple Inc:n.</p>
+<table>
+<thead><tr><th>Palvelu</th><th>Tarjoaja</th><th>Tarkoitus</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Pron osto ja palautus</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Paikalliset ilmoitukset ennen rajaa (laitteella)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Kotinäytön widget (laitteella)</td></tr>
+</tbody>
+</table>
+<p>Sovellus linkittää virallisille sivuille (Japanin verohallinto, eläkelaitos ym.); niillä sovelletaan sivustojen omia tietosuojakäytäntöjä. Applen tietosuojakäytäntö on osoitteessa apple.com/legal/privacy.</p>
 <h2>6. Tietojen säilytysaika</h2>
 <p><strong>iOS:</strong> Syötetyt arvot ja tallennetut skenaariot säilytetään laitteella, kunnes tämä sovellus poistetaan laitteeltasi. Sovelluksen poistaminen poistaa kaikki paikalliset tiedot (paitsi kun ne sisältyvät iCloud-varmuuskopioon).</p>
 <h2>7. Oikeutesi</h2>

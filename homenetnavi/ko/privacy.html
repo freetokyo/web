@@ -560,12 +560,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <h2>1. 시작하며</h2>
 <p>HomeNet Navi(&quot;본 앱&quot;)는 2026년 제도에 대응한 &quot;소득 기준선&quot; 시뮬레이터 iOS 앱입니다. 본 개인정보 처리방침은 본 앱 이용 시 취급하는 정보의 종류, 이용 목적, 저장 방법 및 귀하의 권리에 대해 설명합니다. 본 앱은 광고를 표시하지 않으며 귀하의 정보를 제3자에게 판매하지 않습니다. 입력된 소득·공제 등의 정보는 기기 내에서만 처리되며 개발자의 서버로는 일절 전송되지 않습니다.</p>
 <h2>2. 취급하는 정보</h2>
-<p>2-1.</p>
-<p>귀하가 입력하는 정보 • 가구주·배우자의 연간 소득(급여·사업소득) • 부양가족 수·연령구분 • 각종 소득공제(의료비·사회보험료·소규모기업공제 등) • 주민세 지방자치단체 구분(프리미엄 기능) • 저장된 시나리오의 이름·메모 2-2.</p>
-<p><strong>iOS:</strong> 자동으로 수집되는 정보 • 앱 최초 설치 일시·실행 횟수(기능 이용 현황 파악을 위해, 기기 내에서만) • 구독 구매 상태(Apple StoreKit이 판정) 2-3.</p>
-<p>수집하지 않는 정보 • 성명·주소·전화번호·이메일 주소 등 개인 식별 정보 • GPS 위치 정보 • 연락처·주소록 • 광고 식별자(IDFA) • 생체 인증 데이터 • 열람 이력·타 앱 이용 현황 • 클라우드 동기화 데이터(본 앱은 서버 전송을 수행하지 않음)</p>
+<p><strong>2-1. 고객님이 입력하는 정보</strong></p>
+<ul>
+<li>본인과 배우자의 연 소득</li>
+<li>부양가족 수와 연령대</li>
+<li>월별 급여 기록, 시급과 근로시간</li>
+<li>저장한 시나리오의 이름과 조건</li>
+</ul>
+<p><strong>2-2. 기기 안에서 자동으로 다루는 정보</strong></p>
+<ul>
+<li><strong>iOS:</strong> Pro 구매 여부(Apple StoreKit이 판정)</li>
+<li><strong>iOS:</strong> Apple MetricKit이 기기에서 집계한 충돌·성능 진단 데이터(기기에 보관되며 직접 내보낼 때만 밖으로 나갑니다)</li>
+</ul>
+<p><strong>2-3. 수집하지 않는 정보</strong></p>
+<ul>
+<li>이름·주소·전화번호·이메일 등 개인 식별 정보</li>
+<li>위치 정보</li>
+<li>연락처</li>
+<li>광고 식별자(IDFA)</li>
+<li>방문 기록·다른 앱 사용 현황</li>
+</ul>
 <h2>3. 정보의 이용 목적</h2>
-<p><strong>iOS:</strong> 취급하는 정보는 다음 목적으로만 사용합니다. • 2026년 제도에 기반한 소득세·주민세·사회보험료 계산 및 실수령액 제시 • 가구 기준 시나리오 비교·저장 • &quot;소득 기준선&quot; 접근 시 로컬 알림 • 구독 적용 판정(StoreKit 경유)</p>
+<p>다루는 정보는 다음 목적으로만 사용합니다.</p>
+<ul>
+<li>소득세·주민세·사회보험료 계산과 실수령액 표시</li>
+<li>월별 실적에 따른 연말 예측, 시나리오 비교·저장</li>
+<li>벽에 가까워졌을 때의 로컬 알림과 홈 화면 위젯</li>
+<li><strong>iOS:</strong> Pro 해제 여부 판정(StoreKit 경유)</li>
+</ul>
 <h2>4. 데이터 저장 위치</h2>
 <p>귀하의 데이터는 다음 위치에 저장됩니다.</p>
 <p>• 사용자의 기기 내에만: 입력값·저장된 시나리오는 UserDefaults 및 FileManager(기기 내 로컬 저장소)에 저장됩니다.</p>
@@ -577,14 +599,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>본 앱의 PrivacyInfo.</p>
 <p>xcprivacy에는 추적(NSPrivacyTracking) 없음이 선언되어 있으며, 제3자 추적도 수행하지 않습니다.</p>
 <h2>5. 제3자 서비스</h2>
-<p>본 앱이 이용하는 제3자 서비스는 다음과 같습니다.</p>
-<p>모두 Apple Inc.</p>
-<p>가 제공하는 서비스입니다.</p>
-<p><strong>iOS:</strong> 서비스 | 제공자 | 목적 / StoreKit / App Store | Apple Inc.</p>
-<p>| 구독 구매 처리 / UserNotifications | Apple Inc.</p>
-<p>| &quot;기준선&quot; 접근 시 로컬 알림(기기 내 처리) 본 앱은 외부 제도 페이지(국세청, 일본연금기구 등)로의 링크를 제공하지만, 링크 대상 사이트에서의 동작은 각 사이트의 개인정보 처리방침을 따릅니다.</p>
-<p>Apple의 개인정보 처리방침은 apple.</p>
-<p>com/jp/legal/privacy를 참조하세요.</p>
+<p><strong>iOS:</strong> 이 앱이 이용하는 제3자 서비스는 다음과 같습니다. 모두 Apple Inc.가 제공합니다.</p>
+<table>
+<thead><tr><th>서비스</th><th>제공자</th><th>목적</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Pro 구매와 복원</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>벽에 가까워졌을 때의 로컬 알림(기기 내 처리)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>홈 화면 위젯(기기 내 처리)</td></tr>
+</tbody>
+</table>
+<p>이 앱은 공식 제도 페이지(일본 국세청·일본연금기구 등)로 연결되며, 해당 사이트에서의 처리는 각 사이트의 개인정보 처리방침을 따릅니다. Apple의 개인정보 처리방침은 apple.com/legal/privacy를 참고하세요.</p>
 <h2>6. 데이터 보유 기간</h2>
 <p><strong>iOS:</strong> 입력값·저장된 시나리오는 본 앱을 기기에서 삭제할 때까지 기기 내에 보유됩니다. 앱을 삭제하면 모든 로컬 데이터가 삭제됩니다(iCloud 백업에 포함된 경우는 제외).</p>
 <h2>7. 귀하의 권리</h2>

@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Táto aplikácia nezobrazuje žiadnu reklamu a nepredáva vaše informácie tretím stranám.</p>
 <p>Informácie o príjmoch, odpočtoch a iné, ktoré zadávate, sa spracúvajú iba v zariadení a nikdy sa neprenášajú na server vývojára.</p>
 <h2>2. Informácie, s ktorými nakladáme</h2>
-<p>2-1.</p>
-<p>Informácie, ktoré zadávate • Ročný príjem hlavy domácnosti a manžela/manželky (mzda/podnikateľský príjem) • Počet a veková kategória vyživovaných osôb • Rôzne odpočty z príjmu (lekárske výdavky, príspevky na sociálne poistenie, vzájomná pomoc malých podnikov atď.</p>
-<p>) • Klasifikácia obce pre obecnú daň (funkcia Premium) • Názvy/poznámky uložených scenárov 2-2.</p>
-<p><strong>iOS:</strong> Automaticky zhromažďované informácie • Dátum prvej inštalácie/počet spustení aplikácie (na pochopenie používania funkcií, iba v zariadení) • Stav nákupu predplatného (určuje Apple StoreKit) 2-3.</p>
-<p>Informácie, ktoré sa nezhromažďujú • Osobne identifikovateľné informácie ako meno, adresa, telefónne číslo, e-mailová adresa • Údaje o polohe GPS • Kontakty/adresár • Reklamný identifikátor (IDFA) • Biometrické údaje • História prehliadania / používanie iných aplikácií • Údaje synchronizované do cloudu (táto aplikácia nevykonáva žiadny prenos na server)</p>
+<p><strong>2-1. Údaje, ktoré zadávate</strong></p>
+<ul>
+<li>Ročný príjem váš a partnera</li>
+<li>Počet a veková skupina vyživovaných osôb</li>
+<li>Záznamy mesačnej mzdy, hodinová mzda a odpracované hodiny</li>
+<li>Názvy a podmienky uložených scenárov</li>
+</ul>
+<p><strong>2-2. Údaje spracúvané automaticky v zariadení</strong></p>
+<ul>
+<li><strong>iOS:</strong> Či ste kúpili Pro (určuje Apple StoreKit)</li>
+<li><strong>iOS:</strong> Diagnostika pádov a výkonu, ktorú v zariadení zhromažďuje Apple MetricKit (zostáva v zariadení, ak ju neexportujete)</li>
+</ul>
+<p><strong>2-3. Údaje, ktoré nezhromažďujeme</strong></p>
+<ul>
+<li>Meno, adresa, telefón, e-mail ani iné identifikačné údaje</li>
+<li>Poloha</li>
+<li>Kontakty</li>
+<li>Reklamný identifikátor (IDFA)</li>
+<li>História prehliadania alebo používanie iných aplikácií</li>
+</ul>
 <h2>3. Účel použitia informácií</h2>
-<p>Spracúvané informácie sa používajú iba na nasledujúce účely.</p>
-<p><strong>iOS:</strong> • Výpočet a prezentácia dane z príjmu, obecnej dane a príspevkov na sociálne poistenie na základe systému na rok 2026 a zobrazenie čistej mzdy • Porovnávanie a ukladanie scenárov na základe domácnosti • Miestne upozornenia pri priblížení sa k &quot;príjmovému prahu&quot; • Určenie uplatnenia predplatného (cez StoreKit)</p>
+<p>Údaje sa používajú iba na nasledujúce účely.</p>
+<ul>
+<li>Výpočet dane z príjmu, miestnej dane a sociálneho poistenia a zobrazenie čistého príjmu</li>
+<li>Odhad konca roka z mesačných záznamov a porovnanie a ukladanie scenárov</li>
+<li>Lokálne upozornenia pred hranicou a widget na ploche</li>
+<li><strong>iOS:</strong> Určenie, či je Pro odomknuté (cez StoreKit)</li>
+</ul>
 <h2>4. Kde sa údaje uchovávajú</h2>
 <p>Vaše údaje sa uchovávajú na nasledujúcich miestach.</p>
 <p>• Iba na vašom zariadení: zadané hodnoty a uložené scenáre sa uchovávajú v UserDefaults a FileManager (lokálne úložisko v zariadení).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Súbor PrivacyInfo.</p>
 <p>xcprivacy tejto aplikácie deklaruje neexistenciu sledovania (NSPrivacyTracking) a nevykonáva žiadne sledovanie tretími stranami.</p>
 <h2>5. Služby tretích strán</h2>
-<p>Služby tretích strán používané touto aplikáciou sú nasledovné.</p>
-<p>Všetky sú služby poskytované spoločnosťou Apple Inc.</p>
-<p><strong>iOS:</strong> Služba | Poskytovateľ | Účel / StoreKit / App Store | Apple Inc.</p>
-<p>| Spracovanie nákupu predplatného / UserNotifications | Apple Inc.</p>
-<p>| Miestne upozornenia pri priblížení sa k &quot;prahu&quot; (spracovanie v zariadení) Táto aplikácia poskytuje odkazy na externé systémové stránky (Národná daňová agentúra, Japonská dôchodková služba atď.</p>
-<p>), ale správanie na týchto prepojených stránkach sa riadi vlastnými zásadami ochrany osobných údajov každej stránky.</p>
-<p>Zásady ochrany osobných údajov spoločnosti Apple nájdete na apple.</p>
-<p>com/jp/legal/privacy.</p>
+<p><strong>iOS:</strong> Aplikácia používa nasledujúce služby tretích strán, všetky od Apple Inc.</p>
+<table>
+<thead><tr><th>Služba</th><th>Poskytovateľ</th><th>Účel</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Nákup a obnovenie Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Lokálne upozornenia pred hranicou (v zariadení)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget na ploche (v zariadení)</td></tr>
+</tbody>
+</table>
+<p>Aplikácia odkazuje na oficiálne stránky (Národná daňová správa, Japonská dôchodková služba a ďalšie); na nich platia ich vlastné zásady ochrany súkromia. Zásady spoločnosti Apple nájdete na apple.com/legal/privacy.</p>
 <h2>6. Doba uchovávania údajov</h2>
 <p><strong>iOS:</strong> Zadané hodnoty a uložené scenáre sa uchovávajú v zariadení, kým túto aplikáciu neodstránite zo svojho zariadenia. Odstránenie aplikácie vymaže všetky lokálne údaje (okrem prípadu, keď sú zahrnuté v zálohe iCloud).</p>
 <h2>7. Vaše práva</h2>

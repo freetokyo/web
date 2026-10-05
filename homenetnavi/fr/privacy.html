@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Cette application n&#x27;affiche aucune publicité et ne vend pas vos informations à des tiers.</p>
 <p>Les informations sur le revenu, les déductions et autres que vous saisissez sont traitées uniquement sur l&#x27;appareil et ne sont jamais transmises au serveur du développeur.</p>
 <h2>2. Informations que nous traitons</h2>
-<p>2-1.</p>
-<p>Informations que vous saisissez • Revenu annuel du chef de famille et du conjoint (salaire/revenu d&#x27;entreprise) • Nombre et catégorie d&#x27;âge des personnes à charge • Diverses déductions de revenu (frais médicaux, cotisations de sécurité sociale, entraide des petites entreprises, etc.</p>
-<p>) • Classification de la municipalité pour l&#x27;impôt municipal (fonctionnalité Premium) • Noms/notes des scénarios enregistrés 2-2.</p>
-<p><strong>iOS:</strong> Informations collectées automatiquement • Date de la première installation/nombre de lancements de l&#x27;application (pour comprendre l&#x27;utilisation des fonctionnalités, uniquement sur l&#x27;appareil) • État d&#x27;achat de l&#x27;abonnement (déterminé par Apple StoreKit) 2-3.</p>
-<p>Informations non collectées • Informations personnellement identifiables telles que le nom, l&#x27;adresse, le téléphone, l&#x27;adresse e-mail • Données de localisation GPS • Contacts/carnet d&#x27;adresses • Identifiant publicitaire (IDFA) • Données biométriques • Historique de navigation / utilisation d&#x27;autres applications • Données synchronisées dans le cloud (cette application n&#x27;effectue aucune transmission au serveur)</p>
+<p><strong>2-1. Informations que vous saisissez</strong></p>
+<ul>
+<li>Revenus annuels de vous et de votre conjoint</li>
+<li>Nombre et tranche d&#x27;âge des personnes à charge</li>
+<li>Relevés de salaire mensuels, taux horaire et heures travaillées</li>
+<li>Noms et conditions des scénarios enregistrés</li>
+</ul>
+<p><strong>2-2. Informations traitées automatiquement sur l&#x27;appareil</strong></p>
+<ul>
+<li><strong>iOS:</strong> Si vous avez acheté Pro (déterminé par Apple StoreKit)</li>
+<li><strong>iOS:</strong> Diagnostics de plantage et de performance agrégés sur l&#x27;appareil par Apple MetricKit (conservés sur l&#x27;appareil, ils n&#x27;en sortent que si vous les exportez)</li>
+</ul>
+<p><strong>2-3. Informations que nous ne collectons pas</strong></p>
+<ul>
+<li>Nom, adresse, téléphone, e-mail ou autre information d&#x27;identification</li>
+<li>Localisation</li>
+<li>Contacts</li>
+<li>Identifiant publicitaire (IDFA)</li>
+<li>Historique de navigation ou usage d&#x27;autres apps</li>
+</ul>
 <h2>3. Finalité de l&#x27;utilisation des informations</h2>
-<p>Les informations traitées sont utilisées uniquement aux fins suivantes.</p>
-<p><strong>iOS:</strong> • Calcul et présentation de l&#x27;impôt sur le revenu, de l&#x27;impôt municipal et des cotisations de sécurité sociale basés sur le système 2026, et affichage du salaire net • Comparaison et enregistrement de scénarios basés sur le foyer • Notifications locales lors de l&#x27;approche d&#x27;un &quot;seuil de revenu&quot; • Détermination de l&#x27;application de l&#x27;abonnement (via StoreKit)</p>
+<p>Les informations servent uniquement aux fins suivantes.</p>
+<ul>
+<li>Calculer l&#x27;impôt sur le revenu, la taxe d&#x27;habitation et l&#x27;assurance sociale, et afficher le revenu net</li>
+<li>Projeter la fin d&#x27;année à partir des relevés mensuels, comparer et enregistrer des scénarios</li>
+<li>Alertes locales à l&#x27;approche d&#x27;un seuil et widget de l&#x27;écran d&#x27;accueil</li>
+<li><strong>iOS:</strong> Déterminer si Pro est débloqué (via StoreKit)</li>
+</ul>
 <h2>4. Où les données sont stockées</h2>
 <p>Vos données sont stockées aux endroits suivants.</p>
 <p>• Uniquement sur votre appareil : les valeurs saisies et les scénarios enregistrés sont stockés dans UserDefaults et FileManager (stockage local sur l&#x27;appareil).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Le PrivacyInfo.</p>
 <p>xcprivacy de cette application déclare l&#x27;absence de suivi (NSPrivacyTracking), et elle n&#x27;effectue aucun suivi tiers.</p>
 <h2>5. Services tiers</h2>
-<p>Les services tiers utilisés par cette application sont les suivants.</p>
-<p>Tous sont des services fournis par Apple Inc.</p>
-<p><strong>iOS:</strong> Service | Fournisseur | Finalité / StoreKit / App Store | Apple Inc.</p>
-<p>| Traitement de l&#x27;achat d&#x27;abonnement / UserNotifications | Apple Inc.</p>
-<p>| Notifications locales lors de l&#x27;approche d&#x27;un &quot;seuil&quot; (traitement sur l&#x27;appareil) Cette application fournit des liens vers des pages système externes (Agence nationale des impôts, Service des pensions du Japon, etc.</p>
-<p>), mais le comportement sur ces sites liés est régi par la propre politique de confidentialité de chaque site.</p>
-<p>Veuillez consulter apple.</p>
-<p>com/jp/legal/privacy pour la politique de confidentialité d&#x27;Apple.</p>
+<p><strong>iOS:</strong> Cette app utilise les services tiers suivants, tous fournis par Apple Inc.</p>
+<table>
+<thead><tr><th>Service</th><th>Fournisseur</th><th>Finalité</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Achat et restauration de Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Alertes locales à l&#x27;approche d&#x27;un seuil (sur l&#x27;appareil)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget de l&#x27;écran d&#x27;accueil (sur l&#x27;appareil)</td></tr>
+</tbody>
+</table>
+<p>L&#x27;app renvoie vers des pages officielles (Agence nationale des impôts, Service des pensions du Japon, etc.) ; ces sites relèvent de leur propre politique de confidentialité. Pour celle d&#x27;Apple, voir apple.com/legal/privacy.</p>
 <h2>6. Durée de conservation des données</h2>
 <p><strong>iOS:</strong> Les valeurs saisies et les scénarios enregistrés sont conservés sur l&#x27;appareil jusqu&#x27;à ce que cette application soit supprimée de votre appareil. La suppression de l&#x27;application supprime toutes les données locales (sauf si elles sont incluses dans une sauvegarde iCloud).</p>
 <h2>7. Vos droits</h2>

@@ -563,15 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Ova aplikacija ne prikazuje oglase i ne prodaje vaše informacije trećim stranama.</p>
 <p>Informacije o prihodima, odbicima i druge informacije koje unesete obrađuju se samo na uređaju i nikada se ne prenose na poslužitelj razvijatelja.</p>
 <h2>2. Informacije koje obrađujemo</h2>
-<p>2-1.</p>
-<p>Informacije koje unosite • Godišnji prihod glave kućanstva i bračnog druga (plaća/poslovni prihod) • Broj i dobna kategorija uzdržavanih osoba • Razni odbici prihoda (medicinski troškovi, doprinosi za socijalno osiguranje, uzajamna pomoć malih poduzeća itd.</p>
-<p>) • Klasifikacija općine za gradski porez (Premium značajka) • Nazivi/bilješke spremljenih scenarija 2-2.</p>
-<p><strong>iOS:</strong> Automatski prikupljene informacije • Datum prve instalacije/broj pokretanja aplikacije (za razumijevanje korištenja značajki, samo na uređaju) • Status kupnje pretplate (određuje Apple StoreKit) 2-3.</p>
-<p>Informacije koje se ne prikupljaju • Osobno prepoznatljive informacije poput imena, adrese, telefonskog broja, adrese e-pošte • Podaci o GPS lokaciji • Kontakti/adresar • Oglasni identifikator (IDFA) • Biometrijski podaci • Povijest pregledavanja / korištenje drugih aplikacija • Podaci sinkronizirani u oblak (ova aplikacija ne obavlja nikakav prijenos na poslužitelj)</p>
+<p><strong>2-1. Podaci koje unosite</strong></p>
+<ul>
+<li>Godišnji dohodak vaš i partnera</li>
+<li>Broj i dobna skupina uzdržavanih osoba</li>
+<li>Zapisi mjesečne plaće, satnica i radni sati</li>
+<li>Nazivi i uvjeti spremljenih scenarija</li>
+</ul>
+<p><strong>2-2. Podaci koji se automatski obrađuju na uređaju</strong></p>
+<ul>
+<li><strong>iOS:</strong> Jeste li kupili Pro (utvrđuje Apple StoreKit)</li>
+<li><strong>iOS:</strong> Dijagnostika rušenja i performansi koju Apple MetricKit prikuplja na uređaju (ostaje na uređaju ako je ne izvezete)</li>
+</ul>
+<p><strong>2-3. Podaci koje ne prikupljamo</strong></p>
+<ul>
+<li>Ime, adresa, telefon, e-pošta ili drugi identifikacijski podaci</li>
+<li>Lokacija</li>
+<li>Kontakti</li>
+<li>Oglasni identifikator (IDFA)</li>
+<li>Povijest pregledavanja ili korištenje drugih aplikacija</li>
+</ul>
 <h2>3. Svrha korištenja informacija</h2>
-<p>Obrađene informacije koriste se samo u sljedeće svrhe.</p>
-<p>• Izračun i prikaz poreza na dohodak, gradskog poreza i doprinosa za socijalno osiguranje na temelju sustava za 2026.</p>
-<p><strong>iOS:</strong> te prikaz neto plaće • Usporedba i spremanje scenarija na temelju kućanstva • Lokalne obavijesti pri približavanju &quot;dohodovnom pragu&quot; • Određivanje primjene pretplate (putem StoreKita)</p>
+<p>Podaci se koriste samo u sljedeće svrhe.</p>
+<ul>
+<li>Izračun poreza na dohodak, lokalnog poreza i socijalnog osiguranja te prikaz neto prihoda</li>
+<li>Procjena kraja godine iz mjesečnih zapisa te usporedba i spremanje scenarija</li>
+<li>Lokalne obavijesti prije praga i widget na početnom zaslonu</li>
+<li><strong>iOS:</strong> Utvrđivanje je li Pro otključan (putem StoreKita)</li>
+</ul>
 <h2>4. Gdje se pohranjuju podaci</h2>
 <p>Vaši podaci pohranjuju se na sljedećim mjestima.</p>
 <p>• Samo na vašem uređaju: unesene vrijednosti i spremljeni scenariji pohranjuju se u UserDefaults i FileManager (lokalna pohrana na uređaju).</p>
@@ -583,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>PrivacyInfo.</p>
 <p>xcprivacy ove aplikacije izjavljuje da nema praćenja (NSPrivacyTracking) i ne provodi nikakvo praćenje trećih strana.</p>
 <h2>5. Usluge trećih strana</h2>
-<p>Usluge trećih strana koje koristi ova aplikacija su sljedeće.</p>
-<p>Sve su usluge koje pruža Apple Inc.</p>
-<p><strong>iOS:</strong> Usluga | Pružatelj | Svrha / StoreKit / App Store | Apple Inc.</p>
-<p>| Obrada kupnje pretplate / UserNotifications | Apple Inc.</p>
-<p>| Lokalne obavijesti pri približavanju &quot;pragu&quot; (obrada na uređaju) Ova aplikacija pruža poveznice na vanjske stranice sustava (Nacionalna porezna agencija, Japanska mirovinska služba itd.</p>
-<p>), ali ponašanje na tim povezanim web-mjestima uređeno je vlastitom politikom privatnosti svake stranice.</p>
-<p>Za Appleovu politiku privatnosti pogledajte apple.</p>
-<p>com/jp/legal/privacy.</p>
+<p><strong>iOS:</strong> Aplikacija koristi sljedeće usluge trećih strana, sve od Apple Inc.</p>
+<table>
+<thead><tr><th>Usluga</th><th>Pružatelj</th><th>Svrha</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Kupnja i vraćanje Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Lokalne obavijesti prije praga (na uređaju)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget na početnom zaslonu (na uređaju)</td></tr>
+</tbody>
+</table>
+<p>Aplikacija vodi na službene stranice (Nacionalna porezna uprava, Japanska mirovinska služba i druge); na njima vrijede njihova pravila o privatnosti. Appleova pravila o privatnosti nalaze se na apple.com/legal/privacy.</p>
 <h2>6. Razdoblje zadržavanja podataka</h2>
 <p><strong>iOS:</strong> Unesene vrijednosti i spremljeni scenariji zadržavaju se na uređaju sve dok se ova aplikacija ne izbriše s vašeg uređaja. Brisanjem aplikacije brišu se svi lokalni podaci (osim kada su uključeni u iCloud sigurnosnu kopiju).</p>
 <h2>7. Vaša prava</h2>

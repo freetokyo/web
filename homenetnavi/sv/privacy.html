@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Denna app visar inga annonser och säljer inte din information till tredje part.</p>
 <p>Inkomst-, avdrags- och annan information du anger behandlas endast på enheten och överförs aldrig till utvecklarens server.</p>
 <h2>2. Information vi hanterar</h2>
-<p>2-1.</p>
-<p>Information du anger • Hushållsöverhuvudets och makens/makans årsinkomst (lön/näringsinkomst) • Antal och åldersklass för anhöriga • Olika inkomstavdrag (sjukvårdskostnader, socialförsäkringsavgifter, ömsesidig hjälp för småföretag, etc.</p>
-<p>) • Kommunklassificering för kommunalskatt (Premium-funktion) • Namn/anteckningar för sparade scenarier 2-2.</p>
-<p><strong>iOS:</strong> Automatiskt insamlad information • Datum för första installation/antal appstarter (för att förstå funktionsanvändning, endast på enheten) • Status för prenumerationsköp (bestäms av Apple StoreKit) 2-3.</p>
-<p>Information som inte samlas in • Personligt identifierbar information som namn, adress, telefonnummer, e-postadress • GPS-platsdata • Kontakter/adressbok • Reklamidentifierare (IDFA) • Biometrisk data • Webbläsarhistorik / användning av andra appar • Data synkroniserad till molnet (denna app utför ingen serveröverföring)</p>
+<p><strong>2-1. Uppgifter du anger</strong></p>
+<ul>
+<li>Din och din partners årsinkomst</li>
+<li>Antal och åldersgrupp för försörjda</li>
+<li>Månadslön, timlön och arbetstid</li>
+<li>Namn och villkor för sparade scenarier</li>
+</ul>
+<p><strong>2-2. Uppgifter som hanteras automatiskt på enheten</strong></p>
+<ul>
+<li><strong>iOS:</strong> Om du har köpt Pro (avgörs av Apple StoreKit)</li>
+<li><strong>iOS:</strong> Krasch- och prestandadiagnostik som Apple MetricKit sammanställer på enheten (stannar på enheten om du inte exporterar den)</li>
+</ul>
+<p><strong>2-3. Uppgifter vi inte samlar in</strong></p>
+<ul>
+<li>Namn, adress, telefonnummer, e-post eller andra identifierande uppgifter</li>
+<li>Plats</li>
+<li>Kontakter</li>
+<li>Annons-ID (IDFA)</li>
+<li>Webbhistorik eller användning av andra appar</li>
+</ul>
 <h2>3. Syfte med användning av information</h2>
-<p>Den hanterade informationen används endast för följande syften.</p>
-<p><strong>iOS:</strong> • Beräkning och presentation av inkomstskatt, kommunalskatt och socialförsäkringsavgifter baserat på 2026 års system, och visning av nettolön • Hushållsbaserad scenariojämförelse och lagring • Lokala aviseringar vid närmande av en &quot;inkomstgräns&quot; • Bestämning av prenumerationens tillämpning (via StoreKit)</p>
+<p>Uppgifterna används endast för följande ändamål.</p>
+<ul>
+<li>Beräkna inkomstskatt, kommunalskatt och socialförsäkring samt visa nettoinkomsten</li>
+<li>Prognostisera årets slut utifrån månadsuppgifterna samt jämföra och spara scenarier</li>
+<li>Lokala aviseringar före en gräns och widgeten på hemskärmen</li>
+<li><strong>iOS:</strong> Avgöra om Pro är upplåst (via StoreKit)</li>
+</ul>
 <h2>4. Var data lagras</h2>
 <p>Din data lagras på följande platser.</p>
 <p>• Endast på din enhet: angivna värden och sparade scenarier lagras i UserDefaults och FileManager (lokal lagring på enheten).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Denna apps PrivacyInfo.</p>
 <p>xcprivacy deklarerar ingen spårning (NSPrivacyTracking), och den utför ingen tredjepartsspårning.</p>
 <h2>5. Tredjepartstjänster</h2>
-<p>Tredjepartstjänsterna som används av denna app är följande.</p>
-<p>Alla är tjänster som tillhandahålls av Apple Inc.</p>
-<p><strong>iOS:</strong> Tjänst | Leverantör | Syfte / StoreKit / App Store | Apple Inc.</p>
-<p>| Behandling av prenumerationsköp / UserNotifications | Apple Inc.</p>
-<p>| Lokala aviseringar vid närmande av en &quot;gräns&quot; (behandling på enheten) Denna app tillhandahåller länkar till externa systemsidor (nationella skatteverket, japanska pensionstjänsten, etc.</p>
-<p>), men beteendet på dessa länkade webbplatser styrs av respektive webbplats egen sekretesspolicy.</p>
-<p>Se apple.</p>
-<p>com/jp/legal/privacy för Apples sekretesspolicy.</p>
+<p><strong>iOS:</strong> Appen använder följande tredjepartstjänster, alla från Apple Inc.</p>
+<table>
+<thead><tr><th>Tjänst</th><th>Leverantör</th><th>Ändamål</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Köp och återställning av Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Lokala aviseringar före en gräns (på enheten)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget på hemskärmen (på enheten)</td></tr>
+</tbody>
+</table>
+<p>Appen länkar till officiella sidor (Nationella skatteverket, Japans pensionsmyndighet m.fl.); där gäller respektive webbplats integritetspolicy. Apples integritetspolicy finns på apple.com/legal/privacy.</p>
 <h2>6. Datalagringsperiod</h2>
 <p><strong>iOS:</strong> Angivna värden och sparade scenarier behålls på enheten tills denna app raderas från din enhet. Radering av appen raderar all lokal data (förutom när det ingår i en iCloud-säkerhetskopia).</p>
 <h2>7. Dina rättigheter</h2>

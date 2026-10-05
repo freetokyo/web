@@ -560,12 +560,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <h2>1. 引言</h2>
 <p>HomeNet Navi(以下简称&quot;本应用&quot;)是一款支持 2026 年制度的 iOS &quot;收入门槛&quot;模拟应用。本隐私政策说明使用本应用时处理的信息类型、使用目的、存储方式以及您的权利。本应用不显示广告,也不会将您的信息出售给第三方。您输入的收入、扣除等信息仅在设备端处理,绝不会传输到开发者的服务器。</p>
 <h2>2. 我们处理的信息</h2>
-<p>2-1.</p>
-<p>您输入的信息 • 户主及配偶的年收入(工资/营业收入) • 抚养家属的人数及年龄 • 各种所得扣除(医疗费、社会保险费、小规模企业共济等) • 地方税的城市分类(高级功能) • 已保存方案的名称/备注 2-2.</p>
-<p><strong>iOS:</strong> 自动收集的信息 • 首次安装日期/应用启动次数(用于了解功能使用情况,仅限设备端) • 订阅购买状态(由 Apple StoreKit 判定) 2-3.</p>
-<p>不会收集的信息 • 姓名、地址、电话号码、电子邮件地址等个人身份信息 • GPS 位置数据 • 通讯录/地址簿 • 广告标识符(IDFA) • 生物识别数据 • 浏览历史/其他应用使用历史 • 同步到云端的数据(本应用不进行任何服务器传输)</p>
+<p><strong>2-1. 您输入的信息</strong></p>
+<ul>
+<li>您和配偶的年收入</li>
+<li>抚养亲属的人数和年龄段</li>
+<li>每月工资记录、时薪和工作时间</li>
+<li>已保存方案的名称和条件</li>
+</ul>
+<p><strong>2-2. 在设备上自动处理的信息</strong></p>
+<ul>
+<li><strong>iOS:</strong> 是否已购买 Pro（由 Apple StoreKit 判断）</li>
+<li><strong>iOS:</strong> Apple MetricKit 在设备上汇总的崩溃与性能诊断数据（保存在设备上，仅在您导出时才会离开设备）</li>
+</ul>
+<p><strong>2-3. 不收集的信息</strong></p>
+<ul>
+<li>姓名、地址、电话号码、电子邮件等身份识别信息</li>
+<li>位置信息</li>
+<li>通讯录</li>
+<li>广告标识符（IDFA）</li>
+<li>浏览记录或其他应用的使用情况</li>
+</ul>
 <h2>3. 信息的使用目的</h2>
-<p><strong>iOS:</strong> 所处理的信息仅用于以下目的。 • 基于 2026 年制度计算并显示所得税、地方税及社会保险费,以及显示实收工资 • 按家庭进行方案的比较与保存 • 接近&quot;收入门槛&quot;时发出本地通知 • 判定订阅的适用情况(通过 StoreKit)</p>
+<p>所处理的信息仅用于以下目的。</p>
+<ul>
+<li>计算所得税、住民税和社会保险费并显示到手收入</li>
+<li>根据每月记录预测年底结果，比较并保存方案</li>
+<li>接近门槛时的本地通知和主屏幕小组件</li>
+<li><strong>iOS:</strong> 判断是否解锁 Pro（通过 StoreKit）</li>
+</ul>
 <h2>4. 数据存储位置</h2>
 <p>您的数据存储在以下位置。</p>
 <p>• 仅限您的设备:输入的值和已保存的方案存储在 UserDefaults 和 FileManager(设备本地存储)中。</p>
@@ -577,7 +599,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>本应用的 PrivacyInfo.</p>
 <p>xcprivacy 文件声明不进行追踪(NSPrivacyTracking),也不进行任何第三方追踪。</p>
 <h2>5. 第三方服务</h2>
-<p><strong>iOS:</strong> 本应用使用的第三方服务如下。均为 Apple Inc. 提供的服务。 服务 | 提供商 | 用途 StoreKit / App Store | Apple Inc. | 处理订阅购买 UserNotifications | Apple Inc. | 接近&quot;门槛&quot;时的本地通知(设备端处理) 本应用提供指向外部制度网站(国税厅、日本年金机构等)的链接,但这些链接网站上的行为遵循各自网站独立的隐私政策。有关 Apple 的隐私政策,请参阅 apple.com/jp/legal/privacy。</p>
+<p><strong>iOS:</strong> 本应用使用以下第三方服务，均由 Apple Inc. 提供。</p>
+<table>
+<thead><tr><th>服务</th><th>提供者</th><th>用途</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>购买和恢复 Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>接近门槛时的本地通知（设备端处理）</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>主屏幕小组件（设备端处理）</td></tr>
+</tbody>
+</table>
+<p>本应用提供指向官方制度页面（日本国税厅、日本年金机构等）的链接，链接网站上的处理遵循各网站的隐私政策。Apple 的隐私政策请参阅 apple.com/legal/privacy。</p>
 <h2>6. 数据保留期限</h2>
 <p><strong>iOS:</strong> 输入的值和已保存的方案会在设备上保留,直至本应用从您的设备中被删除。删除应用会删除所有本地数据(除非包含在 iCloud 备份中)。</p>
 <h2>7. 您的权利</h2>

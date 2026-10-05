@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Bu uygulama herhangi bir reklam göstermez ve bilgilerinizi üçüncü taraflara satmaz.</p>
 <p>Girdiğiniz gelir, kesinti ve diğer bilgiler yalnızca cihazda işlenir ve asla geliştiricinin sunucusuna iletilmez.</p>
 <h2>2. İşlediğimiz Bilgiler</h2>
-<p>2-1.</p>
-<p>Girdiğiniz bilgiler • Hane reisinin ve eşin yıllık geliri (maaş/ticari gelir) • Bakmakla yükümlü olunanların sayısı ve yaş kategorisi • Çeşitli gelir kesintileri (tıbbi giderler, sosyal sigorta primleri, küçük işletme karşılıklı yardımı vb.</p>
-<p>) • Belediye vergisi için belediye sınıflandırması (Premium özelliği) • Kaydedilen senaryoların adları/notları 2-2.</p>
-<p><strong>iOS:</strong> Otomatik olarak toplanan bilgiler • İlk kurulum tarihi/uygulama başlatma sayısı (özellik kullanımını anlamak için, yalnızca cihazda) • Abonelik satın alma durumu (Apple StoreKit tarafından belirlenir) 2-3.</p>
-<p>Toplanmayan bilgiler • Ad, adres, telefon numarası, e-posta adresi gibi kişisel olarak tanımlanabilir bilgiler • GPS konum verileri • Kişiler/adres defteri • Reklam tanımlayıcısı (IDFA) • Biyometrik veriler • Tarama geçmişi / diğer uygulamaların kullanımı • Buluta senkronize edilen veriler (bu uygulama hiçbir sunucu iletimi yapmaz)</p>
+<p><strong>2-1. Girdiğiniz bilgiler</strong></p>
+<ul>
+<li>Sizin ve eşinizin yıllık geliri</li>
+<li>Bakmakla yükümlü olunanların sayısı ve yaş grubu</li>
+<li>Aylık maaş kayıtları, saatlik ücret ve çalışma saatleri</li>
+<li>Kaydedilen senaryoların adları ve koşulları</li>
+</ul>
+<p><strong>2-2. Cihazda otomatik olarak işlenen bilgiler</strong></p>
+<ul>
+<li><strong>iOS:</strong> Pro satın alıp almadığınız (Apple StoreKit belirler)</li>
+<li><strong>iOS:</strong> Apple MetricKit&#x27;in cihazda topladığı çökme ve performans tanılamaları (dışa aktarmadığınız sürece cihazda kalır)</li>
+</ul>
+<p><strong>2-3. Toplamadığımız bilgiler</strong></p>
+<ul>
+<li>Ad, adres, telefon, e-posta veya diğer kimlik bilgileri</li>
+<li>Konum</li>
+<li>Kişiler</li>
+<li>Reklam kimliği (IDFA)</li>
+<li>Tarama geçmişi veya diğer uygulamaların kullanımı</li>
+</ul>
 <h2>3. Bilgilerin Kullanım Amacı</h2>
-<p>İşlenen bilgiler yalnızca aşağıdaki amaçlar için kullanılır.</p>
-<p><strong>iOS:</strong> • 2026 sistemine dayalı gelir vergisi, belediye vergisi ve sosyal sigorta primlerinin hesaplanması ve sunulması ve eve götürülecek maaşın görüntülenmesi • Hane bazlı senaryo karşılaştırması ve kaydedilmesi • Bir &quot;gelir eşiğine&quot; yaklaşırken yerel bildirimler • Abonelik uygulamasının belirlenmesi (StoreKit üzerinden)</p>
+<p>Bilgiler yalnızca aşağıdaki amaçlarla kullanılır.</p>
+<ul>
+<li>Gelir vergisi, yerel vergi ve sosyal sigortanın hesaplanması ve net gelirin gösterilmesi</li>
+<li>Aylık kayıtlardan yıl sonu tahmini, senaryoların karşılaştırılması ve kaydedilmesi</li>
+<li>Eşik öncesi yerel uyarılar ve ana ekran widget&#x27;ı</li>
+<li><strong>iOS:</strong> Pro&#x27;nun açık olup olmadığının belirlenmesi (StoreKit üzerinden)</li>
+</ul>
 <h2>4. Verilerin Saklandığı Yer</h2>
 <p>Verileriniz aşağıdaki yerlerde saklanır.</p>
 <p>• Yalnızca cihazınızda: girilen değerler ve kaydedilen senaryolar UserDefaults ve FileManager&#x27;da (cihaz üzerinde yerel depolama) saklanır.</p>
@@ -582,15 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Bu uygulamanın PrivacyInfo.</p>
 <p>xcprivacy&#x27;si hiçbir izleme (NSPrivacyTracking) beyan etmez ve hiçbir üçüncü taraf izlemesi yapmaz.</p>
 <h2>5. Üçüncü Taraf Hizmetleri</h2>
-<p>Bu uygulama tarafından kullanılan üçüncü taraf hizmetleri aşağıdaki gibidir.</p>
-<p>Tümü Apple Inc.</p>
-<p>tarafından sağlanan hizmetlerdir.</p>
-<p><strong>iOS:</strong> Hizmet | Sağlayıcı | Amaç / StoreKit / App Store | Apple Inc.</p>
-<p>| Abonelik satın alma işleme / UserNotifications | Apple Inc.</p>
-<p>| Bir &quot;eşiğe&quot; yaklaşırken yerel bildirimler (cihazda işleme) Bu uygulama harici sistem sayfalarına (Ulusal Vergi Dairesi, Japonya Emeklilik Hizmeti vb.</p>
-<p>) bağlantılar sağlar, ancak bu bağlantılı sitelerdeki davranış, her sitenin kendi gizlilik politikasına tabidir.</p>
-<p>Apple&#x27;ın gizlilik politikası için lütfen apple.</p>
-<p>com/jp/legal/privacy adresine bakın.</p>
+<p><strong>iOS:</strong> Bu uygulama aşağıdaki üçüncü taraf hizmetleri kullanır; tümü Apple Inc. tarafından sağlanır.</p>
+<table>
+<thead><tr><th>Hizmet</th><th>Sağlayıcı</th><th>Amaç</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Pro satın alma ve geri yükleme</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Eşik öncesi yerel uyarılar (cihazda)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Ana ekran widget&#x27;ı (cihazda)</td></tr>
+</tbody>
+</table>
+<p>Uygulama resmi sayfalara (Ulusal Vergi İdaresi, Japonya Emeklilik Hizmeti vb.) bağlantı verir; bu sitelerde kendi gizlilik politikaları geçerlidir. Apple&#x27;ın gizlilik politikası için apple.com/legal/privacy adresine bakın.</p>
 <h2>6. Veri Saklama Süresi</h2>
 <p><strong>iOS:</strong> Girilen değerler ve kaydedilen senaryolar, bu uygulama cihazınızdan silinene kadar cihazda tutulur. Uygulamayı silmek, tüm yerel verileri siler (bir iCloud yedeğine dahil edildiğinde hariç).</p>
 <h2>7. Haklarınız</h2>

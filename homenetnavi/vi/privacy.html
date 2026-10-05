@@ -563,15 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Ứng dụng này không hiển thị quảng cáo và không bán thông tin của bạn cho bên thứ ba.</p>
 <p>Thông tin về thu nhập, khấu trừ và thông tin khác mà bạn nhập chỉ được xử lý trên thiết bị và không bao giờ được truyền đến máy chủ của nhà phát triển.</p>
 <h2>2. Thông tin chúng tôi xử lý</h2>
-<p>2-1.</p>
-<p>Thông tin bạn nhập • Thu nhập hàng năm của chủ hộ và vợ/chồng (lương/thu nhập kinh doanh) • Số lượng và độ tuổi của người phụ thuộc • Các khoản khấu trừ thu nhập khác nhau (chi phí y tế, phí bảo hiểm xã hội, hỗ trợ tương hỗ doanh nghiệp nhỏ, v.</p>
-<p>v.</p>
-<p>) • Phân loại thành phố cho thuế địa phương (tính năng Premium) • Tên/ghi chú của các kịch bản đã lưu 2-2.</p>
-<p><strong>iOS:</strong> Thông tin được thu thập tự động • Ngày cài đặt đầu tiên/số lần khởi chạy ứng dụng (để hiểu việc sử dụng tính năng, chỉ trên thiết bị) • Trạng thái mua đăng ký (được xác định bởi Apple StoreKit) 2-3.</p>
-<p>Thông tin không được thu thập • Thông tin nhận dạng cá nhân như tên, địa chỉ, số điện thoại, địa chỉ email • Dữ liệu vị trí GPS • Danh bạ/sổ địa chỉ • Mã định danh quảng cáo (IDFA) • Dữ liệu sinh trắc học • Lịch sử duyệt web / sử dụng ứng dụng khác • Dữ liệu được đồng bộ hóa lên đám mây (ứng dụng này không thực hiện bất kỳ việc truyền tải máy chủ nào)</p>
+<p><strong>2-1. Thông tin bạn nhập</strong></p>
+<ul>
+<li>Thu nhập năm của bạn và vợ/chồng</li>
+<li>Số lượng và nhóm tuổi người phụ thuộc</li>
+<li>Bản ghi lương hằng tháng, lương theo giờ và số giờ làm</li>
+<li>Tên và điều kiện của các kịch bản đã lưu</li>
+</ul>
+<p><strong>2-2. Thông tin được xử lý tự động trên thiết bị</strong></p>
+<ul>
+<li><strong>iOS:</strong> Bạn đã mua Pro hay chưa (do Apple StoreKit xác định)</li>
+<li><strong>iOS:</strong> Dữ liệu chẩn đoán sự cố và hiệu năng do Apple MetricKit tổng hợp trên thiết bị (ở lại trên thiết bị trừ khi bạn xuất ra)</li>
+</ul>
+<p><strong>2-3. Thông tin chúng tôi không thu thập</strong></p>
+<ul>
+<li>Họ tên, địa chỉ, số điện thoại, email hoặc thông tin định danh khác</li>
+<li>Vị trí</li>
+<li>Danh bạ</li>
+<li>Mã định danh quảng cáo (IDFA)</li>
+<li>Lịch sử duyệt web hoặc việc dùng ứng dụng khác</li>
+</ul>
 <h2>3. Mục đích sử dụng thông tin</h2>
-<p>Thông tin được xử lý chỉ được sử dụng cho các mục đích sau.</p>
-<p><strong>iOS:</strong> • Tính toán và trình bày thuế thu nhập, thuế địa phương và phí bảo hiểm xã hội dựa trên hệ thống năm 2026, và hiển thị lương thực nhận • So sánh và lưu kịch bản dựa trên hộ gia đình • Thông báo cục bộ khi tiếp cận &quot;ngưỡng thu nhập&quot; • Xác định việc áp dụng đăng ký (thông qua StoreKit)</p>
+<p>Thông tin chỉ được dùng cho các mục đích sau.</p>
+<ul>
+<li>Tính thuế thu nhập, thuế cư trú và bảo hiểm xã hội, hiển thị thu nhập thực nhận</li>
+<li>Dự báo cuối năm từ bản ghi hằng tháng, so sánh và lưu kịch bản</li>
+<li>Thông báo cục bộ khi gần ngưỡng và tiện ích màn hình chính</li>
+<li><strong>iOS:</strong> Xác định Pro đã được mở khóa hay chưa (qua StoreKit)</li>
+</ul>
 <h2>4. Dữ liệu được lưu trữ ở đâu</h2>
 <p>Dữ liệu của bạn được lưu trữ tại các vị trí sau.</p>
 <p>• Chỉ trên thiết bị của bạn: các giá trị đã nhập và kịch bản đã lưu được lưu trữ trong UserDefaults và FileManager (lưu trữ cục bộ trên thiết bị).</p>
@@ -583,15 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Tệp PrivacyInfo.</p>
 <p>xcprivacy của ứng dụng này khai báo không có theo dõi (NSPrivacyTracking), và nó không thực hiện bất kỳ việc theo dõi bên thứ ba nào.</p>
 <h2>5. Dịch vụ của bên thứ ba</h2>
-<p>Các dịch vụ của bên thứ ba được sử dụng bởi ứng dụng này như sau.</p>
-<p>Tất cả đều là các dịch vụ được cung cấp bởi Apple Inc.</p>
-<p><strong>iOS:</strong> Dịch vụ | Nhà cung cấp | Mục đích / StoreKit / App Store | Apple Inc.</p>
-<p>| Xử lý mua đăng ký / UserNotifications | Apple Inc.</p>
-<p>| Thông báo cục bộ khi tiếp cận &quot;ngưỡng&quot; (xử lý trên thiết bị) Ứng dụng này cung cấp các liên kết đến các trang hệ thống bên ngoài (Cục Thuế Quốc gia, Dịch vụ Lương hưu Nhật Bản, v.</p>
-<p>v.</p>
-<p>), nhưng hành vi trên các trang web được liên kết đó tuân theo chính sách quyền riêng tư riêng của từng trang web.</p>
-<p>Vui lòng tham khảo apple.</p>
-<p>com/jp/legal/privacy để biết chính sách quyền riêng tư của Apple.</p>
+<p><strong>iOS:</strong> Ứng dụng dùng các dịch vụ bên thứ ba sau, tất cả do Apple Inc. cung cấp.</p>
+<table>
+<thead><tr><th>Dịch vụ</th><th>Nhà cung cấp</th><th>Mục đích</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Mua và khôi phục Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Thông báo cục bộ khi gần ngưỡng (trên thiết bị)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Tiện ích màn hình chính (trên thiết bị)</td></tr>
+</tbody>
+</table>
+<p>Ứng dụng liên kết tới các trang chính thức (Cục Thuế Quốc gia, Cơ quan Hưu trí Nhật Bản…); việc xử lý trên các trang đó tuân theo chính sách quyền riêng tư của từng trang. Chính sách quyền riêng tư của Apple có tại apple.com/legal/privacy.</p>
 <h2>6. Thời gian lưu giữ dữ liệu</h2>
 <p><strong>iOS:</strong> Các giá trị đã nhập và kịch bản đã lưu được giữ lại trên thiết bị cho đến khi ứng dụng này bị xóa khỏi thiết bị của bạn. Xóa ứng dụng sẽ xóa tất cả dữ liệu cục bộ (trừ khi được bao gồm trong bản sao lưu iCloud).</p>
 <h2>7. Quyền của bạn</h2>

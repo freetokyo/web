@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Ta aplikacja nie wyświetla żadnych reklam i nie sprzedaje Twoich informacji stronom trzecim.</p>
 <p>Informacje o dochodach, odliczeniach i inne, które wprowadzasz, są przetwarzane wyłącznie na urządzeniu i nigdy nie są przesyłane na serwer dewelopera.</p>
 <h2>2. Informacje, które przetwarzamy</h2>
-<p>2-1.</p>
-<p>Informacje, które wprowadzasz • Roczny dochód głowy gospodarstwa domowego i małżonka (wynagrodzenie/dochód z działalności gospodarczej) • Liczba i kategoria wiekowa osób na utrzymaniu • Różne odliczenia dochodowe (koszty medyczne, składki na ubezpieczenie społeczne, wzajemna pomoc małych przedsiębiorstw itp.</p>
-<p>) • Klasyfikacja gminy dla podatku lokalnego (funkcja Premium) • Nazwy/notatki zapisanych scenariuszy 2-2.</p>
-<p><strong>iOS:</strong> Informacje zbierane automatycznie • Data pierwszej instalacji/liczba uruchomień aplikacji (w celu zrozumienia korzystania z funkcji, tylko na urządzeniu) • Status zakupu subskrypcji (określany przez Apple StoreKit) 2-3.</p>
-<p>Informacje, które nie są zbierane • Informacje umożliwiające identyfikację osobistą, takie jak imię, adres, numer telefonu, adres e-mail • Dane lokalizacji GPS • Kontakty/książka adresowa • Identyfikator reklamowy (IDFA) • Dane biometryczne • Historia przeglądania / korzystanie z innych aplikacji • Dane zsynchronizowane w chmurze (ta aplikacja nie wykonuje żadnej transmisji do serwera)</p>
+<p><strong>2-1. Informacje, które wprowadzasz</strong></p>
+<ul>
+<li>Roczny dochód Twój i partnera</li>
+<li>Liczba i grupa wiekowa osób na utrzymaniu</li>
+<li>Zapisy miesięcznego wynagrodzenia, stawka godzinowa i godziny pracy</li>
+<li>Nazwy i warunki zapisanych scenariuszy</li>
+</ul>
+<p><strong>2-2. Informacje przetwarzane automatycznie na urządzeniu</strong></p>
+<ul>
+<li><strong>iOS:</strong> Czy kupiłeś Pro (ustala Apple StoreKit)</li>
+<li><strong>iOS:</strong> Diagnostyka awarii i wydajności zbierana na urządzeniu przez Apple MetricKit (pozostaje na urządzeniu, chyba że ją wyeksportujesz)</li>
+</ul>
+<p><strong>2-3. Informacje, których nie zbieramy</strong></p>
+<ul>
+<li>Imię i nazwisko, adres, telefon, e-mail ani inne dane identyfikujące</li>
+<li>Lokalizacja</li>
+<li>Kontakty</li>
+<li>Identyfikator reklamowy (IDFA)</li>
+<li>Historia przeglądania lub korzystanie z innych aplikacji</li>
+</ul>
 <h2>3. Cel wykorzystania informacji</h2>
-<p>Przetwarzane informacje są wykorzystywane wyłącznie do następujących celów.</p>
-<p><strong>iOS:</strong> • Obliczanie i przedstawianie podatku dochodowego, podatku lokalnego i składek na ubezpieczenie społeczne na podstawie systemu na 2026 rok, oraz wyświetlanie wynagrodzenia netto • Porównywanie i zapisywanie scenariuszy na podstawie gospodarstwa domowego • Lokalne powiadomienia przy zbliżaniu się do &quot;progu dochodowego&quot; • Określanie zastosowania subskrypcji (poprzez StoreKit)</p>
+<p>Informacje są używane wyłącznie w następujących celach.</p>
+<ul>
+<li>Obliczanie podatku dochodowego, lokalnego i ubezpieczenia społecznego oraz pokazywanie dochodu netto</li>
+<li>Prognoza końca roku z zapisów miesięcznych oraz porównywanie i zapisywanie scenariuszy</li>
+<li>Lokalne alerty przed progiem i widżet na ekranie początkowym</li>
+<li><strong>iOS:</strong> Ustalenie, czy Pro jest odblokowane (przez StoreKit)</li>
+</ul>
 <h2>4. Gdzie przechowywane są dane</h2>
 <p>Twoje dane są przechowywane w następujących miejscach.</p>
 <p>• Tylko na Twoim urządzeniu: wprowadzone wartości i zapisane scenariusze są przechowywane w UserDefaults i FileManager (lokalna pamięć na urządzeniu).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Plik PrivacyInfo.</p>
 <p>xcprivacy tej aplikacji deklaruje brak śledzenia (NSPrivacyTracking) i nie przeprowadza żadnego śledzenia przez strony trzecie.</p>
 <h2>5. Usługi stron trzecich</h2>
-<p>Usługi stron trzecich wykorzystywane przez tę aplikację są następujące.</p>
-<p>Wszystkie są usługami świadczonymi przez Apple Inc.</p>
-<p><strong>iOS:</strong> Usługa | Dostawca | Cel / StoreKit / App Store | Apple Inc.</p>
-<p>| Przetwarzanie zakupu subskrypcji / UserNotifications | Apple Inc.</p>
-<p>| Lokalne powiadomienia przy zbliżaniu się do &quot;progu&quot; (przetwarzanie na urządzeniu) Ta aplikacja zapewnia linki do zewnętrznych stron systemowych (Krajowa Agencja Podatkowa, Japońska Służba Emerytalna itp.</p>
-<p>), ale zachowanie na tych połączonych stronach jest regulowane przez własną politykę prywatności każdej strony.</p>
-<p>Zapoznaj się z apple.</p>
-<p>com/jp/legal/privacy w celu zapoznania się z polityką prywatności Apple.</p>
+<p><strong>iOS:</strong> Aplikacja korzysta z następujących usług zewnętrznych, wszystkich dostarczanych przez Apple Inc.</p>
+<table>
+<thead><tr><th>Usługa</th><th>Dostawca</th><th>Cel</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Zakup i przywracanie Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Lokalne alerty przed progiem (na urządzeniu)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widżet na ekranie początkowym (na urządzeniu)</td></tr>
+</tbody>
+</table>
+<p>Aplikacja prowadzi do oficjalnych stron (Krajowa Agencja Podatkowa, Japońska Służba Emerytalna i inne); na nich obowiązują ich własne polityki prywatności. Politykę prywatności Apple znajdziesz na apple.com/legal/privacy.</p>
 <h2>6. Okres przechowywania danych</h2>
 <p><strong>iOS:</strong> Wprowadzone wartości i zapisane scenariusze są przechowywane na urządzeniu do momentu usunięcia tej aplikacji z Twojego urządzenia. Usunięcie aplikacji usuwa wszystkie dane lokalne (z wyjątkiem sytuacji, gdy są zawarte w kopii zapasowej iCloud).</p>
 <h2>7. Twoje prawa</h2>

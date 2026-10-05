@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Deze app toont geen advertenties en verkoopt uw informatie niet aan derden.</p>
 <p>Inkomens-, aftrek- en andere informatie die u invoert, wordt alleen op het apparaat verwerkt en nooit doorgestuurd naar de server van de ontwikkelaar.</p>
 <h2>2. Informatie die wij verwerken</h2>
-<p>2-1.</p>
-<p>Informatie die u invoert • Jaarinkomen van het gezinshoofd en de partner (salaris/bedrijfsinkomen) • Aantal en leeftijdscategorie van afhankelijke personen • Diverse inkomensaftrekken (medische kosten, socialezekerheidspremies, wederzijdse hulp voor kleine bedrijven, enz.</p>
-<p>) • Gemeenteclassificatie voor gemeentebelasting (Premium-functie) • Namen/notities van opgeslagen scenario&#x27;s 2-2.</p>
-<p><strong>iOS:</strong> Automatisch verzamelde informatie • Datum van eerste installatie/aantal app-starts (om functiegebruik te begrijpen, alleen op het apparaat) • Status van abonnementsaankoop (bepaald door Apple StoreKit) 2-3.</p>
-<p>Niet-verzamelde informatie • Persoonlijk identificeerbare informatie zoals naam, adres, telefoonnummer, e-mailadres • GPS-locatiegegevens • Contacten/adresboek • Advertentie-ID (IDFA) • Biometrische gegevens • Browsegeschiedenis / gebruik van andere apps • Gegevens gesynchroniseerd naar de cloud (deze app voert geen enkele serveroverdracht uit)</p>
+<p><strong>2-1. Informatie die u invoert</strong></p>
+<ul>
+<li>Jaarinkomen van u en uw partner</li>
+<li>Aantal en leeftijdsgroep van afhankelijken</li>
+<li>Maandelijkse loongegevens, uurloon en gewerkte uren</li>
+<li>Namen en voorwaarden van opgeslagen scenario&#x27;s</li>
+</ul>
+<p><strong>2-2. Informatie die automatisch op het apparaat wordt verwerkt</strong></p>
+<ul>
+<li><strong>iOS:</strong> Of u Pro hebt gekocht (bepaald door Apple StoreKit)</li>
+<li><strong>iOS:</strong> Crash- en prestatiediagnoses die Apple MetricKit op het apparaat samenvat (blijven op het apparaat tenzij u ze exporteert)</li>
+</ul>
+<p><strong>2-3. Informatie die we niet verzamelen</strong></p>
+<ul>
+<li>Naam, adres, telefoonnummer, e-mailadres of andere identificerende gegevens</li>
+<li>Locatie</li>
+<li>Contacten</li>
+<li>Advertentie-ID (IDFA)</li>
+<li>Browsegeschiedenis of gebruik van andere apps</li>
+</ul>
 <h2>3. Doel van het gebruik van informatie</h2>
-<p>De verwerkte informatie wordt alleen gebruikt voor de volgende doeleinden.</p>
-<p><strong>iOS:</strong> • Berekening en presentatie van inkomstenbelasting, gemeentebelasting en socialezekerheidspremies op basis van het 2026-systeem, en weergave van het nettoloon • Huishoudgebaseerde scenariovergelijking en -opslag • Lokale meldingen bij nadering van een &quot;inkomensdrempel&quot; • Bepaling van de toepassing van het abonnement (via StoreKit)</p>
+<p>De informatie wordt alleen voor de volgende doelen gebruikt.</p>
+<ul>
+<li>Inkomstenbelasting, inwonersbelasting en sociale verzekering berekenen en het netto-inkomen tonen</li>
+<li>Het jaareinde voorspellen uit de maandgegevens, en scenario&#x27;s vergelijken en opslaan</li>
+<li>Lokale meldingen bij een naderende drempel en de widget op het beginscherm</li>
+<li><strong>iOS:</strong> Bepalen of Pro ontgrendeld is (via StoreKit)</li>
+</ul>
 <h2>4. Waar gegevens worden opgeslagen</h2>
 <p>Uw gegevens worden op de volgende locaties opgeslagen.</p>
 <p>• Alleen op uw apparaat: ingevoerde waarden en opgeslagen scenario&#x27;s worden opgeslagen in UserDefaults en FileManager (lokale opslag op het apparaat).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>De PrivacyInfo.</p>
 <p>xcprivacy van deze app verklaart geen tracking (NSPrivacyTracking), en voert geen tracking door derden uit.</p>
 <h2>5. Diensten van derden</h2>
-<p>De diensten van derden die door deze app worden gebruikt, zijn als volgt.</p>
-<p>Alle zijn diensten die worden geleverd door Apple Inc.</p>
-<p><strong>iOS:</strong> Dienst | Aanbieder | Doel / StoreKit / App Store | Apple Inc.</p>
-<p>| Verwerking van abonnementsaankoop / UserNotifications | Apple Inc.</p>
-<p>| Lokale meldingen bij nadering van een &quot;drempel&quot; (verwerking op het apparaat) Deze app biedt links naar externe systeempagina&#x27;s (Nationale Belastingdienst, Japanse Pensioendienst, enz.</p>
-<p>), maar het gedrag op die gelinkte sites wordt beheerst door het eigen privacybeleid van elke site.</p>
-<p>Raadpleeg apple.</p>
-<p>com/jp/legal/privacy voor het privacybeleid van Apple.</p>
+<p><strong>iOS:</strong> Deze app gebruikt de volgende diensten van derden, allemaal geleverd door Apple Inc.</p>
+<table>
+<thead><tr><th>Dienst</th><th>Aanbieder</th><th>Doel</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Pro kopen en herstellen</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Lokale meldingen bij een naderende drempel (op het apparaat)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget op het beginscherm (op het apparaat)</td></tr>
+</tbody>
+</table>
+<p>De app linkt naar officiële pagina&#x27;s (Nationale Belastingdienst, Japanse pensioendienst en andere); daar geldt het eigen privacybeleid van die sites. Het privacybeleid van Apple staat op apple.com/legal/privacy.</p>
 <h2>6. Bewaartermijn van gegevens</h2>
 <p><strong>iOS:</strong> Ingevoerde waarden en opgeslagen scenario&#x27;s worden op het apparaat bewaard totdat deze app van uw apparaat wordt verwijderd. Het verwijderen van de app verwijdert alle lokale gegevens (behalve wanneer opgenomen in een iCloud-back-up).</p>
 <h2>7. Uw rechten</h2>

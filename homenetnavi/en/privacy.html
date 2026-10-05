@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>This app displays no advertisements and does not sell your information to third parties.</p>
 <p>Income, deduction, and other information you enter is processed only on-device and is never transmitted to the developer&#x27;s server.</p>
 <h2>2. Information We Handle</h2>
-<p>2-1.</p>
-<p>Information you enter • Head of household&#x27;s and spouse&#x27;s annual income (salary/business income) • Number and age category of dependents • Various income deductions (medical expenses, social insurance premiums, small business mutual aid, etc.</p>
-<p>) • Resident tax municipality classification (Premium feature) • Names/notes of saved scenarios 2-2.</p>
-<p>Information automatically collected • First install date/launch count of the app (for understanding feature usage, on-device only) • Subscription purchase status (determined by Apple StoreKit) 2-3.</p>
-<p>Information not collected • Personally identifiable information such as name, address, phone number, email address • GPS location data • Contacts/address book • Advertising identifier (IDFA) • Biometric data • Browsing history / usage of other apps • Data synced to the cloud (this app performs no server transmission)</p>
+<p><strong>2-1. Information you enter</strong></p>
+<ul>
+<li>Your and your partner&#x27;s annual income</li>
+<li>The number and age group of dependents</li>
+<li>Monthly pay records, hourly wage and working hours</li>
+<li>Names and conditions of saved scenarios</li>
+</ul>
+<p><strong>2-2. Information handled automatically on the device</strong></p>
+<ul>
+<li>Whether you have purchased Pro (determined by Apple StoreKit)</li>
+<li>Crash and performance diagnostics aggregated on the device by Apple MetricKit (kept on the device; it leaves only if you export it)</li>
+</ul>
+<p><strong>2-3. Information we do not collect</strong></p>
+<ul>
+<li>Name, address, phone number, email address or other identifying information</li>
+<li>Location</li>
+<li>Contacts</li>
+<li>Advertising identifier (IDFA)</li>
+<li>Browsing history or use of other apps</li>
+</ul>
 <h2>3. Purpose of Use of Information</h2>
-<p>The information handled is used only for the following purposes.</p>
-<p>• Calculating and presenting income tax, resident tax, and social insurance premiums based on the 2026 system, and displaying take-home pay • Household-based scenario comparison and saving • Local notifications when approaching an &quot;income threshold&quot; • Determining subscription application (via StoreKit)</p>
+<p>The information is used only for the following purposes.</p>
+<ul>
+<li>Calculating income tax, residence tax and social insurance, and showing take-home pay</li>
+<li>Projecting the year-end from monthly records, and comparing and saving scenarios</li>
+<li>Local alerts when a wall gets close, and the home screen widget</li>
+<li>Deciding whether Pro is unlocked (via StoreKit)</li>
+</ul>
 <h2>4. Where Data Is Stored</h2>
 <p>Your data is stored in the following locations.</p>
 <p>• On your device only: entered values and saved scenarios are stored in UserDefaults and FileManager (on-device local storage).</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>This app&#x27;s PrivacyInfo.</p>
 <p>xcprivacy declares no tracking (NSPrivacyTracking), and it performs no third-party tracking.</p>
 <h2>5. Third-Party Services</h2>
-<p>The third-party services used by this app are as follows.</p>
-<p>All are services provided by Apple Inc.</p>
-<p>Service | Provider | Purpose / StoreKit / App Store | Apple Inc.</p>
-<p>| Subscription purchase processing / UserNotifications | Apple Inc.</p>
-<p>| Local notifications when approaching a &quot;threshold&quot; (on-device processing) This app provides links to external system pages (National Tax Agency, Japan Pension Service, etc.</p>
-<p>), but behavior on those linked sites is governed by each site&#x27;s own privacy policy.</p>
-<p>Please refer to apple.</p>
-<p>com/jp/legal/privacy for Apple&#x27;s privacy policy.</p>
+<p>The third-party services this app uses are listed below. All are provided by Apple Inc.</p>
+<table>
+<thead><tr><th>Service</th><th>Provider</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Purchasing and restoring Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Local alerts when a wall gets close (on-device)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Home screen widget (on-device)</td></tr>
+</tbody>
+</table>
+<p>The app links to official pages (National Tax Agency, Japan Pension Service and others); what happens on those sites is governed by their own privacy policies. For Apple&#x27;s privacy policy, see apple.com/legal/privacy.</p>
 <h2>6. Data Retention Period</h2>
 <p>Entered values and saved scenarios are retained on-device until this app is deleted from your device. Deleting the app deletes all local data (except when included in an iCloud backup).</p>
 <h2>7. Your Rights</h2>

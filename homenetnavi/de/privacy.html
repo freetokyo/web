@@ -563,14 +563,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Diese App zeigt keine Werbung an und verkauft deine Informationen nicht an Dritte.</p>
 <p>Einkommens-, Abzugs- und andere Informationen, die du eingibst, werden nur auf dem Gerät verarbeitet und niemals an den Server des Entwicklers übertragen.</p>
 <h2>2. Informationen, die wir verarbeiten</h2>
-<p>2-1.</p>
-<p>Informationen, die du eingibst • Jahreseinkommen des Haushaltsvorstands und des Ehepartners (Gehalt/Geschäftseinkommen) • Anzahl und Altersklasse der Angehörigen • Verschiedene Einkommensabzüge (Arztkosten, Sozialversicherungsbeiträge, Kleinunternehmens-Gegenseitigkeitsversicherung usw.</p>
-<p>) • Gemeindeklassifizierung für die Gemeindesteuer (Premium-Funktion) • Namen/Notizen gespeicherter Szenarien 2-2.</p>
-<p><strong>iOS:</strong> Automatisch erfasste Informationen • Datum der Erstinstallation/Anzahl der App-Starts (zum Verständnis der Funktionsnutzung, nur auf dem Gerät) • Status des Abonnementkaufs (bestimmt durch Apple StoreKit) 2-3.</p>
-<p>Nicht erfasste Informationen • Personenbezogene Daten wie Name, Adresse, Telefonnummer, E-Mail-Adresse • GPS-Standortdaten • Kontakte/Adressbuch • Werbekennung (IDFA) • Biometrische Daten • Browserverlauf / Nutzung anderer Apps • In der Cloud synchronisierte Daten (diese App führt keine Serverübertragung durch)</p>
+<p><strong>2-1. Von Ihnen eingegebene Informationen</strong></p>
+<ul>
+<li>Jahreseinkommen von Ihnen und Ihrem Partner</li>
+<li>Anzahl und Altersgruppe der Unterhaltsberechtigten</li>
+<li>Monatliche Gehaltswerte, Stundenlohn und Arbeitszeit</li>
+<li>Namen und Bedingungen gespeicherter Szenarien</li>
+</ul>
+<p><strong>2-2. Automatisch auf dem Gerät verarbeitete Informationen</strong></p>
+<ul>
+<li><strong>iOS:</strong> Ob Sie Pro gekauft haben (von Apple StoreKit festgestellt)</li>
+<li><strong>iOS:</strong> Absturz- und Leistungsdiagnosen, die Apple MetricKit auf dem Gerät zusammenfasst (bleiben auf dem Gerät, außer Sie exportieren sie)</li>
+</ul>
+<p><strong>2-3. Informationen, die wir nicht erheben</strong></p>
+<ul>
+<li>Name, Adresse, Telefonnummer, E-Mail-Adresse oder andere identifizierende Angaben</li>
+<li>Standort</li>
+<li>Kontakte</li>
+<li>Werbe-ID (IDFA)</li>
+<li>Browserverlauf oder Nutzung anderer Apps</li>
+</ul>
 <h2>3. Verwendungszweck der Informationen</h2>
-<p>Die verarbeiteten Informationen werden nur für folgende Zwecke verwendet.</p>
-<p><strong>iOS:</strong> • Berechnung und Darstellung von Einkommensteuer, Gemeindesteuer und Sozialversicherungsbeiträgen basierend auf dem System für 2026 sowie Anzeige des Nettolohns • Haushaltsbasierter Szenarienvergleich und -speicherung • Lokale Benachrichtigungen bei Annäherung an eine &quot;Einkommensschwelle&quot; • Bestimmung der Abonnementanwendung (über StoreKit)</p>
+<p>Die Informationen werden nur für folgende Zwecke verwendet.</p>
+<ul>
+<li>Berechnung von Einkommensteuer, Einwohnersteuer und Sozialversicherung sowie Anzeige des Nettoeinkommens</li>
+<li>Jahresprognose aus den Monatswerten sowie Vergleich und Speichern von Szenarien</li>
+<li>Lokale Hinweise vor einer Schwelle und das Widget auf dem Home-Bildschirm</li>
+<li><strong>iOS:</strong> Feststellung, ob Pro freigeschaltet ist (über StoreKit)</li>
+</ul>
 <h2>4. Wo Daten gespeichert werden</h2>
 <p>Deine Daten werden an folgenden Orten gespeichert.</p>
 <p>• Nur auf deinem Gerät: eingegebene Werte und gespeicherte Szenarien werden in UserDefaults und FileManager (lokaler Speicher auf dem Gerät) gespeichert.</p>
@@ -582,14 +602,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>Die PrivacyInfo.</p>
 <p>xcprivacy dieser App erklärt kein Tracking (NSPrivacyTracking), und sie führt kein Tracking durch Dritte durch.</p>
 <h2>5. Dienste von Drittanbietern</h2>
-<p>Die von dieser App verwendeten Dienste von Drittanbietern sind wie folgt.</p>
-<p>Alle sind Dienste von Apple Inc.</p>
-<p><strong>iOS:</strong> Dienst | Anbieter | Zweck / StoreKit / App Store | Apple Inc.</p>
-<p>| Verarbeitung des Abonnementkaufs / UserNotifications | Apple Inc.</p>
-<p>| Lokale Benachrichtigungen bei Annäherung an eine &quot;Schwelle&quot; (Verarbeitung auf dem Gerät) Diese App bietet Links zu externen Systemseiten (Nationale Steuerbehörde, Japanische Rentenversicherung usw.</p>
-<p>), aber das Verhalten auf diesen verlinkten Seiten unterliegt der jeweiligen Datenschutzerklärung der jeweiligen Website.</p>
-<p>Bitte beziehe dich auf apple.</p>
-<p>com/jp/legal/privacy für Apples Datenschutzerklärung.</p>
+<p><strong>iOS:</strong> Diese App nutzt die folgenden Drittanbieterdienste. Alle werden von Apple Inc. bereitgestellt.</p>
+<table>
+<thead><tr><th>Dienst</th><th>Anbieter</th><th>Zweck</th></tr></thead>
+<tbody>
+<tr><td>StoreKit / App Store</td><td>Apple Inc.</td><td>Kauf und Wiederherstellung von Pro</td></tr>
+<tr><td>UserNotifications</td><td>Apple Inc.</td><td>Lokale Hinweise vor einer Schwelle (auf dem Gerät)</td></tr>
+<tr><td>WidgetKit</td><td>Apple Inc.</td><td>Widget auf dem Home-Bildschirm (auf dem Gerät)</td></tr>
+</tbody>
+</table>
+<p>Die App verlinkt auf offizielle Seiten (Nationale Steuerbehörde, Japanische Rentenversicherung u. a.); dort gelten deren eigene Datenschutzerklärungen. Die Datenschutzerklärung von Apple finden Sie unter apple.com/legal/privacy.</p>
 <h2>6. Aufbewahrungsdauer der Daten</h2>
 <p><strong>iOS:</strong> Eingegebene Werte und gespeicherte Szenarien werden auf dem Gerät aufbewahrt, bis diese App von deinem Gerät gelöscht wird. Das Löschen der App löscht alle lokalen Daten (außer wenn sie in einem iCloud-Backup enthalten sind).</p>
 <h2>7. Deine Rechte</h2>
