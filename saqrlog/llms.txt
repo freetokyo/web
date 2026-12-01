@@ -1,6 +1,6 @@
 # Saqrlog（サクルログ）
 
-> 鷹匠のための完全オフライン台帳 iOS アプリ。1 羽ごとに体重・給餌・訓練・狩りを日々記録し、飛翔前のコンディションを数字で管理。アカウント不要・データ収集なし。العربية（RTL）/ اردو / English / 日本語対応。
+> 鷹匠のための完全オフライン台帳 iOS アプリ。1 羽ごとに体重・給餌・訓練・狩りを日々記録し、飛翔前のコンディションを数字で管理。アカウント不要・データ収集なし。العربية（RTL）/ اردو / English / 日本語 / Deutsch / Español / Français 対応。
 
 Web: https://freetokyolabs.com/saqrlog/
 App Store: https://apps.apple.com/app/id6789535072
