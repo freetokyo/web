@@ -574,7 +574,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
         </div>
       </a>
     </div>
-    <p class="hero__note">iOS 17以降対応 · iCloudサインイン必要 · 無料で始められます</p>
+    <p class="hero__note">iOS 17以降対応 · 家族共有は iCloud が必要 · 無料で始められます</p>
   </div>
 </section>
 
@@ -597,7 +597,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
           <div class="feature-icon feature-icon--blue">📷</div>
           <div class="feature-text">
             <h3>写真タイムライン</h3>
-            <p>家族が現地の様子を投稿。撮影した写真を時系列で記録し、過去と現在を見比べて変化を把握できます。</p>
+            <p>現地の様子を写真で記録。日付順に並べて、過去と現在を見比べて変化を把握できます。</p>
           </div>
         </div>
       </div>
@@ -626,8 +626,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
         <div class="feature-row">
           <div class="feature-icon feature-icon--purple">👥</div>
           <div class="feature-text">
-            <h3>家族で共有</h3>
-            <p>招待コードを送るだけで、ご家族のアプリにも同じ物件が表示されます。写真・チェック・書類は各自の端末に保存され、家族間の自動同期は今後のアップデートで対応予定です。</p>
+            <h3>家族に報告・記録を受け渡す</h3>
+            <p>帰省のあとは、済ませた点検・写真・次にやることを1通の報告にして、LINEやメールで家族に送れます（受け取る側はアプリ不要）。招待コードを送るとご家族のアプリにも同じ物件（名前・住所・築年）が表示され、帰省の記録・点検の完了・家族のタスクはファイルで渡して取り込めます。写真・書類は各自の端末に保存され、自動では同期されません。</p>
           </div>
         </div>
       </div>
@@ -686,7 +686,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
       <p class="t-body mt-8">写真・チェック・書類はお使いの端末に保存されます。バックアップは設定画面から書き出せます。</p>
     </div>
 
-    <div class="pricing-grid">
+    <div class="pricing-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:760px;margin-inline:auto">
 
       <!-- Free -->
       <div class="pricing-card">
@@ -699,55 +699,39 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
           <li>物件 1件まで</li>
           <li>写真 50枚 / 物件</li>
           <li>書類スキャン 月3件</li>
-          <li>家族メンバー 2名まで</li>
-          <li>手動バックアップ（月1回）</li>
+          <li>物件を見られる家族 2名まで</li>
+          <li>変化の確認 月1回</li>
         </ul>
-        <a class="btn btn--outline btn--block" href="#">App Storeで入手</a>
+        <a class="btn btn--outline btn--block" href="https://apps.apple.com/jp/app/id6764244913">App Storeで入手</a>
       </div>
 
-      <!-- Premium -->
+      <!-- Premium（買い切り） -->
       <div class="pricing-card pricing-card--featured">
         <div class="pricing-card__recommended">
-          <span class="badge badge--orange">おすすめ</span>
+          <span class="badge badge--orange">買い切り</span>
         </div>
         <div>
           <div class="pricing-card__name">プレミアム</div>
-          <div class="pricing-card__price mt-8">¥240<span> / 月</span></div>
-          <div class="pricing-card__alt">または ¥1,900 / 年（約34%お得）</div>
+          <div class="pricing-card__price mt-8">¥2,400<span>（買い切り）</span></div>
+          <div class="pricing-card__alt">一度の購入でずっと使えます・自動更新なし</div>
         </div>
         <ul class="pricing-card__features">
           <li>物件数 無制限</li>
           <li>写真枚数 無制限</li>
-          <li>書類スキャン 無制限 + OCR</li>
-          <li>家族メンバー 最大6名</li>
-          <li>写真の変化の確認 無制限</li>
-          <li>月次レポートのPDF出力</li>
+          <li>書類スキャン 無制限</li>
+          <li>物件を見られる家族 最大6名</li>
+          <li>変化の確認 無制限</li>
+          <li>管理の記録レポート（PDF）</li>
+          <li>App Store ファミリー共有で家族も利用可</li>
         </ul>
-        <a class="btn btn--primary btn--block" href="#">今すぐ始める</a>
-      </div>
-
-      <!-- Family -->
-      <div class="pricing-card">
-        <div>
-          <div class="pricing-card__name">ファミリー</div>
-          <div class="pricing-card__price mt-8">¥3,400<span> / 年</span></div>
-          <div class="pricing-card__alt">最大6アカウント（App Store ファミリー共有）</div>
-        </div>
-        <ul class="pricing-card__features">
-          <li>プレミアムの全機能</li>
-          <li>最大6名でプランを共有</li>
-          <li>1人あたり約¥567 / 年</li>
-          <li>App Storeファミリー共有対応</li>
-          <li>月次レポートのPDF出力</li>
-        </ul>
-        <a class="btn btn--outline btn--block" href="#">App Storeで入手</a>
+        <a class="btn btn--primary btn--block" href="https://apps.apple.com/jp/app/id6764244913">App Storeで入手</a>
       </div>
 
     </div>
 
     <p class="pricing-note">
       購入はApp Storeを通じて行われ、Appleの利用規約が適用されます。<br>
-      自動更新サブスクリプションはいつでもキャンセルできます（iPhone「設定」→「Apple ID」→「サブスクリプション」）。
+      プレミアムは買い切りです。購入時に一度だけ請求され、自動更新はありません。価格は地域により異なります。
     </p>
   </div>
 </section>

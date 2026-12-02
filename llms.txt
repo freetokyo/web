@@ -48,7 +48,7 @@
 
 ### Life（くらし）
 
-- [IeKan（家看）](https://freetokyolabs.com/iekan/): 離れて暮らす家族で実家を見守る iOS アプリ。写真タイムライン、季節のチェックリスト、書類スキャン、家族共有、シンプルモード。
+- [IeKan（家看）](https://freetokyolabs.com/iekan/): 離れて暮らす家族で実家を見守る iOS アプリ。写真タイムライン、季節のチェックリスト、登記・税のチェック、書類スキャン、帰省の報告と記録の受け渡し、シンプルモード。
   - App Store: https://apps.apple.com/app/id6764244913
   - 詳細: https://freetokyolabs.com/iekan/llms.txt
 - [PrintSummary / プリサマ](https://freetokyolabs.com/printmemo/): 学校プリントを撮るだけで OCR が読み取り、締切と提出状況をまとめて管理する iOS アプリ。家族カレンダー連携対応。
