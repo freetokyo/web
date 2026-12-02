@@ -489,6 +489,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <p>In-app purchases (Full Access) are processed by Apple’s App Store. We do not receive or store payment or card information.</p>
 <h2>6. Contact</h2>
 <p>For questions about this policy, contact <a href="mailto:support@freetokyolabs.com">support@freetokyolabs.com</a>.</p>
+
+<section class="ftlegal">
+<h2 id="android-privacy">How the Android version handles your data</h2>
+<p>The following describes the Android version (Android 9.0 and later). Everything above applies to iOS; only the points below differ on Android.</p>
+<p>Your records are stored in a local database (Room) on your device. They are never sent to the developer's servers.</p>
+<p>Google cloud backup is disabled (<code>allowBackup="false"</code>). Direct device-to-device transfer when you change phones follows the Android default. If you do not want a copy to leave the device, exclude this app during transfer.</p>
+<p>When you move to a new phone by direct device-to-device transfer (cable or wireless), only the asset ledger and record database and your in-app settings (such as the heir composition and PDF settings) are carried over. Your purchase record is not: the new device asks Google Play for your purchase status again. The transfer happens between your two devices and never passes through the developer's servers. You can also move your data by hand with a JSON file exported from Settings → Backup (free).</p>
+<p>The only external services used are Google Play Billing (purchases) and Google Play In-app Review (rating prompt). Google processes all payments; card details never reach the developer.</p>
+<p>The Android version does not hold the network permission (<code>INTERNET</code>) at all. The ledger, charts, the asset inventory PDF and CSV, and the inheritance tax estimate all run on your device, and the app itself never communicates externally — when you buy, it is the Google Play Store app that talks to the network.</p>
+<p>Uninstalling the app deletes the data on your device.</p>
+</section>
+
 <section class="ftlegal">
 <h2>Controller, contact and your rights</h2>
 <p>This app is provided by Freetokyo Labs, which acts as the data controller. For any question about this policy or about personal data, contact support@freetokyolabs.com. We normally reply within five business days.</p>
