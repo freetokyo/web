@@ -1,0 +1,3 @@
+このリポは push ＝ 公開。自動コミット（Stop hook）は commit だけ行い、push しない。
+公開してよい状態になったら手で: git push -u origin main
+仕組み: ~/freetokyo-claude/tools/autocommit_guard.sh の fg_push（2026-12-04・E-16）。この目印を消すと自動 push に戻る。
