@@ -1,53 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://freetokyolabs.com/kartella/</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/kartella/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/kartella/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/kartella/" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/kartella/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/kartella/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/kartella/en/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/kartella/privacy.html" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/kartella/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/kartella/terms.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/kartella/en/terms.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/kartella/terms.html" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/kartella/support.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/kartella/support.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/kartella/en/support.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/kartella/support.html" />
-  </url>
   <url><loc>https://freetokyolabs.com/kartella/llms.txt</loc></url>
-  <url>
-    <loc>https://freetokyolabs.com/kartella/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/kartella/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/kartella/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/kartella/" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/kartella/en/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/kartella/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/kartella/en/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/kartella/privacy.html" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/kartella/en/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/kartella/terms.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/kartella/en/terms.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/kartella/terms.html" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/kartella/en/support.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/kartella/support.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/kartella/en/support.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/kartella/support.html" />
-  </url>
 </urlset>

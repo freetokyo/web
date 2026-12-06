@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trero vs Strong vs Hevy — Why Choose Trero as Your Workout Tracker</title>
+<title>Trero vs Strong vs Hevy — Per què triar Trero per registrar els entrenaments</title>
 <meta name="description" content="Comparació de Trero amb Strong i Hevy: reutilització dels valors anteriors, registre de sèries a l&#x27;Apple Watch al pla gratuït, i composició corporal i objectius per exercici en una sola app.">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <link rel="canonical" href="https://freetokyolabs.com/trero/ca/compare.html">
@@ -45,7 +45,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/trero/compare.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Freetokyo Labs">
-<meta property="og:title" content="Trero vs Strong vs Hevy — Why Choose Trero as Your Workout Tracker">
+<meta property="og:title" content="Trero vs Strong vs Hevy — Per què triar Trero per registrar els entrenaments">
 <meta property="og:description" content="Comparació de Trero amb Strong i Hevy: reutilització dels valors anteriors, registre de sèries a l&#x27;Apple Watch al pla gratuït, i composició corporal i objectius per exercici en una sola app.">
 <meta property="og:url" content="https://freetokyolabs.com/trero/ca/compare.html">
 <meta property="og:image" content="https://freetokyolabs.com/trero/og-image-spatial.png">
@@ -86,7 +86,7 @@
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Trero vs Strong vs Hevy — Why Choose Trero as Your Workout Tracker">
+<meta name="twitter:title" content="Trero vs Strong vs Hevy — Per què triar Trero per registrar els entrenaments">
 <meta name="twitter:description" content="Comparació de Trero amb Strong i Hevy: reutilització dels valors anteriors, registre de sèries a l&#x27;Apple Watch al pla gratuït, i composició corporal i objectius per exercici en una sola app.">
 <meta name="twitter:image" content="https://freetokyolabs.com/trero/og-image-spatial.png">
 <meta name="theme-color" content="#1d1d1f">
@@ -101,7 +101,7 @@
       --color-surface: #ffffff;
       --color-text: #1d1d1f;
       --color-text-sub: #515154;
-      --color-text-mute: #86868b;
+      --color-text-mute: #6e6e73;   /* #86868b は #f5f5f7 上で 3.33:1（2026-12-06 A11Y-001） */
       --color-border: rgba(0,0,0,0.08);
       --color-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.06);
       --color-shadow-hover: 0 4px 12px rgba(0,0,0,0.08), 0 16px 40px rgba(0,0,0,0.12);
@@ -109,7 +109,7 @@
       --color-life:   #FF9F0A;
       --color-money:  #5E5CE6;
       --color-work:   #0A84FF;
-      --color-accent: #0A84FF;
+      --color-accent: #0066cc;      /* 文字に使う青。#0A84FF は #f5f5f7 上で 3.35:1 */
       --radius-sm: 12px;
       --radius-md: 18px;
       --radius-lg: 28px;
@@ -129,6 +129,7 @@
         --color-text: #f5f5f7;
         --color-text-sub: #c7c7cc;
         --color-text-mute: #8e8e93;
+        --color-accent: #0A84FF;      /* ダークは従来どおり（#000 上で 5.76:1） */
         --color-border: rgba(255,255,255,0.12);
         --color-shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px rgba(0,0,0,0.4);
         --color-shadow-hover: 0 4px 12px rgba(0,0,0,0.5), 0 16px 40px rgba(0,0,0,0.6);
@@ -170,7 +171,7 @@
     .nav__links a { color: var(--color-text-sub); font-size: 14px; }
     @media (max-width: 720px) { .nav__links a:nth-child(n+5) { display: none; } }
     .nav__item { position: relative; display: flex; align-items: center; height: 52px; }
-    .nav__item > a::after { content: "▾"; font-size: 9px; margin-left: 4px; opacity: .5; }
+    .nav__item > a::after { content: "▾"; font-size: 9px; margin-inline-start: 4px; opacity: .5; }
     .nav__drop { position: absolute; top: 100%; left: 0; padding-top: 8px; opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity .16s ease, transform .16s ease, visibility .16s; z-index: 60; }
     .nav__item:hover .nav__drop, .nav__item:focus-within .nav__drop { opacity: 1; visibility: visible; transform: translateY(0); }
     .nav__drop-inner { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, auto); gap: 2px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 14px; box-shadow: var(--color-shadow-hover); padding: 8px; }
@@ -317,13 +318,13 @@
     .faq details { background: var(--color-surface); border-radius: var(--radius-md); padding: 18px 22px; box-shadow: var(--color-shadow); }
     .faq summary { font-weight: 600; cursor: pointer; list-style: none; }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; float: right; font-size: 22px; color: var(--color-text-mute); transition: transform .2s; }
+    .faq summary::after { content: "+"; float: inline-end; font-size: 22px; color: var(--color-text-mute); transition: transform .2s; }
     .faq details[open] summary::after { content: "−"; }
     .faq p { margin-top: 10px; color: var(--color-text-sub); }
 
     /* Footer */
     .footer { padding: var(--space-4) 0; text-align: center; border-top: 1px solid var(--color-border); margin-top: var(--space-5); color: var(--color-text-mute); font-size: 13px; }
-    .footer a { color: var(--color-text-sub); margin: 0 8px; display: inline-block; padding: 12px 4px; }
+    .footer a { color: var(--color-text-sub); margin: 0 8px; display: inline-block; padding: 12px 4px; min-width: 24px; text-align: center; }
 
 /* ------------------------------------------------------------------
    本文（各アプリページ）用の互換レイヤ。
@@ -375,6 +376,11 @@
   .ftfacts table th:first-child{width:38%}
 }
 .ftbody img{max-width:100%;height:auto;border-radius:var(--radius-sm)}
+/* 表は画面より広くなりうる（語の長い de/nl/sv の比較表で +386px）。表だけを横に送る（LAY-002） */
+.ftbody table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ftbody table:not(:has(tr>:nth-child(3))){display:table}
+/* 区切りの無い長い行で段落がはみ出していた（112 ページ・LAY-003） */
+.ftbody p,.ftbody li,.ftbody dd,.ftbody td{overflow-wrap:anywhere}
 [dir="rtl"] .ftbody th,[dir="rtl"] .ftbody td{text-align:start}
 
 /* お知らせバナー */
@@ -408,6 +414,21 @@
   .nav__brand .nav__logo{font-size:14px}
   .nav__cta{font-size:13px;padding:6px 12px;white-space:nowrap}
   .nav__inner{gap:8px}
+}
+/* Esc で閉じたドロップダウン（chrome.NAV_JS）。:focus-within より後に置いて勝たせる */
+.nav__item.is-closed .nav__drop{opacity:0;visibility:hidden}
+/* 閉じたドロップダウンは場所を取らせない。visibility:hidden だけだと右側のカテゴリが画面の
+   右端を越えたまま残り、768〜1440px で横スクロールが出る（2026-12-06 最終確認）。
+   開くときのフェードは @starting-style で残す（未対応ブラウザは即表示になるだけ） */
+.nav__item:not(:hover):not(:focus-within) .nav__drop,.nav__item.is-closed .nav__drop{display:none}
+@starting-style{.nav__item:hover .nav__drop,.nav__item:focus-within .nav__drop{opacity:0;transform:translateY(4px)}}
+@media (max-width: 720px){
+  /* 押下領域 24px 以上（WCAG 2.5.8）。続きがあることを右端のフェードで示す（UI-004） */
+  .nav__links a{display:inline-block;padding:10px 4px}
+  .nav__links{-webkit-mask-image:linear-gradient(to right,#000 82%,transparent);
+    mask-image:linear-gradient(to right,#000 82%,transparent)}
+  [dir="rtl"] .nav__links{-webkit-mask-image:linear-gradient(to left,#000 82%,transparent);
+    mask-image:linear-gradient(to left,#000 82%,transparent)}
 }
 .ftlegal{margin-top:32px;padding-top:8px;border-top:1px solid var(--color-border)}
 .ftlegal h2{margin-top:16px}
@@ -489,6 +510,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .ftcta h2{margin:0 0 6px;border:0;padding:0;font-size:20px}
 .ftcta p{margin:0 0 16px;color:var(--color-text-sub);font-size:15px}
 .ftcta__price{display:block;margin-top:10px;font-size:13px;color:var(--color-text-mute)}
+.ftcta__req{display:block;margin-top:4px;font-size:13px;color:var(--color-text-mute)}
 /* App Store と Google Play の両方で配信しているときは2つ並ぶ。狭い画面では折り返す */
 .ftcta__btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 /* App Store 側はリンク先の規則（下の「App Store 導線」）で丸いピルになる。
@@ -528,14 +550,73 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
   background:var(--color-surface)}
 .ftshot figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--color-text-sub)}
 @media (max-width:520px){.ftshot{width:158px}}
+
+/* ------------------------------------------------------------------
+   本文互換レイヤ その2（2026-12-06 UI-003）
+   本文は 64 本とも手書きで、元ページの CSS は共通版に置き換えてある。
+   よく使われていたのに規則が無かったクラスを、共通の見た目に寄せて受ける
+   （293 ページで本文のクラスの半分以上に規則が無く、カードや CTA が素の文字列になっていた）。
+   ------------------------------------------------------------------ */
+.ftbody :is(.grid,.features-grid,.feature-grid,.pricing-grid,.guide-grid,.steps,.plans){
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px;margin:16px 0}
+.ftbody :is(.feature-card,.plan-card,.pricing-card,.contact-card,.guide-card,.contact-box,
+  .highlight-box,.callout,.section-card,.step,.feat,.share-section,.contact-banner,.lang-panel,.contact){
+  background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);
+  padding:18px 20px;margin:14px 0;box-shadow:var(--color-shadow)}
+.ftbody :is(.grid,.features-grid,.feature-grid,.pricing-grid,.guide-grid,.steps)>*{margin:0}
+.ftbody .callout{border-inline-start:4px solid var(--brand-1,var(--color-accent))}
+.ftbody :is(.plan-card,.pricing-card).featured{border:2px solid var(--brand-1,var(--color-accent))}
+.ftbody :is(.subtitle,.section-lead,.section-sub,.sub,.plan-desc,.faq-answer,.faq-body,.a){
+  color:var(--color-text-sub)}
+.ftbody :is(.muted,.meta,.updated,.hashtags,.disclaimer,.stat-label){
+  color:var(--color-text-mute);font-size:14px}
+.ftbody :is(.eyebrow,.section-label,.tag,.feature-tag,.pill,.meta-pill,.plan-badge,.badge--green){
+  display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;
+  background:rgba(0,0,0,.05);color:var(--color-text-sub);margin:2px}
+@media (prefers-color-scheme:dark){
+  .ftbody :is(.eyebrow,.section-label,.tag,.feature-tag,.pill,.meta-pill,.plan-badge,.badge--green){
+    background:rgba(255,255,255,.08)}}
+.ftbody :is(.feature-icon,.icon,.ico){font-size:28px;line-height:1;margin-bottom:8px}
+.ftbody .app-icon{display:block;margin:0 auto 12px;border-radius:22%}
+.ftbody :is(.cta-row,.hero-cta,.hero__cta,.cta-group,.share-btns,.hero-meta,.legal-links,
+  .stats-bar,.stats-inner,.topnav,.topbar,.lang-switch,.language-switch,.langs){
+  display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:center;margin:16px 0}
+.ftbody :is(.btn-secondary,.secondary,.ghost,.btn--ghost,.btn-outline,.share-btn,.lang-button){
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;
+  border:1px solid var(--color-border);border-radius:999px;color:var(--color-text);font-weight:600;
+  background:var(--color-surface);text-decoration:none}
+.ftbody :is(.lang-button,.legal-links a){min-height:44px;display:inline-flex;align-items:center;padding:8px 12px}
+.ftbody .is-active{font-weight:700;border-color:var(--brand-1,var(--color-accent))}
+.ftbody :is(.badge-sub){display:block;font-size:11px;opacity:.85;line-height:1.2}
+.ftbody :is(.badge-main){display:block;font-size:17px;font-weight:600;line-height:1.2}
+.ftbody :is(.stat-num,.plan-price,.price){font-size:24px;font-weight:700;line-height:1.3}
+.ftbody .plan-name{font-weight:700;font-size:17px}
+.ftbody :is(.q,.faq-category,.category-title){font-weight:700;margin-top:18px}
+.ftbody :is(.step-num,.article-num,.step__num,.num){font-weight:700;color:var(--brand-1,var(--color-accent))}
+.ftbody td:is(.y,.n,.no,.c){text-align:center}
+.ftbody td.y{color:#1b7f3b;font-weight:700}
+.ftbody td:is(.n,.no){color:var(--color-text-mute)}
+@media (prefers-color-scheme:dark){.ftbody td.y{color:#5fd07c}}
+.ftbody .shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px}
+.ftbody .shots img{max-width:240px;flex:0 0 auto}
+
+/* 段の飛んだ見出し（h1 の次が h3）は段だけ詰め、見た目は元の段のまま（2026-12-06 A11Y-003）。
+   fthN の N が元の段 */
+.ftbody h2.fth3{font-size:16px;margin:24px 0 8px;padding-bottom:0;border-bottom:0}
+.ftbody h3.fth4,.ftbody h2.fth4{font-size:1em;margin:20px 0 6px;padding-bottom:0;border-bottom:0}
+
+/* 単独で置かれたリンクのタップ領域（2026-12-06 最終確認）。ナビのカテゴリ名は 22px、
+   連絡先のメールは 20px の高さしか無かった（WCAG 2.5.8 は 24px）。本文中のリンクは対象外 */
+.nav__item>a{padding-block:11px}
+.ftbody a[href^="mailto:"]{display:inline-block;padding-block:3px}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Trero", "description": "Comparació de Trero amb Strong i Hevy: reutilització dels valors anteriors, registre de sèries a l'Apple Watch al pla gratuït, i composició corporal i objectius per exercici en una sola app.", "inLanguage": "ca", "operatingSystem": "iOS 17.0+, watchOS, Android 9.0+", "applicationCategory": "HealthApplication", "url": "https://freetokyolabs.com/trero/ca/compare.html", "image": "https://freetokyolabs.com/trero/og-image-spatial.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6760746164", "sameAs": ["https://apps.apple.com/app/id6760746164", "https://play.google.com/store/apps/details?id=com.chen.trero"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Trero", "item": "https://freetokyolabs.com/trero/ca/"}, {"@type": "ListItem", "position": 3, "name": "Trero vs Strong vs Hevy — Why Choose Trero as Your Workout Tracker", "item": "https://freetokyolabs.com/trero/ca/compare.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Trero", "description": "Comparació de Trero amb Strong i Hevy: reutilització dels valors anteriors, registre de sèries a l'Apple Watch al pla gratuït, i composició corporal i objectius per exercici en una sola app.", "inLanguage": "ca", "operatingSystem": "iOS 17.0+, watchOS, Android 9.0+", "applicationCategory": "HealthApplication", "url": "https://freetokyolabs.com/trero/ca/", "image": "https://freetokyolabs.com/trero/og-image-spatial.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6760746164", "sameAs": ["https://apps.apple.com/app/id6760746164", "https://play.google.com/store/apps/details?id=com.chen.trero"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Trero", "item": "https://freetokyolabs.com/trero/ca/"}, {"@type": "ListItem", "position": 3, "name": "Trero vs Strong vs Hevy — Per què triar Trero per registrar els entrenaments", "item": "https://freetokyolabs.com/trero/ca/compare.html"}]}</script>
 </head>
 <body>
 
-<a class="ftskip" href="#ftmain">Skip to content</a>
-<nav class="nav" aria-label="Global">
+<a class="ftskip" href="#ftmain">Vés al contingut</a>
+<nav class="nav" aria-label="Navegació principal">
   <div class="container nav__inner">
     <a class="nav__brand" href="../../en/">
       <span class="nav__logo" aria-hidden="true"><svg viewBox="0 0 2048 2048" width="28" height="28"><g fill="none" stroke="#fff" stroke-linecap="round"><path stroke-width="250" d="M900 1640V800A255 255 0 0 1 1282 579"/><path stroke-width="210" d="M640 1000H1190"/></g><circle cx="1480" cy="1480" r="150" fill="#FF9F0A"/></svg></span>
@@ -543,175 +624,176 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
     </a>
     <a class="nav__here" href="../../trero/ca/">Trero</a>
     <div class="nav__links">
-      <div class="nav__item"><a href="../../en/#health">Health</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../atamalog/en/">Atamalog<span>Headache × pressure log</span></a><a href="../../calmgraph/en/">Calmgraph<span>Stress as one number</span></a><a href="../../hadalog/en/">Hadalog<span>Tomorrow’s skin, known today</span></a><a href="../../nasma/en/">Nasma<span>Quit smoking &amp; shisha (GCC)</span></a><a href="../../recoverysync/ca/">RecoverySync<span>Sleep &amp; HRV recovery score</span></a><a href="../../saunaflow/ca/">SaunaFlow<span>Apple Watch sauna timer</span></a><a href="../../trero/ca/">Trero<span>Strength &amp; workout tracking</span></a><a href="../../tsukilift/en/">TsukiLift<span>Menstrual cycle × training</span></a><a href="../../yuralog/en/">Yuralog<span>Menopause symptom log</span></a></div></div></div><div class="nav__item"><a href="../../en/#life">Life</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../hazelog/en/">HazeLog<span>Coffee roast-curve log</span></a><a href="../../heyalog/ca/">Heyalog<span>Rental move-in/out records</span></a><a href="../../hitorilog/ca/">HitoriLog<span>Solo-caregiver records</span></a><a href="../../iekan/ca/">IeKan<span>Watch over your family home</span></a><a href="../../jamalog/">Jamalog<span>A logbook for camels</span></a><a href="../../jitsuhiro/ca/">Jitsuhiro<span>Floor-plan effective area</span></a><a href="../../kajimieru/en/">Kajimieru<span>Split 130 invisible chores</span></a><a href="../../kedgelog/en/">Kedgelog<span>Boat safety gear expiry tracker</span></a><a href="../../khaylog/en/">Khaylog<span>Horse care &amp; records</span></a><a href="../../lifeweeks/">Weekwise<span>Your life in weeks</span></a><a href="../../miawell/ca/">Miawell<span>Cat-only healthcare</span></a><a href="../../muddah/">Muddah<span>GCC family document vault</span></a><a href="../../printmemo/en/">PrintSummary<span>School printouts × OCR</span></a><a href="../../qamari/en/">Qamari<span>Hijri-first calendar</span></a><a href="../../sakulog/en/">SakuLog<span>Kids’ artwork archive</span></a><a href="../../saqrlog/">Saqrlog<span>Records for falconers</span></a><a href="../../sonalog/en/">Sonalog<span>Home disaster-prep × supplies</span></a><a href="../../sukushori/ca/">Sukushori<span>Automatic screenshot triage</span></a><a href="../../unelog/en/">Unelog<span>Allotment garden log</span></a><a href="../../vatlog/en/">Vatlog<span>Homebrew batch log &amp; annual volume</span></a><a href="../../yuzuri/ca/">Yuzuri<span>End-of-life notebook</span></a></div></div></div><div class="nav__item"><a href="../../en/#money">Money</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../homenetnavi/ca/">HomeNet Navi<span>“Income wall” simulator</span></a><a href="../../keihiba/ca/">Keihiba<span>Expense receipts</span></a><a href="../../kimekabu/en/">Kimekabu<span>Stock trade-decision journal</span></a><a href="../../mochiru/ca/">Mochiru<span>Asset-longevity simulator</span></a><a href="../../zaicho/en/">Zaicho<span>Estate inventory</span></a></div></div></div><div class="nav__item"><a href="../../en/#work">Work</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../arari/en/">Arari<span>Real hourly rate per job</span></a><a href="../../carehours/ca/">CareHours<span>Home-care helper payroll</span></a><a href="../../chezlog/en/">Chezlog<span>Private chef job &amp; menu log</span></a><a href="../../dartrack/">Dartrack<span>Household-staff records (UAE)</span></a><a href="../../genbalog/ca/">Genbalog<span>On-site reports in 60s</span></a><a href="../../hanro/ca/">hanro<span>Delivery-driver income</span></a><a href="../../hemlog/en/">Hemlog<span>Per-garment alteration log</span></a><a href="../../inkarte/en/">Inkarte<span>Tattoo-artist client &amp; consent</span></a><a href="../../koegaki/ca/">Koegaki<span>On-device meeting notes</span></a><a href="../../lessonreport/en/">Lesson Report<span>A one-page report for the parent</span></a><a href="../../nailog/en/">Nailog<span>Nail-tech client charts</span></a><a href="../../otolog/en/">Otolog<span>Music-lesson student charts</span></a><a href="../../temalog/en/">Temalog<span>Day rate &amp; site log</span></a><a href="../../torekarte/en/">Shidonote<span>Personal-trainer client charts</span></a><a href="../../toscore/ca/">Toscore<span>Mini-basketball scoresheet</span></a><a href="../../waqtain/en/">Waqtain<span>Plan the hours between prayers</span></a></div></div></div>
+      <div class="nav__item"><a href="../../en/#health">Salut</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../atamalog/en/">Atamalog<span lang="en">Headache × pressure log</span></a><a href="../../calmgraph/en/">Calmgraph<span lang="en">Stress as one number</span></a><a href="../../hadalog/en/">Hadalog<span lang="en">Tomorrow’s skin, known today</span></a><a href="../../nasma/en/">Nasma<span lang="en">Quit smoking &amp; shisha (GCC)</span></a><a href="../../recoverysync/ca/">RecoverySync<span lang="en">Sleep &amp; HRV recovery score</span></a><a href="../../saunaflow/ca/">SaunaFlow<span lang="en">Apple Watch sauna timer</span></a><a href="../../trero/ca/">Trero<span lang="en">Strength &amp; workout tracking</span></a><a href="../../tsukilift/en/">TsukiLift<span lang="en">Menstrual cycle × training</span></a><a href="../../yuralog/en/">Yuralog<span lang="en">Menopause symptom log</span></a></div></div></div><div class="nav__item"><a href="../../en/#life">Vida quotidiana</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../hazelog/en/">HazeLog<span lang="en">Coffee roast-curve log</span></a><a href="../../heyalog/ca/">Heyalog<span lang="en">Rental move-in/out records</span></a><a href="../../hitorilog/ca/">HitoriLog<span lang="en">Solo-caregiver records</span></a><a href="../../iekan/ca/">IeKan<span lang="en">Watch over your family home</span></a><a href="../../jamalog/ca/">Jamalog<span lang="en">A logbook for camels</span></a><a href="../../jitsuhiro/ca/">Jitsuhiro<span lang="en">Floor-plan effective area</span></a><a href="../../kajimieru/en/">Kajimieru<span lang="en">Split 130 invisible chores</span></a><a href="../../kedgelog/en/">Kedgelog<span lang="en">Boat safety gear expiry tracker</span></a><a href="../../khaylog/en/">Khaylog<span lang="en">Horse care &amp; records</span></a><a href="../../lifeweeks/">Weekwise<span lang="en">Your life in weeks</span></a><a href="../../miawell/ca/">Miawell<span lang="en">Cat-only healthcare</span></a><a href="../../muddah/">Muddah<span lang="en">GCC family document vault</span></a><a href="../../printmemo/en/">PrintSummary<span lang="en">School printouts × OCR</span></a><a href="../../qamari/en/">Qamari<span lang="en">Hijri-first calendar</span></a><a href="../../sakulog/en/">SakuLog<span lang="en">Kids’ artwork archive</span></a><a href="../../saqrlog/">Saqrlog<span lang="en">Records for falconers</span></a><a href="../../sonalog/en/">Sonalog<span lang="en">Home disaster-prep × supplies</span></a><a href="../../sukushori/ca/">Sukushori<span lang="en">Automatic screenshot triage</span></a><a href="../../unelog/en/">Unelog<span lang="en">Allotment garden log</span></a><a href="../../vatlog/en/">Vatlog<span lang="en">Homebrew batch log &amp; annual volume</span></a><a href="../../yuzuri/ca/">Yuzuri<span lang="en">End-of-life notebook</span></a></div></div></div><div class="nav__item"><a href="../../en/#money">Diners</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../homenetnavi/ca/">HomeNet Navi<span lang="en">“Income wall” simulator</span></a><a href="../../keihiba/ca/">Keihiba<span lang="en">Expense receipts</span></a><a href="../../kimekabu/en/">Kimekabu<span lang="en">Stock trade-decision journal</span></a><a href="../../mochiru/ca/">Mochiru<span lang="en">Asset-longevity simulator</span></a><a href="../../zaicho/en/">Zaicho<span lang="en">Estate inventory</span></a></div></div></div><div class="nav__item"><a href="../../en/#work">Feina</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../arari/en/">Arari<span lang="en">Real hourly rate per job</span></a><a href="../../carehours/ca/">CareHours<span lang="en">Home-care helper payroll</span></a><a href="../../chezlog/en/">Chezlog<span lang="en">Private chef job &amp; menu log</span></a><a href="../../dartrack/">Dartrack<span lang="en">Household-staff records (UAE)</span></a><a href="../../genbalog/ca/">Genbalog<span lang="en">On-site reports in 60s</span></a><a href="../../hanro/ca/">hanro<span lang="en">Delivery-driver income</span></a><a href="../../hemlog/en/">Hemlog<span lang="en">Per-garment alteration log</span></a><a href="../../inkarte/en/">Inkarte<span lang="en">Tattoo-artist client &amp; consent</span></a><a href="../../koegaki/ca/">Koegaki<span lang="en">On-device meeting notes</span></a><a href="../../lessonreport/en/">Lesson Report<span lang="en">A one-page report for the parent</span></a><a href="../../nailog/en/">Nailog<span lang="en">Nail-tech client charts</span></a><a href="../../otolog/en/">Otolog<span lang="en">Music-lesson student charts</span></a><a href="../../temalog/en/">Temalog<span lang="en">Day rate &amp; site log</span></a><a href="../../torekarte/en/">Shidonote<span lang="en">Personal-trainer client charts</span></a><a href="../../toscore/ca/">Toscore<span lang="en">Mini-basketball scoresheet</span></a><a href="../../waqtain/en/">Waqtain<span lang="en">Plan the hours between prayers</span></a></div></div></div>
     </div>
-    <a class="nav__cta" href="https://apps.apple.com/app/id6760746164" target="_blank" rel="noopener">View on the App Store</a>
+    <a class="nav__cta" href="https://apps.apple.com/app/id6760746164" target="_blank" rel="noopener">Mostra a l'App Store</a>
   </div>
 </nav>
+<script>(function(){var de=document.documentElement;function place(d){if(!d)return;var vw=de.clientWidth;d.style.left='';var i=d.querySelector('.nav__drop-inner')||d,r=i.getBoundingClientRect();if(!r.width)return;var x=0;if(r.right>vw-12)x=vw-12-r.right;if(r.left+x<12)x=12-r.left;if(x)d.style.left=x+'px';}document.querySelectorAll('.nav__item').forEach(function(it){var a=it.firstElementChild,d=it.querySelector('.nav__drop');a.setAttribute('aria-expanded','false');it.addEventListener('focusin',function(){if(it.dataset.esc){delete it.dataset.esc;return;}it.classList.remove('is-closed');a.setAttribute('aria-expanded','true');place(d);});it.addEventListener('focusout',function(e){if(!it.contains(e.relatedTarget)){it.classList.remove('is-closed');a.setAttribute('aria-expanded','false');}});it.addEventListener('mouseenter',function(){it.classList.remove('is-closed');place(d);});it.addEventListener('keydown',function(e){if(e.key==='Escape'){it.classList.add('is-closed');a.setAttribute('aria-expanded','false');if(document.activeElement!==a){it.dataset.esc='1';a.focus();}}});});})();</script>
 <main class="ftbody" id="ftmain">
 <header class="hero">
 <div class="wrap">
 <div class="eyebrow">Trero vs Strong · Trero vs Hevy</div>
-<h1>Looking for a Strong or Hevy alternative?</h1>
-<p>Here is what Trero brings to the table — and who it fits best.</p>
+<h1>Busques una alternativa a Strong o Hevy?</h1>
+<p>Això és el que ofereix Trero — i per a qui és més adequat.</p>
 <div class="cta-row">
-<a class="appstore-badge" href="https://apps.apple.com/app/id6760746164" rel="noopener">
-<span><span class="badge-sub">Download on the</span><span class="badge-main">App Store — Free</span></span>
+<a class="appstore-badge" href="https://apps.apple.com/app/id6760746164" rel="noopener" target="_blank">
+<span><span class="badge-sub">Descarrega a</span><span class="badge-main">App Store — Gratuït</span></span>
 </a>
 <a class="appstore-badge" href="https://play.google.com/store/apps/details?id=com.chen.trero" target="_blank" rel="noopener" data-ftplay>
-<span><span class="badge-main">Google Play — Free</span></span>
+<span><span class="badge-main">Google Play — Gratuït</span></span>
 </a>
-<a class="btn secondary" href="index.html">See all features →</a>
+<a class="btn secondary" href="index.html">Mostra totes les funcions →</a>
 </div>
 </div>
 </header>
 <div class="section wrap">
-<h2 class="section-title">What makes Trero different</h2>
-<p class="section-lead">These are the features people most often ask about when switching from another workout app.</p>
+<h2 class="section-title">Què fa diferent Trero</h2>
+<p class="section-lead">Aquestes són les funcions per les quals més pregunta la gent quan canvia des d'una altra app d'entrenament.</p>
 <div class="grid">
 <article class="card highlight-card">
-<span class="tag">Free plan</span>
-<h3>🆓 Apple Watch logging — free</h3>
-<p style="font-size:14px;margin:0;">Log sets from your wrist without touching your iPhone. Previous weight and reps shown on Watch screen. All sets sync to iPhone history. No subscription needed.</p>
+<span class="tag">Pla gratuït</span>
+<h3>🆓 Registre amb Apple Watch — gratuït</h3>
+<p style="font-size:14px;margin:0;">Registra sèries des del canell sense tocar l'iPhone. El pes i les repeticions anteriors es mostren a la pantalla del Watch. Totes les sèries se sincronitzen amb l'historial de l'iPhone. No cal subscripció.</p>
 </article>
 <article class="card highlight-card">
-<span class="tag">Unique to Trero</span>
-<h3>⚖️ Body metrics in the same app</h3>
-<p style="font-size:14px;margin:0;">Track weight, body fat, muscle rate, waist, BMI, and lean mass alongside your workout log. Writes to Apple Health on save and imports manually.</p>
+<span class="tag">Exclusiu de Trero</span>
+<h3>⚖️ Mètriques corporals a la mateixa app</h3>
+<p style="font-size:14px;margin:0;">Fes el seguiment del pes, el greix corporal, el percentatge muscular, la cintura, l'IMC i la massa magra al costat del registre d'entrenaments. S'escriu a Apple Health en desar i s'importa manualment.</p>
 </article>
 <article class="card highlight-card">
-<span class="tag">Unique to Trero</span>
-<h3>🎯 Per-exercise goal tracking</h3>
-<p style="font-size:14px;margin:0;">Set a target weight, reps, step size, and deadline for each exercise. When progress stalls, the app suggests an adjustment automatically.</p>
+<span class="tag">Exclusiu de Trero</span>
+<h3>🎯 Seguiment d'objectius per exercici</h3>
+<p style="font-size:14px;margin:0;">Defineix un pes objectiu, repeticions, mida de l'increment i termini per a cada exercici. Quan el progrés s'estanca, l'app suggereix un ajust automàticament.</p>
 </article>
 <article class="card">
-<h3>🔔 Live Activity rest timer</h3>
+<h3>🔔 Temporitzador de descans amb Live Activity</h3>
 <ul>
-<li>Rest timer runs on the Lock Screen and Dynamic Island</li>
-<li>No need to unlock your phone between sets</li>
-<li>Siri shortcuts to start a session hands-free</li>
-<li>Home and Lock Screen widgets show your last workout</li>
+<li>El temporitzador de descans es mostra a la pantalla de bloqueig i a la Dynamic Island</li>
+<li>No cal desbloquejar el telèfon entre sèries</li>
+<li>Dreceres de Siri per començar una sessió sense mans</li>
+<li>Els widgets de la pantalla d'inici i de la pantalla de bloqueig mostren el teu últim entrenament</li>
 </ul>
 </article>
 <article class="card">
-<h3>⚡ Logging speed</h3>
+<h3>⚡ Rapidesa de registre</h3>
 <ul>
-<li>Previous weight and reps shown when you select an exercise</li>
-<li>One tap to reuse last session's values</li>
-<li>Top 5 recently-used exercises surfaced automatically</li>
-<li>Save any routine as a Template</li>
+<li>El pes i les repeticions anteriors es mostren quan selecciones un exercici</li>
+<li>Un toc per reutilitzar els valors de l'última sessió</li>
+<li>Els 5 exercicis usats recentment apareixen automàticament</li>
+<li>Desa qualsevol rutina com a plantilla</li>
 </ul>
 </article>
 <article class="card">
-<h3>📊 History and analytics</h3>
+<h3>📊 Historial i anàlisi</h3>
 <ul>
-<li>Max weight, total volume, and estimated 1RM per exercise</li>
-<li>Weekly streak and calendar view</li>
-<li>History by week, month, 3 months, or all time</li>
-<li>CSV export for workout logs and body records (Pro)</li>
+<li>Pes màxim, volum total i 1RM estimat per exercici</li>
+<li>Ratxa setmanal i vista de calendari</li>
+<li>Historial per setmana, mes, 3 mesos o tot el temps</li>
+<li>Exportació CSV dels registres d'entrenament i corporals (Pro)</li>
 </ul>
 </article>
 </div>
 </div>
 <div class="section wrap">
-<h2 class="section-title">Who Trero fits best</h2>
-<p class="section-lead">Trero is a strong fit for some use cases and an honest miss for others.</p>
+<h2 class="section-title">Per a qui és més adequat Trero</h2>
+<p class="section-lead">Trero encaixa molt bé en alguns casos d'ús i, sincerament, no tant en d'altres.</p>
 <div class="grid">
 <article class="card">
-<h3>✅ Great fit if you...</h3>
+<h3>✅ Encaixa molt bé si...</h3>
 <ul>
-<li>Want workout log and body metrics in one place</li>
-<li>Use Apple Watch and want to log from your wrist for free</li>
-<li>Want goal-based training with next-set suggestions</li>
-<li>Want Live Activity and widgets for rest timing</li>
-<li>Prefer a clean, iPhone-first experience</li>
+<li>Vols el registre d'entrenaments i les mètriques corporals en un sol lloc</li>
+<li>Fas servir l'Apple Watch i vols registrar des del canell de franc</li>
+<li>Vols entrenar per objectius amb suggeriments per a la sèrie següent</li>
+<li>Vols Live Activity i widgets per controlar el descans</li>
+<li>Prefereixes una experiència neta i pensada primer per a l'iPhone</li>
 </ul>
 </article>
 <article class="card">
-<h3>⚠️ Less ideal if you...</h3>
+<h3>⚠️ Menys ideal si...</h3>
 <ul>
-<li>Have years of data in another app with no import path</li>
-<li>Want AI-generated programs rather than self-directed logging</li>
-<li>Need a very large built-in exercise library with video demos</li>
+<li>Tens anys de dades en una altra app sense manera d'importar-les</li>
+<li>Vols programes generats per IA en lloc de registrar pel teu compte</li>
+<li>Necessites una biblioteca d'exercicis integrada molt àmplia amb demostracions en vídeo</li>
 </ul>
 </article>
 </div>
 </div>
 <div class="section wrap">
-<h2 class="section-title">Free plan — what you get without subscribing</h2>
-<p class="section-lead">Core features are free forever. Pro unlocks unlimited history and advanced tools.</p>
+<h2 class="section-title">Pla gratuït — què obtens sense subscripció</h2>
+<p class="section-lead">Les funcions principals són gratuïtes per sempre. Pro desbloqueja l'historial il·limitat i eines avançades.</p>
 <div class="grid">
 <article class="card">
-<h3>Free plan includes</h3>
+<h3>El pla gratuït inclou</h3>
 <ul>
-<li>Unlimited workout logging (up to 10 exercises/day)</li>
-<li>Previous values shown for every exercise</li>
-<li>Apple Watch set logging</li>
-<li>Goal tracking (up to 3 active goals)</li>
-<li>Body composition tracking (30-day chart)</li>
-<li>Home and Lock Screen widgets</li>
-<li>Live Activity rest timer · Siri shortcuts</li>
-<li>Friend reactions and social features</li>
+<li>Registre d'entrenaments il·limitat (fins a 10 exercicis/dia)</li>
+<li>Valors anteriors visibles per a cada exercici</li>
+<li>Registre de sèries amb l'Apple Watch</li>
+<li>Seguiment d'objectius (fins a 3 objectius actius)</li>
+<li>Seguiment de la composició corporal (gràfic de 30 dies)</li>
+<li>Widgets de la pantalla d'inici i de la pantalla de bloqueig</li>
+<li>Temporitzador de descans amb Live Activity · Dreceres de Siri</li>
+<li>Reaccions d'amics i funcions socials</li>
 </ul>
 </article>
 <article class="card">
-<h3>Pro adds</h3>
+<h3>Pro afegeix</h3>
 <ul>
-<li>Unlimited workout history</li>
-<li>Unlimited body composition chart history</li>
-<li>Unlimited active goals and custom exercises</li>
-<li>CSV export (workout logs and body records)</li>
-<li>Plate calculator</li>
-<li>Estimated 1RM rank by bodyweight category</li>
+<li>Historial d'entrenaments il·limitat</li>
+<li>Historial il·limitat del gràfic de composició corporal</li>
+<li>Objectius actius i exercicis personalitzats il·limitats</li>
+<li>Exportació CSV (registres d'entrenament i corporals)</li>
+<li>Calculadora de discos</li>
+<li>Rànquing de l'1RM estimat per categoria de pes corporal</li>
 </ul>
 </article>
 </div>
 </div>
 <div class="section wrap">
-<h2 class="section-title">Common questions</h2>
+<h2 class="section-title">Preguntes freqüents</h2>
 <div class="faq-list">
 <article class="faq-item">
-<strong>Is Trero a good alternative to Strong?</strong>
-<p>Trero is worth trying if you want built-in body composition tracking, per-exercise goal setting, Live Activity rest timer, and Apple Watch logging — all available without a paid subscription.</p>
+<strong>Trero és una bona alternativa a Strong?</strong>
+<p>Val la pena provar Trero si vols seguiment integrat de la composició corporal, objectius per exercici, temporitzador de descans amb Live Activity i registre amb l'Apple Watch — tot disponible sense subscripció de pagament.</p>
 </article>
 <article class="faq-item">
-<strong>Is Trero a good alternative to Hevy?</strong>
-<p>Trero is worth trying if you want Apple Watch support, body metrics alongside your workout history, and per-exercise goals in a single iPhone-focused app.</p>
+<strong>Trero és una bona alternativa a Hevy?</strong>
+<p>Val la pena provar Trero si vols compatibilitat amb l'Apple Watch, mètriques corporals al costat de l'historial d'entrenaments i objectius per exercici en una sola app centrada en l'iPhone.</p>
 </article>
 <article class="faq-item">
-<strong>Can I import data from Strong or Hevy?</strong>
-<p>Trero does not currently have a direct import feature from other apps. You would start fresh. Contact support if you have a specific data migration question.</p>
+<strong>Puc importar dades de Strong o Hevy?</strong>
+<p>Actualment Trero no té cap funció d'importació directa des d'altres apps. Hauries de començar de zero. Contacta amb el suport si tens una pregunta concreta sobre la migració de dades.</p>
 </article>
 <article class="faq-item">
-<strong>Does Apple Watch logging require Pro?</strong>
-<p>No. Apple Watch set logging is included in the free plan. Log sets from your wrist and sync to iPhone history without a subscription.</p>
+<strong>El registre amb l'Apple Watch requereix Pro?</strong>
+<p>No. El registre de sèries amb l'Apple Watch està inclòs al pla gratuït. Registra sèries des del canell i sincronitza-les amb l'historial de l'iPhone sense subscripció.</p>
 </article>
 <article class="faq-item">
-<strong>Is Trero free to download?</strong>
-<p>Yes. Core logging, Apple Watch support, goal tracking, and body metrics are all available on the free plan. No credit card or trial — just download and start.</p>
+<strong>Trero es pot descarregar de franc?</strong>
+<p>Sí. El registre bàsic, la compatibilitat amb l'Apple Watch, el seguiment d'objectius i les mètriques corporals estan disponibles al pla gratuït. Sense targeta de crèdit ni període de prova — només cal descarregar-la i començar.</p>
 </article>
 </div>
 </div>
 <div class="section wrap" style="padding-bottom:0;">
 <div class="cta-box">
-<p>Try Trero free — no subscription needed to start</p>
+<p>Prova Trero de franc — no cal subscripció per començar</p>
 <div class="cta-row" style="justify-content:center;">
-<a class="appstore-badge" href="https://apps.apple.com/app/id6760746164" rel="noopener">
-<span><span class="badge-sub">Download on the</span><span class="badge-main">App Store</span></span>
+<a class="appstore-badge" href="https://apps.apple.com/app/id6760746164" rel="noopener" target="_blank">
+<span><span class="badge-sub">Descarrega a</span><span class="badge-main">App Store</span></span>
 </a>
 <a class="appstore-badge" href="https://play.google.com/store/apps/details?id=com.chen.trero" target="_blank" rel="noopener" data-ftplay>
 <span><span class="badge-main">Google Play</span></span>
 </a>
-<a class="btn secondary" href="index.html">See all features →</a>
+<a class="btn secondary" href="index.html">Mostra totes les funcions →</a>
 </div>
 </div>
 </div>
 </main>
 <footer class="footer">
   <div class="container">
-    <p><a href="index.html">Home</a><a href="support.html">Support</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="../../">← Freetokyo Labs</a></p>
-    <p class="ftlangs" style="margin-top:8px"><a href="../compare.html" hreflang="ja">日本語</a> · <a href="../ar/compare.html" hreflang="ar">العربية</a> · <strong>Català</strong> · <a href="../cs/compare.html" hreflang="cs">Čeština</a> · <a href="../da/compare.html" hreflang="da">Dansk</a> · <a href="../de/compare.html" hreflang="de">Deutsch</a> · <a href="../el/compare.html" hreflang="el">Ελληνικά</a> · <a href="../en/compare.html" hreflang="en">English</a> · <a href="../es/compare.html" hreflang="es">Español</a> · <a href="../fi/compare.html" hreflang="fi">Suomi</a> · <a href="../fr/compare.html" hreflang="fr">Français</a> · <a href="../he/compare.html" hreflang="he">עברית</a> · <a href="../hi/compare.html" hreflang="hi">हिन्दी</a> · <a href="../hr/compare.html" hreflang="hr">Hrvatski</a> · <a href="../hu/compare.html" hreflang="hu">Magyar</a> · <a href="../id/compare.html" hreflang="id">Indonesia</a> · <a href="../it/compare.html" hreflang="it">Italiano</a> · <a href="../ko/compare.html" hreflang="ko">한국어</a> · <a href="../ms/compare.html" hreflang="ms">Melayu</a> · <a href="../nb/compare.html" hreflang="nb">Norsk</a> · <a href="../nl/compare.html" hreflang="nl">Nederlands</a> · <a href="../pl/compare.html" hreflang="pl">Polski</a> · <a href="../pt-BR/compare.html" hreflang="pt-BR">Português (BR)</a> · <a href="../pt-PT/compare.html" hreflang="pt-PT">Português</a> · <a href="../ro/compare.html" hreflang="ro">Română</a> · <a href="../ru/compare.html" hreflang="ru">Русский</a> · <a href="../sk/compare.html" hreflang="sk">Slovenčina</a> · <a href="../sv/compare.html" hreflang="sv">Svenska</a> · <a href="../th/compare.html" hreflang="th">ไทย</a> · <a href="../tr/compare.html" hreflang="tr">Türkçe</a> · <a href="../uk/compare.html" hreflang="uk">Українська</a> · <a href="../vi/compare.html" hreflang="vi">Tiếng Việt</a> · <a href="../zh-Hans/compare.html" hreflang="zh-Hans">简体中文</a> · <a href="../zh-Hant/compare.html" hreflang="zh-Hant">繁體中文</a></p>
-    <p style="margin-top:8px"><a href="mailto:support@freetokyolabs.com">Contact: support@freetokyolabs.com</a></p>
+    <p><a href="index.html">Inici</a><a href="support.html">Assistència</a><a href="terms.html">Condicions</a><a href="privacy.html">Privadesa</a><a href="../../en/">← Freetokyo Labs</a></p>
+    <p class="ftlangs" style="margin-top:8px"><a href="../compare.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ar/compare.html" hreflang="ar" lang="ar">العربية</a> · <strong lang="ca">Català</strong> · <a href="../cs/compare.html" hreflang="cs" lang="cs">Čeština</a> · <a href="../da/compare.html" hreflang="da" lang="da">Dansk</a> · <a href="../de/compare.html" hreflang="de" lang="de">Deutsch</a> · <a href="../el/compare.html" hreflang="el" lang="el">Ελληνικά</a> · <a href="../en/compare.html" hreflang="en" lang="en">English</a> · <a href="../es/compare.html" hreflang="es" lang="es">Español</a> · <a href="../fi/compare.html" hreflang="fi" lang="fi">Suomi</a> · <a href="../fr/compare.html" hreflang="fr" lang="fr">Français</a> · <a href="../he/compare.html" hreflang="he" lang="he">עברית</a> · <a href="../hi/compare.html" hreflang="hi" lang="hi">हिन्दी</a> · <a href="../hr/compare.html" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../hu/compare.html" hreflang="hu" lang="hu">Magyar</a> · <a href="../id/compare.html" hreflang="id" lang="id">Indonesia</a> · <a href="../it/compare.html" hreflang="it" lang="it">Italiano</a> · <a href="../ko/compare.html" hreflang="ko" lang="ko">한국어</a> · <a href="../ms/compare.html" hreflang="ms" lang="ms">Melayu</a> · <a href="../nb/compare.html" hreflang="nb" lang="nb">Norsk</a> · <a href="../nl/compare.html" hreflang="nl" lang="nl">Nederlands</a> · <a href="../pl/compare.html" hreflang="pl" lang="pl">Polski</a> · <a href="../pt-BR/compare.html" hreflang="pt-BR" lang="pt-BR">Português (BR)</a> · <a href="../pt-PT/compare.html" hreflang="pt-PT" lang="pt-PT">Português</a> · <a href="../ro/compare.html" hreflang="ro" lang="ro">Română</a> · <a href="../ru/compare.html" hreflang="ru" lang="ru">Русский</a> · <a href="../sk/compare.html" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../sv/compare.html" hreflang="sv" lang="sv">Svenska</a> · <a href="../th/compare.html" hreflang="th" lang="th">ไทย</a> · <a href="../tr/compare.html" hreflang="tr" lang="tr">Türkçe</a> · <a href="../uk/compare.html" hreflang="uk" lang="uk">Українська</a> · <a href="../vi/compare.html" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../zh-Hans/compare.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-Hant/compare.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
+    <p style="margin-top:8px"><a href="mailto:support@freetokyolabs.com">Contacte: support@freetokyolabs.com</a></p>
     <p style="margin-top:8px">&copy; 2026 Freetokyo Labs</p>
   </div>
 </footer>

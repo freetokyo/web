@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vatlog — サポート</title>
-<meta name="description" content="醸造したバッチを1つの台帳に">
+<meta name="description" content="Vatlog（ヴァットログ） のサポート。よくある質問と問い合わせ先を掲載しています。">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <link rel="canonical" href="https://freetokyolabs.com/vatlog/support.html">
 <link rel="alternate" type="text/plain" href="https://freetokyolabs.com/vatlog/llms.txt" title="llms.txt">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Freetokyo Labs">
 <meta property="og:title" content="Vatlog — サポート">
-<meta property="og:description" content="醸造したバッチを1つの台帳に">
+<meta property="og:description" content="Vatlog（ヴァットログ） のサポート。よくある質問と問い合わせ先を掲載しています。">
 <meta property="og:url" content="https://freetokyolabs.com/vatlog/support.html">
 <meta property="og:image" content="https://freetokyolabs.com/vatlog/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vatlog — サポート">
-<meta name="twitter:description" content="醸造したバッチを1つの台帳に">
+<meta name="twitter:description" content="Vatlog（ヴァットログ） のサポート。よくある質問と問い合わせ先を掲載しています。">
 <meta name="twitter:image" content="https://freetokyolabs.com/vatlog/og-image.png">
 <meta name="theme-color" content="#3E4650">
 
@@ -38,7 +38,7 @@
       --color-surface: #ffffff;
       --color-text: #1d1d1f;
       --color-text-sub: #515154;
-      --color-text-mute: #86868b;
+      --color-text-mute: #6e6e73;   /* #86868b は #f5f5f7 上で 3.33:1（2026-12-06 A11Y-001） */
       --color-border: rgba(0,0,0,0.08);
       --color-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.06);
       --color-shadow-hover: 0 4px 12px rgba(0,0,0,0.08), 0 16px 40px rgba(0,0,0,0.12);
@@ -46,7 +46,7 @@
       --color-life:   #FF9F0A;
       --color-money:  #5E5CE6;
       --color-work:   #0A84FF;
-      --color-accent: #0A84FF;
+      --color-accent: #0066cc;      /* 文字に使う青。#0A84FF は #f5f5f7 上で 3.35:1 */
       --radius-sm: 12px;
       --radius-md: 18px;
       --radius-lg: 28px;
@@ -66,6 +66,7 @@
         --color-text: #f5f5f7;
         --color-text-sub: #c7c7cc;
         --color-text-mute: #8e8e93;
+        --color-accent: #0A84FF;      /* ダークは従来どおり（#000 上で 5.76:1） */
         --color-border: rgba(255,255,255,0.12);
         --color-shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px rgba(0,0,0,0.4);
         --color-shadow-hover: 0 4px 12px rgba(0,0,0,0.5), 0 16px 40px rgba(0,0,0,0.6);
@@ -107,7 +108,7 @@
     .nav__links a { color: var(--color-text-sub); font-size: 14px; }
     @media (max-width: 720px) { .nav__links a:nth-child(n+5) { display: none; } }
     .nav__item { position: relative; display: flex; align-items: center; height: 52px; }
-    .nav__item > a::after { content: "▾"; font-size: 9px; margin-left: 4px; opacity: .5; }
+    .nav__item > a::after { content: "▾"; font-size: 9px; margin-inline-start: 4px; opacity: .5; }
     .nav__drop { position: absolute; top: 100%; left: 0; padding-top: 8px; opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity .16s ease, transform .16s ease, visibility .16s; z-index: 60; }
     .nav__item:hover .nav__drop, .nav__item:focus-within .nav__drop { opacity: 1; visibility: visible; transform: translateY(0); }
     .nav__drop-inner { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, auto); gap: 2px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 14px; box-shadow: var(--color-shadow-hover); padding: 8px; }
@@ -254,13 +255,13 @@
     .faq details { background: var(--color-surface); border-radius: var(--radius-md); padding: 18px 22px; box-shadow: var(--color-shadow); }
     .faq summary { font-weight: 600; cursor: pointer; list-style: none; }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; float: right; font-size: 22px; color: var(--color-text-mute); transition: transform .2s; }
+    .faq summary::after { content: "+"; float: inline-end; font-size: 22px; color: var(--color-text-mute); transition: transform .2s; }
     .faq details[open] summary::after { content: "−"; }
     .faq p { margin-top: 10px; color: var(--color-text-sub); }
 
     /* Footer */
     .footer { padding: var(--space-4) 0; text-align: center; border-top: 1px solid var(--color-border); margin-top: var(--space-5); color: var(--color-text-mute); font-size: 13px; }
-    .footer a { color: var(--color-text-sub); margin: 0 8px; display: inline-block; padding: 12px 4px; }
+    .footer a { color: var(--color-text-sub); margin: 0 8px; display: inline-block; padding: 12px 4px; min-width: 24px; text-align: center; }
 
 /* ------------------------------------------------------------------
    本文（各アプリページ）用の互換レイヤ。
@@ -312,6 +313,11 @@
   .ftfacts table th:first-child{width:38%}
 }
 .ftbody img{max-width:100%;height:auto;border-radius:var(--radius-sm)}
+/* 表は画面より広くなりうる（語の長い de/nl/sv の比較表で +386px）。表だけを横に送る（LAY-002） */
+.ftbody table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ftbody table:not(:has(tr>:nth-child(3))){display:table}
+/* 区切りの無い長い行で段落がはみ出していた（112 ページ・LAY-003） */
+.ftbody p,.ftbody li,.ftbody dd,.ftbody td{overflow-wrap:anywhere}
 [dir="rtl"] .ftbody th,[dir="rtl"] .ftbody td{text-align:start}
 
 /* お知らせバナー */
@@ -345,6 +351,21 @@
   .nav__brand .nav__logo{font-size:14px}
   .nav__cta{font-size:13px;padding:6px 12px;white-space:nowrap}
   .nav__inner{gap:8px}
+}
+/* Esc で閉じたドロップダウン（chrome.NAV_JS）。:focus-within より後に置いて勝たせる */
+.nav__item.is-closed .nav__drop{opacity:0;visibility:hidden}
+/* 閉じたドロップダウンは場所を取らせない。visibility:hidden だけだと右側のカテゴリが画面の
+   右端を越えたまま残り、768〜1440px で横スクロールが出る（2026-12-06 最終確認）。
+   開くときのフェードは @starting-style で残す（未対応ブラウザは即表示になるだけ） */
+.nav__item:not(:hover):not(:focus-within) .nav__drop,.nav__item.is-closed .nav__drop{display:none}
+@starting-style{.nav__item:hover .nav__drop,.nav__item:focus-within .nav__drop{opacity:0;transform:translateY(4px)}}
+@media (max-width: 720px){
+  /* 押下領域 24px 以上（WCAG 2.5.8）。続きがあることを右端のフェードで示す（UI-004） */
+  .nav__links a{display:inline-block;padding:10px 4px}
+  .nav__links{-webkit-mask-image:linear-gradient(to right,#000 82%,transparent);
+    mask-image:linear-gradient(to right,#000 82%,transparent)}
+  [dir="rtl"] .nav__links{-webkit-mask-image:linear-gradient(to left,#000 82%,transparent);
+    mask-image:linear-gradient(to left,#000 82%,transparent)}
 }
 .ftlegal{margin-top:32px;padding-top:8px;border-top:1px solid var(--color-border)}
 .ftlegal h2{margin-top:16px}
@@ -388,7 +409,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
    素の青いテキストリンクとして出ていた（trero のヒーローで実測。
    background: rgba(0,0,0,0) で、二次導線のほうがボタンとして目立っていた）。
    クラス名ではなくリンク先で拾えば、本文に触らず全アプリ・全ロケールで直る。 */
-.ftbody a[href*="apps.apple.com"]{
+.ftbody a[href*="apps.apple.com"],
+.ftbody a[data-ftplay]{
   display:inline-block;
   background:var(--brand-bg,var(--color-accent));
   color:var(--brand-fg,#fff);
@@ -397,9 +419,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
   text-align:center; text-decoration:none;
   max-width:100%; margin:6px 6px 6px 0;
 }
-.ftbody a[href*="apps.apple.com"]:hover{opacity:.9;text-decoration:none}
+.ftbody a[href*="apps.apple.com"]:hover,
+.ftbody a[data-ftplay]:hover{opacity:.9;text-decoration:none}
 /* 表・箇条書き・注記の中のリンクまでボタンにすると読みにくい。 */
-.ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"]{
+.ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"],
+.ftbody :is(table,li,.note,small,footer) a[data-ftplay]{
   display:inline; background:none; color:var(--color-accent);
   padding:0; border-radius:0; font-weight:inherit; font-size:inherit; margin:0;
 }
@@ -423,6 +447,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .ftcta h2{margin:0 0 6px;border:0;padding:0;font-size:20px}
 .ftcta p{margin:0 0 16px;color:var(--color-text-sub);font-size:15px}
 .ftcta__price{display:block;margin-top:10px;font-size:13px;color:var(--color-text-mute)}
+.ftcta__req{display:block;margin-top:4px;font-size:13px;color:var(--color-text-mute)}
+/* App Store と Google Play の両方で配信しているときは2つ並ぶ。狭い画面では折り返す */
+.ftcta__btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+/* App Store 側はリンク先の規則（下の「App Store 導線」）で丸いピルになる。
+   Play のボタンだけ角丸の四角にならないよう、2つを同じ形に揃える */
+.ftcta__btns .cta{margin:0;padding:13px 26px;border-radius:999px;
+  font-size:16px;line-height:1.4}
 
 /* ダークではブランド色が面と同化する（64本中46本が #1c1c1e と 3:1 未満。
    trero #1d1d1f は 1.01:1 でボタンが完全に消える）。
@@ -430,11 +461,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 @media (prefers-color-scheme:dark){
   .ftbody .cta,
   .ftbody a[href*="apps.apple.com"],
+  .ftbody a[data-ftplay],
   .nav__cta{
     background:var(--brand-bg-dark,var(--color-accent));
     color:var(--brand-fg-dark,#fff);
   }
-  .ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"]{
+  .ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"],
+  .ftbody :is(table,li,.note,small,footer) a[data-ftplay]{
     background:none; color:var(--color-accent);
   }
 }
@@ -454,8 +487,67 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
   background:var(--color-surface)}
 .ftshot figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--color-text-sub)}
 @media (max-width:520px){.ftshot{width:158px}}
+
+/* ------------------------------------------------------------------
+   本文互換レイヤ その2（2026-12-06 UI-003）
+   本文は 64 本とも手書きで、元ページの CSS は共通版に置き換えてある。
+   よく使われていたのに規則が無かったクラスを、共通の見た目に寄せて受ける
+   （293 ページで本文のクラスの半分以上に規則が無く、カードや CTA が素の文字列になっていた）。
+   ------------------------------------------------------------------ */
+.ftbody :is(.grid,.features-grid,.feature-grid,.pricing-grid,.guide-grid,.steps,.plans){
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px;margin:16px 0}
+.ftbody :is(.feature-card,.plan-card,.pricing-card,.contact-card,.guide-card,.contact-box,
+  .highlight-box,.callout,.section-card,.step,.feat,.share-section,.contact-banner,.lang-panel,.contact){
+  background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);
+  padding:18px 20px;margin:14px 0;box-shadow:var(--color-shadow)}
+.ftbody :is(.grid,.features-grid,.feature-grid,.pricing-grid,.guide-grid,.steps)>*{margin:0}
+.ftbody .callout{border-inline-start:4px solid var(--brand-1,var(--color-accent))}
+.ftbody :is(.plan-card,.pricing-card).featured{border:2px solid var(--brand-1,var(--color-accent))}
+.ftbody :is(.subtitle,.section-lead,.section-sub,.sub,.plan-desc,.faq-answer,.faq-body,.a){
+  color:var(--color-text-sub)}
+.ftbody :is(.muted,.meta,.updated,.hashtags,.disclaimer,.stat-label){
+  color:var(--color-text-mute);font-size:14px}
+.ftbody :is(.eyebrow,.section-label,.tag,.feature-tag,.pill,.meta-pill,.plan-badge,.badge--green){
+  display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;
+  background:rgba(0,0,0,.05);color:var(--color-text-sub);margin:2px}
+@media (prefers-color-scheme:dark){
+  .ftbody :is(.eyebrow,.section-label,.tag,.feature-tag,.pill,.meta-pill,.plan-badge,.badge--green){
+    background:rgba(255,255,255,.08)}}
+.ftbody :is(.feature-icon,.icon,.ico){font-size:28px;line-height:1;margin-bottom:8px}
+.ftbody .app-icon{display:block;margin:0 auto 12px;border-radius:22%}
+.ftbody :is(.cta-row,.hero-cta,.hero__cta,.cta-group,.share-btns,.hero-meta,.legal-links,
+  .stats-bar,.stats-inner,.topnav,.topbar,.lang-switch,.language-switch,.langs){
+  display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:center;margin:16px 0}
+.ftbody :is(.btn-secondary,.secondary,.ghost,.btn--ghost,.btn-outline,.share-btn,.lang-button){
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;
+  border:1px solid var(--color-border);border-radius:999px;color:var(--color-text);font-weight:600;
+  background:var(--color-surface);text-decoration:none}
+.ftbody :is(.lang-button,.legal-links a){min-height:44px;display:inline-flex;align-items:center;padding:8px 12px}
+.ftbody .is-active{font-weight:700;border-color:var(--brand-1,var(--color-accent))}
+.ftbody :is(.badge-sub){display:block;font-size:11px;opacity:.85;line-height:1.2}
+.ftbody :is(.badge-main){display:block;font-size:17px;font-weight:600;line-height:1.2}
+.ftbody :is(.stat-num,.plan-price,.price){font-size:24px;font-weight:700;line-height:1.3}
+.ftbody .plan-name{font-weight:700;font-size:17px}
+.ftbody :is(.q,.faq-category,.category-title){font-weight:700;margin-top:18px}
+.ftbody :is(.step-num,.article-num,.step__num,.num){font-weight:700;color:var(--brand-1,var(--color-accent))}
+.ftbody td:is(.y,.n,.no,.c){text-align:center}
+.ftbody td.y{color:#1b7f3b;font-weight:700}
+.ftbody td:is(.n,.no){color:var(--color-text-mute)}
+@media (prefers-color-scheme:dark){.ftbody td.y{color:#5fd07c}}
+.ftbody .shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px}
+.ftbody .shots img{max-width:240px;flex:0 0 auto}
+
+/* 段の飛んだ見出し（h1 の次が h3）は段だけ詰め、見た目は元の段のまま（2026-12-06 A11Y-003）。
+   fthN の N が元の段 */
+.ftbody h2.fth3{font-size:16px;margin:24px 0 8px;padding-bottom:0;border-bottom:0}
+.ftbody h3.fth4,.ftbody h2.fth4{font-size:1em;margin:20px 0 6px;padding-bottom:0;border-bottom:0}
+
+/* 単独で置かれたリンクのタップ領域（2026-12-06 最終確認）。ナビのカテゴリ名は 22px、
+   連絡先のメールは 20px の高さしか無かった（WCAG 2.5.8 は 24px）。本文中のリンクは対象外 */
+.nav__item>a{padding-block:11px}
+.ftbody a[href^="mailto:"]{display:inline-block;padding-block:3px}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Vatlog（ヴァットログ）", "description": "醸造したバッチを1つの台帳に", "inLanguage": "ja", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "url": "https://freetokyolabs.com/vatlog/support.html", "image": "https://freetokyolabs.com/vatlog/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Vatlog（ヴァットログ）", "description": "Vatlog（ヴァットログ） のサポート。よくある質問と問い合わせ先を掲載しています。", "inLanguage": "ja", "operatingSystem": "iOS 17.0+", "applicationCategory": "LifestyleApplication", "url": "https://freetokyolabs.com/vatlog/", "image": "https://freetokyolabs.com/vatlog/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Vatlog（ヴァットログ）", "item": "https://freetokyolabs.com/vatlog/"}, {"@type": "ListItem", "position": 3, "name": "サポート", "item": "https://freetokyolabs.com/vatlog/support.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "年間累計のバーが出ません", "acceptedAnswer": {"@type": "Answer", "text": "年間の目標を設定していないときは、進捗バーを描きません。 数値だけを表示して「目標を設定」ボタンを出します。目標を決めるのは利用者で、アプリは値を勝手に入れません。 設定画面の地域が日本になっている場合は、メーター自体を表示せず、酒税法第2条・第7条の注記に置き換えています。"}}, {"@type": "Question", "name": "参考値が出ない地域があります", "acceptedAnswer": {"@type": "Answer", "text": "英国・オーストラリア・ニュージーランド・カナダについては、数量の上限を一次情報で確認できませんでした。 根拠のない数値を入れないため、参考値を持たない状態を画面にそのまま出しています。 ご自身で目標を入力してお使いください。"}}, {"@type": "Question", "name": "「参考値が変わりました」と出ました", "acceptedAnswer": {"@type": "Answer", "text": "アプリが提示した参考値をそのまま採用していた場合、その値がアプリの更新で変わったときに1度だけお知らせします。 あなたの目標をアプリが勝手に書き換えることはありません。 確認して、必要であればご自身で採り直してください。 ご自身で入力した値には、この通知は出ません。"}}, {"@type": "Question", "name": "バッチを完了にできません", "acceptedAnswer": {"@type": "Answer", "text": "瓶詰めは専用の画面から行います。バッチ画面の「瓶詰めする」を押すと、 瓶詰め日と完成容量を入力する画面 が出ます。両方が揃わないと確定できません。完成容量が無いと、そのバッチは年間の累計に入らないためです。"}}, {"@type": "Question", "name": "無料で使えるバッチが2件までと出ます", "acceptedAnswer": {"@type": "Answer", "text": "無料でお使いいただける同時進行のバッチは2件です。ここでいう「同時進行」は 計画中・発酵中・熟成中 の3状態です。 瓶詰め済みとアーカイブのバッチは件数に数えません ので、無料のままでも年間の累計は積み上がっていきます。"}}, {"@type": "Question", "name": "設定で計算式を変えたのに、過去の記録の数値が変わりません", "acceptedAnswer": {"@type": "Answer", "text": "仕様です。 計算式の版はバッチごとに固定しています。 あとから設定を変えても、保存済みの記録が遡って書き換わることはありません。そのバッチを新しい式で計算し直したいときは、バッチ画面のメニューから「現在の式で再計算」を選んでください。"}}, {"@type": "Question", "name": "写真が追加できません", "acceptedAnswer": {"@type": "Answer", "text": "1つのバッチに保存できる写真は、無料で3枚、Vatlog Pro で20枚です。上限に達すると、その理由と解放の手段が画面に出ます。 なお本アプリは写真ライブラリへのアクセス権限を要求しません。写真は iOS の標準ピッカーで1枚ずつ選んでいただき、選ばれた画像だけがアプリに渡ります。"}}, {"@type": "Question", "name": "JSON を書き出したのに写真が入っていません", "acceptedAnswer": {"@type": "Answer", "text": "JSON にはデータのみが入り、 写真は含まれません 。写真も含めて持ち出すには ZIP を使ってください。機種変更のときは ZIP をお勧めします。"}}, {"@type": "Question", "name": "JSON を読み込むと、いまのデータは消えますか", "acceptedAnswer": {"@type": "Answer", "text": "消えません。読み込みは すでに端末にあるバッチを残したまま、まだ無いものだけを追加 します。同じバッチが二重に増えることもありません。"}}, {"@type": "Question", "name": "Vatlog Pro を購入したのに機能が解放されません", "acceptedAnswer": {"@type": "Answer", "text": "設定画面の「購入を復元」をお試しください。同じ Apple アカウントであれば、別の端末でも復元できます。 購入直後で価格が表示されない場合は、通信状況をご確認のうえ、購入画面の「再試行」を押してください。"}}, {"@type": "Question", "name": "「すべてのデータを削除」すると購入も消えますか", "acceptedAnswer": {"@type": "Answer", "text": "消えません。購入は Apple アカウントに紐づいており、アプリが消すことはできません。削除後も「購入を復元」でいつでも戻せます。"}}, {"@type": "Question", "name": "単位を地域に合わせて固定したい／地域と違う単位を使いたい", "acceptedAnswer": {"@type": "Answer", "text": "容量・温度・糖度・重量は それぞれ独立した設定 です。地域を選ぶと初期値を提案しますが、あとから個別に変更できます。"}}, {"@type": "Question", "name": "数値が入力できません", "acceptedAnswer": {"@type": "Answer", "text": "小数点は、お使いの言語の書式で入力してください（ドイツ語であればカンマ、日本語・英語であればピリオド）。どちらの表記でも読み取れるようにしていますが、うまく入らない場合はご連絡ください。"}}, {"@type": "Question", "name": "他の端末と同期できますか", "acceptedAnswer": {"@type": "Answer", "text": "できません。本アプリはサーバーを持たず、同期機能もありません。端末間でデータを移すときは、JSON または ZIP を書き出して読み込んでください。"}}]}</script>
 </head>
@@ -475,6 +567,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
     
   </div>
 </nav>
+<script>(function(){var de=document.documentElement;function place(d){if(!d)return;var vw=de.clientWidth;d.style.left='';var i=d.querySelector('.nav__drop-inner')||d,r=i.getBoundingClientRect();if(!r.width)return;var x=0;if(r.right>vw-12)x=vw-12-r.right;if(r.left+x<12)x=12-r.left;if(x)d.style.left=x+'px';}document.querySelectorAll('.nav__item').forEach(function(it){var a=it.firstElementChild,d=it.querySelector('.nav__drop');a.setAttribute('aria-expanded','false');it.addEventListener('focusin',function(){if(it.dataset.esc){delete it.dataset.esc;return;}it.classList.remove('is-closed');a.setAttribute('aria-expanded','true');place(d);});it.addEventListener('focusout',function(e){if(!it.contains(e.relatedTarget)){it.classList.remove('is-closed');a.setAttribute('aria-expanded','false');}});it.addEventListener('mouseenter',function(){it.classList.remove('is-closed');place(d);});it.addEventListener('keydown',function(e){if(e.key==='Escape'){it.classList.add('is-closed');a.setAttribute('aria-expanded','false');if(document.activeElement!==a){it.dataset.esc='1';a.focus();}}});});})();</script>
 <main class="ftbody" id="ftmain">
 <h1>サポート</h1>
 <p>Vatlog についてのご質問・不具合のご報告は、このページ下部の連絡先までお送りください。</p>
@@ -543,7 +636,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <footer class="footer">
   <div class="container">
     <p><a href="index.html">ホーム</a><a href="support.html">サポート</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシー</a><a href="../">← Freetokyo Labs（アプリ一覧）</a></p>
-    <p class="ftlangs" style="margin-top:8px"><strong>日本語</strong> · <a href="en/support.html" hreflang="en">English</a></p>
+    <p class="ftlangs" style="margin-top:8px"><strong lang="ja">日本語</strong> · <a href="en/support.html" hreflang="en" lang="en">English</a></p>
     <p style="margin-top:8px"><a href="mailto:support@freetokyolabs.com">お問い合わせ: support@freetokyolabs.com</a></p>
     <p style="margin-top:8px">&copy; 2026 Freetokyo Labs</p>
   </div>

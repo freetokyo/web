@@ -102,7 +102,7 @@
       --color-surface: #ffffff;
       --color-text: #1d1d1f;
       --color-text-sub: #515154;
-      --color-text-mute: #86868b;
+      --color-text-mute: #6e6e73;   /* #86868b は #f5f5f7 上で 3.33:1（2026-12-06 A11Y-001） */
       --color-border: rgba(0,0,0,0.08);
       --color-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.06);
       --color-shadow-hover: 0 4px 12px rgba(0,0,0,0.08), 0 16px 40px rgba(0,0,0,0.12);
@@ -110,7 +110,7 @@
       --color-life:   #FF9F0A;
       --color-money:  #5E5CE6;
       --color-work:   #0A84FF;
-      --color-accent: #0A84FF;
+      --color-accent: #0066cc;      /* 文字に使う青。#0A84FF は #f5f5f7 上で 3.35:1 */
       --radius-sm: 12px;
       --radius-md: 18px;
       --radius-lg: 28px;
@@ -130,6 +130,7 @@
         --color-text: #f5f5f7;
         --color-text-sub: #c7c7cc;
         --color-text-mute: #8e8e93;
+        --color-accent: #0A84FF;      /* ダークは従来どおり（#000 上で 5.76:1） */
         --color-border: rgba(255,255,255,0.12);
         --color-shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px rgba(0,0,0,0.4);
         --color-shadow-hover: 0 4px 12px rgba(0,0,0,0.5), 0 16px 40px rgba(0,0,0,0.6);
@@ -171,7 +172,7 @@
     .nav__links a { color: var(--color-text-sub); font-size: 14px; }
     @media (max-width: 720px) { .nav__links a:nth-child(n+5) { display: none; } }
     .nav__item { position: relative; display: flex; align-items: center; height: 52px; }
-    .nav__item > a::after { content: "▾"; font-size: 9px; margin-left: 4px; opacity: .5; }
+    .nav__item > a::after { content: "▾"; font-size: 9px; margin-inline-start: 4px; opacity: .5; }
     .nav__drop { position: absolute; top: 100%; left: 0; padding-top: 8px; opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity .16s ease, transform .16s ease, visibility .16s; z-index: 60; }
     .nav__item:hover .nav__drop, .nav__item:focus-within .nav__drop { opacity: 1; visibility: visible; transform: translateY(0); }
     .nav__drop-inner { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, auto); gap: 2px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 14px; box-shadow: var(--color-shadow-hover); padding: 8px; }
@@ -318,13 +319,13 @@
     .faq details { background: var(--color-surface); border-radius: var(--radius-md); padding: 18px 22px; box-shadow: var(--color-shadow); }
     .faq summary { font-weight: 600; cursor: pointer; list-style: none; }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; float: right; font-size: 22px; color: var(--color-text-mute); transition: transform .2s; }
+    .faq summary::after { content: "+"; float: inline-end; font-size: 22px; color: var(--color-text-mute); transition: transform .2s; }
     .faq details[open] summary::after { content: "−"; }
     .faq p { margin-top: 10px; color: var(--color-text-sub); }
 
     /* Footer */
     .footer { padding: var(--space-4) 0; text-align: center; border-top: 1px solid var(--color-border); margin-top: var(--space-5); color: var(--color-text-mute); font-size: 13px; }
-    .footer a { color: var(--color-text-sub); margin: 0 8px; display: inline-block; padding: 12px 4px; }
+    .footer a { color: var(--color-text-sub); margin: 0 8px; display: inline-block; padding: 12px 4px; min-width: 24px; text-align: center; }
 
 /* ------------------------------------------------------------------
    本文（各アプリページ）用の互換レイヤ。
@@ -376,6 +377,11 @@
   .ftfacts table th:first-child{width:38%}
 }
 .ftbody img{max-width:100%;height:auto;border-radius:var(--radius-sm)}
+/* 表は画面より広くなりうる（語の長い de/nl/sv の比較表で +386px）。表だけを横に送る（LAY-002） */
+.ftbody table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ftbody table:not(:has(tr>:nth-child(3))){display:table}
+/* 区切りの無い長い行で段落がはみ出していた（112 ページ・LAY-003） */
+.ftbody p,.ftbody li,.ftbody dd,.ftbody td{overflow-wrap:anywhere}
 [dir="rtl"] .ftbody th,[dir="rtl"] .ftbody td{text-align:start}
 
 /* お知らせバナー */
@@ -409,6 +415,21 @@
   .nav__brand .nav__logo{font-size:14px}
   .nav__cta{font-size:13px;padding:6px 12px;white-space:nowrap}
   .nav__inner{gap:8px}
+}
+/* Esc で閉じたドロップダウン（chrome.NAV_JS）。:focus-within より後に置いて勝たせる */
+.nav__item.is-closed .nav__drop{opacity:0;visibility:hidden}
+/* 閉じたドロップダウンは場所を取らせない。visibility:hidden だけだと右側のカテゴリが画面の
+   右端を越えたまま残り、768〜1440px で横スクロールが出る（2026-12-06 最終確認）。
+   開くときのフェードは @starting-style で残す（未対応ブラウザは即表示になるだけ） */
+.nav__item:not(:hover):not(:focus-within) .nav__drop,.nav__item.is-closed .nav__drop{display:none}
+@starting-style{.nav__item:hover .nav__drop,.nav__item:focus-within .nav__drop{opacity:0;transform:translateY(4px)}}
+@media (max-width: 720px){
+  /* 押下領域 24px 以上（WCAG 2.5.8）。続きがあることを右端のフェードで示す（UI-004） */
+  .nav__links a{display:inline-block;padding:10px 4px}
+  .nav__links{-webkit-mask-image:linear-gradient(to right,#000 82%,transparent);
+    mask-image:linear-gradient(to right,#000 82%,transparent)}
+  [dir="rtl"] .nav__links{-webkit-mask-image:linear-gradient(to left,#000 82%,transparent);
+    mask-image:linear-gradient(to left,#000 82%,transparent)}
 }
 .ftlegal{margin-top:32px;padding-top:8px;border-top:1px solid var(--color-border)}
 .ftlegal h2{margin-top:16px}
@@ -490,6 +511,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .ftcta h2{margin:0 0 6px;border:0;padding:0;font-size:20px}
 .ftcta p{margin:0 0 16px;color:var(--color-text-sub);font-size:15px}
 .ftcta__price{display:block;margin-top:10px;font-size:13px;color:var(--color-text-mute)}
+.ftcta__req{display:block;margin-top:4px;font-size:13px;color:var(--color-text-mute)}
 /* App Store と Google Play の両方で配信しているときは2つ並ぶ。狭い画面では折り返す */
 .ftcta__btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 /* App Store 側はリンク先の規則（下の「App Store 導線」）で丸いピルになる。
@@ -529,10 +551,69 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
   background:var(--color-surface)}
 .ftshot figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--color-text-sub)}
 @media (max-width:520px){.ftshot{width:158px}}
+
+/* ------------------------------------------------------------------
+   本文互換レイヤ その2（2026-12-06 UI-003）
+   本文は 64 本とも手書きで、元ページの CSS は共通版に置き換えてある。
+   よく使われていたのに規則が無かったクラスを、共通の見た目に寄せて受ける
+   （293 ページで本文のクラスの半分以上に規則が無く、カードや CTA が素の文字列になっていた）。
+   ------------------------------------------------------------------ */
+.ftbody :is(.grid,.features-grid,.feature-grid,.pricing-grid,.guide-grid,.steps,.plans){
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px;margin:16px 0}
+.ftbody :is(.feature-card,.plan-card,.pricing-card,.contact-card,.guide-card,.contact-box,
+  .highlight-box,.callout,.section-card,.step,.feat,.share-section,.contact-banner,.lang-panel,.contact){
+  background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);
+  padding:18px 20px;margin:14px 0;box-shadow:var(--color-shadow)}
+.ftbody :is(.grid,.features-grid,.feature-grid,.pricing-grid,.guide-grid,.steps)>*{margin:0}
+.ftbody .callout{border-inline-start:4px solid var(--brand-1,var(--color-accent))}
+.ftbody :is(.plan-card,.pricing-card).featured{border:2px solid var(--brand-1,var(--color-accent))}
+.ftbody :is(.subtitle,.section-lead,.section-sub,.sub,.plan-desc,.faq-answer,.faq-body,.a){
+  color:var(--color-text-sub)}
+.ftbody :is(.muted,.meta,.updated,.hashtags,.disclaimer,.stat-label){
+  color:var(--color-text-mute);font-size:14px}
+.ftbody :is(.eyebrow,.section-label,.tag,.feature-tag,.pill,.meta-pill,.plan-badge,.badge--green){
+  display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;
+  background:rgba(0,0,0,.05);color:var(--color-text-sub);margin:2px}
+@media (prefers-color-scheme:dark){
+  .ftbody :is(.eyebrow,.section-label,.tag,.feature-tag,.pill,.meta-pill,.plan-badge,.badge--green){
+    background:rgba(255,255,255,.08)}}
+.ftbody :is(.feature-icon,.icon,.ico){font-size:28px;line-height:1;margin-bottom:8px}
+.ftbody .app-icon{display:block;margin:0 auto 12px;border-radius:22%}
+.ftbody :is(.cta-row,.hero-cta,.hero__cta,.cta-group,.share-btns,.hero-meta,.legal-links,
+  .stats-bar,.stats-inner,.topnav,.topbar,.lang-switch,.language-switch,.langs){
+  display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:center;margin:16px 0}
+.ftbody :is(.btn-secondary,.secondary,.ghost,.btn--ghost,.btn-outline,.share-btn,.lang-button){
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;
+  border:1px solid var(--color-border);border-radius:999px;color:var(--color-text);font-weight:600;
+  background:var(--color-surface);text-decoration:none}
+.ftbody :is(.lang-button,.legal-links a){min-height:44px;display:inline-flex;align-items:center;padding:8px 12px}
+.ftbody .is-active{font-weight:700;border-color:var(--brand-1,var(--color-accent))}
+.ftbody :is(.badge-sub){display:block;font-size:11px;opacity:.85;line-height:1.2}
+.ftbody :is(.badge-main){display:block;font-size:17px;font-weight:600;line-height:1.2}
+.ftbody :is(.stat-num,.plan-price,.price){font-size:24px;font-weight:700;line-height:1.3}
+.ftbody .plan-name{font-weight:700;font-size:17px}
+.ftbody :is(.q,.faq-category,.category-title){font-weight:700;margin-top:18px}
+.ftbody :is(.step-num,.article-num,.step__num,.num){font-weight:700;color:var(--brand-1,var(--color-accent))}
+.ftbody td:is(.y,.n,.no,.c){text-align:center}
+.ftbody td.y{color:#1b7f3b;font-weight:700}
+.ftbody td:is(.n,.no){color:var(--color-text-mute)}
+@media (prefers-color-scheme:dark){.ftbody td.y{color:#5fd07c}}
+.ftbody .shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px}
+.ftbody .shots img{max-width:240px;flex:0 0 auto}
+
+/* 段の飛んだ見出し（h1 の次が h3）は段だけ詰め、見た目は元の段のまま（2026-12-06 A11Y-003）。
+   fthN の N が元の段 */
+.ftbody h2.fth3{font-size:16px;margin:24px 0 8px;padding-bottom:0;border-bottom:0}
+.ftbody h3.fth4,.ftbody h2.fth4{font-size:1em;margin:20px 0 6px;padding-bottom:0;border-bottom:0}
+
+/* 単独で置かれたリンクのタップ領域（2026-12-06 最終確認）。ナビのカテゴリ名は 22px、
+   連絡先のメールは 20px の高さしか無かった（WCAG 2.5.8 は 24px）。本文中のリンクは対象外 */
+.nav__item>a{padding-block:11px}
+.ftbody a[href^="mailto:"]{display:inline-block;padding-block:3px}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "IeKan（家看）", "description": "IeKan（家看）（実家を家族で見守るホーム管理アプリ）のサポートページです。よくある質問、基本的な使い方、不具合のご報告や機能のご要望、お問い合わせ方法をご案内します。安心してお使いいただける情報をまとめました。", "inLanguage": "ja", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "LifestyleApplication", "url": "https://freetokyolabs.com/iekan/support.html", "image": "https://freetokyolabs.com/iekan/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6764244913", "sameAs": ["https://apps.apple.com/app/id6764244913", "https://play.google.com/store/apps/details?id=com.chen.iekan"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "IeKan（家看）", "description": "IeKan（家看）（実家を家族で見守るホーム管理アプリ）のサポートページです。よくある質問、基本的な使い方、不具合のご報告や機能のご要望、お問い合わせ方法をご案内します。安心してお使いいただける情報をまとめました。", "inLanguage": "ja", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "LifestyleApplication", "url": "https://freetokyolabs.com/iekan/", "image": "https://freetokyolabs.com/iekan/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6764244913", "sameAs": ["https://apps.apple.com/app/id6764244913", "https://play.google.com/store/apps/details?id=com.chen.iekan"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/"}, {"@type": "ListItem", "position": 2, "name": "IeKan（家看）", "item": "https://freetokyolabs.com/iekan/"}, {"@type": "ListItem", "position": 3, "name": "サポート", "item": "https://freetokyolabs.com/iekan/support.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "無料で使い始めるにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "App StoreからIeKanをダウンロードするだけで、すぐに無料でお使いいただけます。アカウント登録は不要です。 家族との共有機能を使う場合は、iCloudへのサインインが必要です。"}}, {"@type": "Question", "name": "家族を招待するにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "「設定」→「家族を招待する」をタップすると6文字の招待コードが表示されます。そのコードをご家族に共有してください。 LINEやメッセージアプリでも簡単に共有できます。招待を受け取ったご家族は、アプリ内の「招待コードで参加」からコードを入力してください。"}}, {"@type": "Question", "name": "物件（実家）を登録するにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "ホーム画面右上の「＋」ボタンから物件を追加できます。物件名・住所・建築年を入力するだけで登録完了です。 無料プランでは1件まで登録できます。複数の物件を登録するにはプレミアムプランが必要です。"}}, {"@type": "Question", "name": "写真がアップロードできません", "acceptedAnswer": {"@type": "Answer", "text": "無料プランでは1物件あたり50枚まで写真を登録できます。上限に達した場合は古い写真を削除するか、 プレミアムプランにアップグレードすると無制限になります。 また、デバイスの空き容量が不足している場合も登録できないことがあります。"}}, {"@type": "Question", "name": "ビフォーアフター比較はどうやって使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "写真タイムライン画面で比較したい写真を2枚選んで並べて確認できます。 過去の写真と見比べることで、外壁の汚れや庭の変化など時間をかけた変化を把握できます。"}}, {"@type": "Question", "name": "写真を削除する方法を教えてください", "acceptedAnswer": {"@type": "Answer", "text": "写真タイムライン画面で写真を長押しすると削除メニューが表示されます。 削除した写真は復元できませんのでご注意ください。"}}, {"@type": "Question", "name": "季節のチェックリストはどうやって使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "チェックリストタブに、春・夏・秋・冬・毎月のテンプレートがあらかじめ用意されています。 各項目のチェックボックスをタップすると完了マークがつきます。 完了履歴は最大24回分記録され、グラフで振り返ることができます。"}}, {"@type": "Question", "name": "オリジナルのチェック項目を追加できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。チェックリスト画面の「＋」ボタンからカスタム項目を追加できます。 無料プランでは5項目まで、プレミアムプランでは無制限に追加できます。"}}, {"@type": "Question", "name": "OCRがうまく読み取れません", "acceptedAnswer": {"@type": "Answer", "text": "以下の点をお試しください。 明るい場所で撮影する（蛍光灯直下が理想的） 書類全体が画面に収まるよう距離を調整する 書類が折れ曲がっていないよう平らにする 手ブレを防ぐため、しっかりと固定して撮影する なお、OCRで抽出された日付・テキストは参考情報です。必ずご自身で内容を確認してください。"}}, {"@type": "Question", "name": "月3件の制限に達しました", "acceptedAnswer": {"@type": "Answer", "text": "無料プランでは書類スキャン（OCR）機能が月3件までご利用いただけます。 翌月になると制限がリセットされます。 今すぐ無制限に使いたい場合は、プレミアムプランへのアップグレードをご検討ください。"}}, {"@type": "Question", "name": "書類のカテゴリはどのように決まりますか？", "acceptedAnswer": {"@type": "Answer", "text": "スキャン時にカテゴリを選んで保存します。「保険」「税金・固定資産」「修繕・リフォーム」「公共料金」「その他」の 5カテゴリから選択してください。保存後でも書類詳細画面からいつでも変更できます。"}}, {"@type": "Question", "name": "無料トライアルはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "キャンペーン期間中に無料トライアルを提供する場合があります。 App Store上のIeKanページで最新の情報をご確認ください。 なお、無料プランはいつでも永続的にご利用いただけます。"}}, {"@type": "Question", "name": "プレミアムに解約の手続きは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "プレミアムは買い切り（¥2,400・地域により異なります）のため、解約の手続きや自動更新はありません。 機種変更や再インストールのときは、アプリの購入画面の「購入を復元する」から利用を再開できます。 以前の自動更新サブスクリプションをご契約中の方は、iPhoneの「設定」→「Apple ID（お名前）」→「サブスクリプション」→「IeKan」から更新を止められます（アプリを削除しても解約されません）。"}}, {"@type": "Question", "name": "機種変更後に購入を復元するにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "同じApple IDでサインインした新しいデバイスにIeKanをインストールし、 アプリ内の「設定」→「プランを確認する」→「購入を復元する」をタップしてください。 自動的にプレミアムプランが復元されます。"}}, {"@type": "Question", "name": "ファミリープランはどのように使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "ファミリープランはApp Storeのファミリー共有機能を利用して、最大6名でプランを共有できます。 購入者がApp Storeのファミリー共有を設定し、ファミリーメンバーを招待することで自動的に共有されます。 詳細はiPhoneの「設定」→「Apple ID」→「ファミリー共有」をご確認ください。"}}, {"@type": "Question", "name": "データをバックアップする方法を教えてください", "acceptedAnswer": {"@type": "Answer", "text": "アプリ内の「設定」→「バックアップ」からデータをJSON形式でエクスポートできます。 写真・書類・チェックリスト・物件情報がすべて1ファイルにまとめられます。 プレミアムプランでは毎週自動的にバックアップが作成されます。"}}, {"@type": "Question", "name": "データはどこに保存されていますか？", "acceptedAnswer": {"@type": "Answer", "text": "データはお使いのデバイス内（SwiftData）とiCloud（CloudKit）に保存されます。 開発者のサーバーには一切送信されません。詳細は プライバシーポリシー をご確認ください。"}}, {"@type": "Question", "name": "アプリを削除するとデータはどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "デバイス上のローカルデータは削除されます。 iCloud上のデータはAppleの保持ポリシーに従い、しばらく残る場合があります。 完全に削除したい場合は、iCloud.comにサインインしてCloudKitのデータを手動で削除してください。 データを残したい場合は、アプリ削除前に必ずバックアップを取ってください。"}}, {"@type": "Question", "name": "Android 版はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "対応するのは Android 8.0 以降です。 Google Play からダウンロードできます。 端末を替えるときは、アプリ内の書き出し機能でバックアップを作って新しい端末で読み込んでください。Android 版はクラウドバックアップも端末間移行も無効にしてあるため、自動では引き継がれません。 ご質問は下のお問い合わせ先へどうぞ。iOS 版と Android 版のどちらをお使いかを書き添えていただけると、お返事が早くなります。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "無料で使い始めるにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "App StoreからIeKanをダウンロードするだけで、すぐに無料でお使いいただけます。アカウント登録は不要です。 家族との共有機能を使う場合は、iCloudへのサインインが必要です。"}}, {"@type": "Question", "name": "家族を招待するにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "「設定」→「家族を招待する」をタップすると6文字の招待コードが表示されます。そのコードをご家族に共有してください。 LINEやメッセージアプリでも簡単に共有できます。招待を受け取ったご家族は、アプリ内の「招待コードで参加」からコードを入力してください。"}}, {"@type": "Question", "name": "物件（実家）を登録するにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "ホーム画面右上の「＋」ボタンから物件を追加できます。物件名・住所・建築年を入力するだけで登録完了です。 無料プランでは1件まで登録できます。複数の物件を登録するにはプレミアムプランが必要です。"}}, {"@type": "Question", "name": "写真がアップロードできません", "acceptedAnswer": {"@type": "Answer", "text": "無料プランでは1物件あたり50枚まで写真を登録できます。上限に達した場合は古い写真を削除するか、 プレミアムプランにアップグレードすると無制限になります。 また、デバイスの空き容量が不足している場合も登録できないことがあります。"}}, {"@type": "Question", "name": "ビフォーアフター比較はどうやって使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "写真タイムライン画面で比較したい写真を2枚選んで並べて確認できます。 過去の写真と見比べることで、外壁の汚れや庭の変化など時間をかけた変化を把握できます。"}}, {"@type": "Question", "name": "写真を削除する方法を教えてください", "acceptedAnswer": {"@type": "Answer", "text": "写真タイムライン画面で写真を長押しすると削除メニューが表示されます。 削除した写真は復元できませんのでご注意ください。"}}, {"@type": "Question", "name": "季節のチェックリストはどうやって使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "チェックリストタブに、春・夏・秋・冬・毎月のテンプレートがあらかじめ用意されています。 各項目のチェックボックスをタップすると完了マークがつきます。 完了履歴は最大24回分記録され、グラフで振り返ることができます。"}}, {"@type": "Question", "name": "オリジナルのチェック項目を追加できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。チェックリスト画面の「＋」ボタンからカスタム項目を追加できます。 無料プランでは5項目まで、プレミアムプランでは無制限に追加できます。"}}, {"@type": "Question", "name": "OCRがうまく読み取れません", "acceptedAnswer": {"@type": "Answer", "text": "以下の点をお試しください。 明るい場所で撮影する（蛍光灯直下が理想的） 書類全体が画面に収まるよう距離を調整する 書類が折れ曲がっていないよう平らにする 手ブレを防ぐため、しっかりと固定して撮影する なお、OCRで抽出された日付・テキストは参考情報です。必ずご自身で内容を確認してください。"}}, {"@type": "Question", "name": "月3件の制限に達しました", "acceptedAnswer": {"@type": "Answer", "text": "無料プランでは書類スキャン（OCR）機能が月3件までご利用いただけます。 翌月になると制限がリセットされます。 今すぐ無制限に使いたい場合は、プレミアムプランへのアップグレードをご検討ください。"}}, {"@type": "Question", "name": "書類のカテゴリはどのように決まりますか？", "acceptedAnswer": {"@type": "Answer", "text": "スキャン時にカテゴリを選んで保存します。「保険」「税金・固定資産」「修繕・リフォーム」「公共料金」「その他」の 5カテゴリから選択してください。保存後でも書類詳細画面からいつでも変更できます。"}}, {"@type": "Question", "name": "無料トライアルはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "キャンペーン期間中に無料トライアルを提供する場合があります。 App Store上のIeKanページで最新の情報をご確認ください。 なお、無料プランはいつでも永続的にご利用いただけます。"}}, {"@type": "Question", "name": "プレミアムに解約の手続きは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "プレミアムは買い切り（¥2,400・地域により異なります）のため、解約の手続きや自動更新はありません。 機種変更や再インストールのときは、アプリの購入画面の「購入を復元する」から利用を再開できます。 以前の自動更新サブスクリプションをご契約中の方は、iPhoneの「設定」→「Apple ID（お名前）」→「サブスクリプション」→「IeKan」から更新を止められます（アプリを削除しても解約されません）。"}}, {"@type": "Question", "name": "機種変更後に購入を復元するにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "同じApple IDでサインインした新しいデバイスにIeKanをインストールし、 アプリ内の「設定」→「プランを確認する」→「購入を復元する」をタップしてください。 自動的にプレミアムプランが復元されます。"}}, {"@type": "Question", "name": "ファミリープランはどのように使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "ファミリープランはApp Storeのファミリー共有機能を利用して、最大6名でプランを共有できます。 購入者がApp Storeのファミリー共有を設定し、ファミリーメンバーを招待することで自動的に共有されます。 詳細はiPhoneの「設定」→「Apple ID」→「ファミリー共有」をご確認ください。"}}, {"@type": "Question", "name": "データをバックアップする方法を教えてください", "acceptedAnswer": {"@type": "Answer", "text": "アプリ内の「設定」→「バックアップ」からデータをJSON形式でエクスポートできます。 写真・書類・チェックリスト・物件情報がすべて1ファイルにまとめられます。 プレミアムプランでは毎週自動的にバックアップが作成されます。"}}, {"@type": "Question", "name": "データはどこに保存されていますか？", "acceptedAnswer": {"@type": "Answer", "text": "データはお使いのデバイス内（SwiftData）とiCloud（CloudKit）に保存されます。 開発者のサーバーには一切送信されません。詳細は プライバシーポリシー をご確認ください。"}}, {"@type": "Question", "name": "アプリを削除するとデータはどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "デバイス上のローカルデータは削除されます。 iCloud上のデータはAppleの保持ポリシーに従い、しばらく残る場合があります。 完全に削除したい場合は、iCloud.comにサインインしてCloudKitのデータを手動で削除してください。 データを残したい場合は、アプリ削除前に必ずバックアップを取ってください。"}}, {"@type": "Question", "name": "Android 版について", "acceptedAnswer": {"@type": "Answer", "text": "対応するのは Android 8.0 以降です。 Google Play からダウンロードできます。 端末を替えるときは、アプリ内の書き出し機能でバックアップを作って新しい端末で読み込んでください。Android 版はクラウドバックアップも端末間移行も無効にしてあるため、自動では引き継がれません。 ご質問は下のお問い合わせ先へどうぞ。iOS 版と Android 版のどちらをお使いかを書き添えていただけると、お返事が早くなります。"}}]}</script>
 </head>
 <body>
 
@@ -550,6 +631,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
     <a class="nav__cta" href="https://apps.apple.com/app/id6764244913" target="_blank" rel="noopener">App Store で見る</a>
   </div>
 </nav>
+<script>(function(){var de=document.documentElement;function place(d){if(!d)return;var vw=de.clientWidth;d.style.left='';var i=d.querySelector('.nav__drop-inner')||d,r=i.getBoundingClientRect();if(!r.width)return;var x=0;if(r.right>vw-12)x=vw-12-r.right;if(r.left+x<12)x=12-r.left;if(x)d.style.left=x+'px';}document.querySelectorAll('.nav__item').forEach(function(it){var a=it.firstElementChild,d=it.querySelector('.nav__drop');a.setAttribute('aria-expanded','false');it.addEventListener('focusin',function(){if(it.dataset.esc){delete it.dataset.esc;return;}it.classList.remove('is-closed');a.setAttribute('aria-expanded','true');place(d);});it.addEventListener('focusout',function(e){if(!it.contains(e.relatedTarget)){it.classList.remove('is-closed');a.setAttribute('aria-expanded','false');}});it.addEventListener('mouseenter',function(){it.classList.remove('is-closed');place(d);});it.addEventListener('keydown',function(e){if(e.key==='Escape'){it.classList.add('is-closed');a.setAttribute('aria-expanded','false');if(document.activeElement!==a){it.dataset.esc='1';a.focus();}}});});})();</script>
 <main class="ftbody" id="ftmain">
 <!-- ===== NAVIGATION ===== -->
 
@@ -794,28 +876,28 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
       <table class="app-info-table">
         <tbody>
           <tr>
-            <td>アプリ名</td>
+            <th scope="row">アプリ名</th>
             <td>IeKan（家看）</td>
           </tr>
           <tr>
-            <td>バージョン</td>
+            <th scope="row">バージョン</th>
             <td>1.0.0</td>
           </tr>
           <tr>
-            <td>対応OS</td>
+            <th scope="row">対応OS</th>
             <td>iOS 17以降</td>
           </tr>
           <tr>
-            <td>対応デバイス</td>
+            <th scope="row">対応デバイス</th>
             <td>iPhone（iPad非対応）</td>
           </tr>
 
           <tr>
-            <td>必要なサービス</td>
+            <th scope="row">必要なサービス</th>
             <td>iCloud（家族共有機能に必要）</td>
           </tr>
           <tr>
-            <td>販売地域</td>
+            <th scope="row">販売地域</th>
             <td>日本</td>
           </tr>
         </tbody>
@@ -835,7 +917,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 <footer class="footer">
   <div class="container">
     <p><a href="index.html">ホーム</a><a href="support.html">サポート</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシー</a><a href="../">← Freetokyo Labs（アプリ一覧）</a></p>
-    <p class="ftlangs" style="margin-top:8px"><strong>日本語</strong> · <a href="ar/support.html" hreflang="ar">العربية</a> · <a href="ca/support.html" hreflang="ca">Català</a> · <a href="cs/support.html" hreflang="cs">Čeština</a> · <a href="da/support.html" hreflang="da">Dansk</a> · <a href="de/support.html" hreflang="de">Deutsch</a> · <a href="el/support.html" hreflang="el">Ελληνικά</a> · <a href="en/support.html" hreflang="en">English</a> · <a href="es/support.html" hreflang="es">Español</a> · <a href="fi/support.html" hreflang="fi">Suomi</a> · <a href="fr/support.html" hreflang="fr">Français</a> · <a href="he/support.html" hreflang="he">עברית</a> · <a href="hi/support.html" hreflang="hi">हिन्दी</a> · <a href="hr/support.html" hreflang="hr">Hrvatski</a> · <a href="hu/support.html" hreflang="hu">Magyar</a> · <a href="id/support.html" hreflang="id">Indonesia</a> · <a href="it/support.html" hreflang="it">Italiano</a> · <a href="ko/support.html" hreflang="ko">한국어</a> · <a href="ms/support.html" hreflang="ms">Melayu</a> · <a href="nb/support.html" hreflang="nb">Norsk</a> · <a href="nl/support.html" hreflang="nl">Nederlands</a> · <a href="pl/support.html" hreflang="pl">Polski</a> · <a href="pt-BR/support.html" hreflang="pt-BR">Português (BR)</a> · <a href="pt-PT/support.html" hreflang="pt-PT">Português</a> · <a href="ro/support.html" hreflang="ro">Română</a> · <a href="ru/support.html" hreflang="ru">Русский</a> · <a href="sk/support.html" hreflang="sk">Slovenčina</a> · <a href="sv/support.html" hreflang="sv">Svenska</a> · <a href="th/support.html" hreflang="th">ไทย</a> · <a href="tr/support.html" hreflang="tr">Türkçe</a> · <a href="uk/support.html" hreflang="uk">Українська</a> · <a href="vi/support.html" hreflang="vi">Tiếng Việt</a> · <a href="zh-Hans/support.html" hreflang="zh-Hans">简体中文</a> · <a href="zh-Hant/support.html" hreflang="zh-Hant">繁體中文</a></p>
+    <p class="ftlangs" style="margin-top:8px"><strong lang="ja">日本語</strong> · <a href="ar/support.html" hreflang="ar" lang="ar">العربية</a> · <a href="ca/support.html" hreflang="ca" lang="ca">Català</a> · <a href="cs/support.html" hreflang="cs" lang="cs">Čeština</a> · <a href="da/support.html" hreflang="da" lang="da">Dansk</a> · <a href="de/support.html" hreflang="de" lang="de">Deutsch</a> · <a href="el/support.html" hreflang="el" lang="el">Ελληνικά</a> · <a href="en/support.html" hreflang="en" lang="en">English</a> · <a href="es/support.html" hreflang="es" lang="es">Español</a> · <a href="fi/support.html" hreflang="fi" lang="fi">Suomi</a> · <a href="fr/support.html" hreflang="fr" lang="fr">Français</a> · <a href="he/support.html" hreflang="he" lang="he">עברית</a> · <a href="hi/support.html" hreflang="hi" lang="hi">हिन्दी</a> · <a href="hr/support.html" hreflang="hr" lang="hr">Hrvatski</a> · <a href="hu/support.html" hreflang="hu" lang="hu">Magyar</a> · <a href="id/support.html" hreflang="id" lang="id">Indonesia</a> · <a href="it/support.html" hreflang="it" lang="it">Italiano</a> · <a href="ko/support.html" hreflang="ko" lang="ko">한국어</a> · <a href="ms/support.html" hreflang="ms" lang="ms">Melayu</a> · <a href="nb/support.html" hreflang="nb" lang="nb">Norsk</a> · <a href="nl/support.html" hreflang="nl" lang="nl">Nederlands</a> · <a href="pl/support.html" hreflang="pl" lang="pl">Polski</a> · <a href="pt-BR/support.html" hreflang="pt-BR" lang="pt-BR">Português (BR)</a> · <a href="pt-PT/support.html" hreflang="pt-PT" lang="pt-PT">Português</a> · <a href="ro/support.html" hreflang="ro" lang="ro">Română</a> · <a href="ru/support.html" hreflang="ru" lang="ru">Русский</a> · <a href="sk/support.html" hreflang="sk" lang="sk">Slovenčina</a> · <a href="sv/support.html" hreflang="sv" lang="sv">Svenska</a> · <a href="th/support.html" hreflang="th" lang="th">ไทย</a> · <a href="tr/support.html" hreflang="tr" lang="tr">Türkçe</a> · <a href="uk/support.html" hreflang="uk" lang="uk">Українська</a> · <a href="vi/support.html" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="zh-Hans/support.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="zh-Hant/support.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
     <p style="margin-top:8px"><a href="mailto:support@freetokyolabs.com">お問い合わせ: support@freetokyolabs.com</a></p>
     <p style="margin-top:8px">&copy; 2026 Freetokyo Labs</p>
   </div>

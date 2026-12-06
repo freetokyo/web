@@ -1,53 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://freetokyolabs.com/netlit/</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/netlit/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/netlit/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/netlit/" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/netlit/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/netlit/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/netlit/en/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/netlit/privacy.html" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/netlit/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/netlit/terms.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/netlit/en/terms.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/netlit/terms.html" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/netlit/support.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/netlit/support.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/netlit/en/support.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/netlit/support.html" />
-  </url>
   <url><loc>https://freetokyolabs.com/netlit/llms.txt</loc></url>
-  <url>
-    <loc>https://freetokyolabs.com/netlit/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/netlit/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/netlit/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/netlit/" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/netlit/en/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/netlit/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/netlit/en/privacy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/netlit/privacy.html" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/netlit/en/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/netlit/terms.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/netlit/en/terms.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/netlit/terms.html" />
-  </url>
-  <url>
-    <loc>https://freetokyolabs.com/netlit/en/support.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/netlit/support.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/netlit/en/support.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/netlit/support.html" />
-  </url>
 </urlset>
