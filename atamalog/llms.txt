@@ -1,11 +1,12 @@
 # Atamalog（アタマログ）
 
-> 頭痛などの体調を、気圧の変化・睡眠・心拍といった「条件」と重ねて可視化する iOS / watchOS アプリ。その日の条件の重なりを 0〜100 の指数で示し、条件別の傾向は日数で表示する。分析はすべて端末内（外部送信は Apple の天気・地図サービスのみ）。診断・予測は行わない非医療アプリ。アカウント不要・買い切り。
+> 頭痛などの体調を、気圧の変化・睡眠・心拍といった「条件」と重ねて可視化する iOS / watchOS アプリ。その日の条件の重なりを 0〜100 の指数で示し、条件別の傾向は日数で表示する。分析はすべて端末内（外部送信は Apple の天気サービスのみ）。診断・予測は行わない非医療アプリ。アカウント不要・買い切り。
 
 Web: https://freetokyolabs.com/atamalog/
 App Store: https://apps.apple.com/app/id6793514760
 開発: Freetokyo Labs
 バージョン: 1.4 / 対応: iOS 26.0 以降
+価格: 無料（アプリ内課金あり）
 対応言語（Webページ）: ja / en
 
 ## What it is
@@ -30,7 +31,7 @@ probability of symptoms.
 - Apple Watch app
 
 ## Privacy
-Your entries and health data stay on your device and are never sent anywhere. Only weather data and place-name lookups go out, to Apple's weather and maps services.
+Your entries and health data stay on your device and are never sent anywhere. Only weather data is fetched, from Apple's weather service.
 Health data is read only and is never written, used for advertising, or shared. The only network
 service contacted is Apple's WeatherKit, for weather data.
 
