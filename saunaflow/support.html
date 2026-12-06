@@ -452,7 +452,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
    素の青いテキストリンクとして出ていた（trero のヒーローで実測。
    background: rgba(0,0,0,0) で、二次導線のほうがボタンとして目立っていた）。
    クラス名ではなくリンク先で拾えば、本文に触らず全アプリ・全ロケールで直る。 */
-.ftbody a[href*="apps.apple.com"]{
+.ftbody a[href*="apps.apple.com"],
+.ftbody a[data-ftplay]{
   display:inline-block;
   background:var(--brand-bg,var(--color-accent));
   color:var(--brand-fg,#fff);
@@ -461,9 +462,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
   text-align:center; text-decoration:none;
   max-width:100%; margin:6px 6px 6px 0;
 }
-.ftbody a[href*="apps.apple.com"]:hover{opacity:.9;text-decoration:none}
+.ftbody a[href*="apps.apple.com"]:hover,
+.ftbody a[data-ftplay]:hover{opacity:.9;text-decoration:none}
 /* 表・箇条書き・注記の中のリンクまでボタンにすると読みにくい。 */
-.ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"]{
+.ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"],
+.ftbody :is(table,li,.note,small,footer) a[data-ftplay]{
   display:inline; background:none; color:var(--color-accent);
   padding:0; border-radius:0; font-weight:inherit; font-size:inherit; margin:0;
 }
@@ -487,6 +490,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .ftcta h2{margin:0 0 6px;border:0;padding:0;font-size:20px}
 .ftcta p{margin:0 0 16px;color:var(--color-text-sub);font-size:15px}
 .ftcta__price{display:block;margin-top:10px;font-size:13px;color:var(--color-text-mute)}
+/* App Store と Google Play の両方で配信しているときは2つ並ぶ。狭い画面では折り返す */
+.ftcta__btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+/* App Store 側はリンク先の規則（下の「App Store 導線」）で丸いピルになる。
+   Play のボタンだけ角丸の四角にならないよう、2つを同じ形に揃える */
+.ftcta__btns .cta{margin:0;padding:13px 26px;border-radius:999px;
+  font-size:16px;line-height:1.4}
 
 /* ダークではブランド色が面と同化する（64本中46本が #1c1c1e と 3:1 未満。
    trero #1d1d1f は 1.01:1 でボタンが完全に消える）。
@@ -494,11 +503,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 @media (prefers-color-scheme:dark){
   .ftbody .cta,
   .ftbody a[href*="apps.apple.com"],
+  .ftbody a[data-ftplay],
   .nav__cta{
     background:var(--brand-bg-dark,var(--color-accent));
     color:var(--brand-fg-dark,#fff);
   }
-  .ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"]{
+  .ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"],
+  .ftbody :is(table,li,.note,small,footer) a[data-ftplay]{
     background:none; color:var(--color-accent);
   }
 }
@@ -519,9 +530,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .ftshot figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--color-text-sub)}
 @media (max-width:520px){.ftshot{width:158px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SaunaFlow", "description": "SaunaFlow（Apple Watch対応サウナタイマー）のサポートページです。よくある質問、基本的な使い方、不具合のご報告や機能のご要望、お問い合わせ方法をご案内します。安心してお使いいただける情報をまとめました。", "inLanguage": "ja", "operatingSystem": "iOS, watchOS, Android", "applicationCategory": "HealthApplication", "url": "https://freetokyolabs.com/saunaflow/support.html", "image": "https://freetokyolabs.com/saunaflow/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6761906547", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SaunaFlow", "description": "SaunaFlow（Apple Watch対応サウナタイマー）のサポートページです。よくある質問、基本的な使い方、不具合のご報告や機能のご要望、お問い合わせ方法をご案内します。安心してお使いいただける情報をまとめました。", "inLanguage": "ja", "operatingSystem": "iOS 17.0+, watchOS, Android 9.0+", "applicationCategory": "HealthApplication", "url": "https://freetokyolabs.com/saunaflow/support.html", "image": "https://freetokyolabs.com/saunaflow/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6761906547", "sameAs": ["https://apps.apple.com/app/id6761906547", "https://play.google.com/store/apps/details?id=com.chen.saunaflow"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/"}, {"@type": "ListItem", "position": 2, "name": "SaunaFlow", "item": "https://freetokyolabs.com/saunaflow/"}, {"@type": "ListItem", "position": 3, "name": "サポート", "item": "https://freetokyolabs.com/saunaflow/support.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "SaunaFlow を使うには何が必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone（iOS 17 以降）と Apple Watch（watchOS 10 以降）が必要です。プリセットは iPhone で作成し、セッションは Apple Watch で開始します。"}}, {"@type": "Question", "name": "プリセットは何を設定できますか？", "acceptedAnswer": {"@type": "Answer", "text": "サウナ、水風呂、休憩、移動の各フェーズと、その時間、セット数を設定できます。よく使う流れを保存して再利用できます。"}}, {"@type": "Question", "name": "Apple Watch だけで操作できますか？", "acceptedAnswer": {"@type": "Answer", "text": "セッション実行中の主操作は Apple Watch で行います。プリセット作成や履歴確認などは iPhone 側で行う構成です。"}}, {"@type": "Question", "name": "Watch アプリが iPhone と同期されません。", "acceptedAnswer": {"@type": "Answer", "text": "iPhone と Apple Watch の両方で SaunaFlow を開き、Watch 側はプリセット一覧を表示したままにしてください。iPhone 側でプリセットを保存または編集すると同期が始まります。Bluetooth 接続も確認してください。"}}, {"@type": "Question", "name": "Digital Crown はどう使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "フェーズ切り替えは触覚通知。Digital Crown でスキップや現在フェーズの30秒延長ができ、一時停止は画面上の常設ボタンで行えます。"}}, {"@type": "Question", "name": "ととのいスコアは何を表していますか？", "acceptedAnswer": {"@type": "Answer", "text": "セット完了率、フェーズバランス、セッション継続時間をもとに 0〜100 点で可視化した指標です。体験そのものを医学的に保証する数値ではありません。"}}, {"@type": "Question", "name": "履歴やメモは残せますか？", "acceptedAnswer": {"@type": "Answer", "text": "セッション履歴を保存でき、メモも残せます。前回セッションの再実行機能はプレミアム向けです。"}}, {"@type": "Question", "name": "施設や温度は記録できますか？", "acceptedAnswer": {"@type": "Answer", "text": "v1.2から施設名・サウナ室温・水風呂温度・外気温・ロウリュの有無を記録できます。セッション完了直後のシートか、履歴詳細から追記・編集でき、履歴を施設で絞り込めます。"}}, {"@type": "Question", "name": "Watchを持っていない日でも記録できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。履歴画面右上の「+」から手動でサ活を記録できます（心拍は記録されません）。「Hey Siri、SaunaFlowでサ活を記録」でも追加できます。"}}, {"@type": "Question", "name": "進捗タブとストリークリマインダーとは？", "acceptedAnswer": {"@type": "Answer", "text": "進捗タブでは週間ストリーク、マイルストーンバッジ、今月のサマリーを確認できます。設定のストリークリマインダーをオンにすると、その週にサ活がない場合のみ土曜夕方に1回だけ通知します。"}}, {"@type": "Question", "name": "プレミアムはサブスクリプションですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。SaunaFlow のプレミアムは買い切り型です。継続課金ではありません。"}}, {"@type": "Question", "name": "購入を復元するにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone アプリ内のプレミアム画面から「購入を復元」を選んでください。同じ Apple ID で購入している場合は復元されます。"}}, {"@type": "Question", "name": "データはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "プリセット、履歴、メモなどのデータはデバイス内に保存されます。外部サーバーへの送信を前提とした説明はこのサイト上にありません。詳細はプライバシーポリシーをご確認ください。"}}, {"@type": "Question", "name": "問い合わせ先はどこですか？", "acceptedAnswer": {"@type": "Answer", "text": "お問い合わせ先はメールです。サポートが必要な場合は support@freetokyolabs.com までご連絡ください。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "SaunaFlow を使うには何が必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone（iOS 17 以降）と Apple Watch（watchOS 10 以降）が必要です。プリセットは iPhone で作成し、セッションは Apple Watch で開始します。"}}, {"@type": "Question", "name": "プリセットは何を設定できますか？", "acceptedAnswer": {"@type": "Answer", "text": "サウナ、水風呂、休憩、移動の各フェーズと、その時間、セット数を設定できます。よく使う流れを保存して再利用できます。"}}, {"@type": "Question", "name": "Apple Watch だけで操作できますか？", "acceptedAnswer": {"@type": "Answer", "text": "セッション実行中の主操作は Apple Watch で行います。プリセット作成や履歴確認などは iPhone 側で行う構成です。"}}, {"@type": "Question", "name": "Watch アプリが iPhone と同期されません。", "acceptedAnswer": {"@type": "Answer", "text": "iPhone と Apple Watch の両方で SaunaFlow を開き、Watch 側はプリセット一覧を表示したままにしてください。iPhone 側でプリセットを保存または編集すると同期が始まります。Bluetooth 接続も確認してください。"}}, {"@type": "Question", "name": "Digital Crown はどう使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "フェーズ切り替えは触覚通知。Digital Crown でスキップや現在フェーズの30秒延長ができ、一時停止は画面上の常設ボタンで行えます。"}}, {"@type": "Question", "name": "ととのいスコアは何を表していますか？", "acceptedAnswer": {"@type": "Answer", "text": "セット完了率、フェーズバランス、セッション継続時間をもとに 0〜100 点で可視化した指標です。体験そのものを医学的に保証する数値ではありません。"}}, {"@type": "Question", "name": "履歴やメモは残せますか？", "acceptedAnswer": {"@type": "Answer", "text": "セッション履歴を保存でき、メモも残せます。前回セッションの再実行機能はプレミアム向けです。"}}, {"@type": "Question", "name": "施設や温度は記録できますか？", "acceptedAnswer": {"@type": "Answer", "text": "v1.2から施設名・サウナ室温・水風呂温度・外気温・ロウリュの有無を記録できます。セッション完了直後のシートか、履歴詳細から追記・編集でき、履歴を施設で絞り込めます。"}}, {"@type": "Question", "name": "Watchを持っていない日でも記録できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。履歴画面右上の「+」から手動でサ活を記録できます（心拍は記録されません）。「Hey Siri、SaunaFlowでサ活を記録」でも追加できます。"}}, {"@type": "Question", "name": "進捗タブとストリークリマインダーとは？", "acceptedAnswer": {"@type": "Answer", "text": "進捗タブでは週間ストリーク、マイルストーンバッジ、今月のサマリーを確認できます。設定のストリークリマインダーをオンにすると、その週にサ活がない場合のみ土曜夕方に1回だけ通知します。"}}, {"@type": "Question", "name": "プレミアムはサブスクリプションですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。SaunaFlow のプレミアムは買い切り型です。継続課金ではありません。"}}, {"@type": "Question", "name": "購入を復元するにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone アプリ内のプレミアム画面から「購入を復元」を選んでください。同じ Apple ID で購入している場合は復元されます。"}}, {"@type": "Question", "name": "データはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "プリセット、履歴、メモなどのデータはデバイス内に保存されます。外部サーバーへの送信を前提とした説明はこのサイト上にありません。詳細はプライバシーポリシーをご確認ください。"}}, {"@type": "Question", "name": "問い合わせ先はどこですか？", "acceptedAnswer": {"@type": "Answer", "text": "お問い合わせ先はメールです。サポートが必要な場合は support@freetokyolabs.com までご連絡ください。"}}, {"@type": "Question", "name": "Android 版はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "対応するのは Android 9.0 以降です。 Google Play からダウンロードできます。 端末を替えるときは、アプリ内の書き出し機能でバックアップを作って新しい端末で読み込んでください。Android 版はクラウドバックアップも端末間移行も無効にしてあるため、自動では引き継がれません。 ご質問は下のお問い合わせ先へどうぞ。iOS 版と Android 版のどちらをお使いかを書き添えていただけると、お返事が早くなります。"}}]}</script>
 </head>
 <body>
 
@@ -546,6 +557,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
         <p>FAQ は検索流入を意識して、Apple Watch サウナタイマー、同期、課金、プライバシー、安全性といった主要な意図を拾う構成に更新しています。</p>
         <div class="quick-links">
           <a class="quick-link" href="https://apps.apple.com/app/saunaflow/id6761906547">App Store</a>
+<a class="quick-link" href="https://play.google.com/store/apps/details?id=com.chen.saunaflow" target="_blank" rel="noopener" data-ftplay>Google Play</a>
           <a class="quick-link" href="privacy.html">プライバシーポリシー</a>
           <a class="quick-link" href="terms.html">利用規約</a>
         </div>
@@ -634,7 +646,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
       </section>
 <section class="ftlegal">
 <h2 id="android-support">Android 版について</h2>
-<p>対応するのは Android 9.0 以降です。Google Play での公開を準備中で、公開まではダウンロードいただけません。</p>
+<p>対応するのは Android 9.0 以降です。<a href="https://play.google.com/store/apps/details?id=com.chen.saunaflow" target="_blank" rel="noopener">Google Play</a> からダウンロードできます。</p>
 <p>端末を替えるときは、アプリ内の書き出し機能でバックアップを作って新しい端末で読み込んでください。Android 版はクラウドバックアップも端末間移行も無効にしてあるため、自動では引き継がれません。</p>
 <p>ご質問は下のお問い合わせ先へどうぞ。iOS 版と Android 版のどちらをお使いかを書き添えていただけると、お返事が早くなります。</p>
 </section>

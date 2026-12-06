@@ -387,7 +387,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
    素の青いテキストリンクとして出ていた（trero のヒーローで実測。
    background: rgba(0,0,0,0) で、二次導線のほうがボタンとして目立っていた）。
    クラス名ではなくリンク先で拾えば、本文に触らず全アプリ・全ロケールで直る。 */
-.ftbody a[href*="apps.apple.com"]{
+.ftbody a[href*="apps.apple.com"],
+.ftbody a[data-ftplay]{
   display:inline-block;
   background:var(--brand-bg,var(--color-accent));
   color:var(--brand-fg,#fff);
@@ -396,9 +397,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
   text-align:center; text-decoration:none;
   max-width:100%; margin:6px 6px 6px 0;
 }
-.ftbody a[href*="apps.apple.com"]:hover{opacity:.9;text-decoration:none}
+.ftbody a[href*="apps.apple.com"]:hover,
+.ftbody a[data-ftplay]:hover{opacity:.9;text-decoration:none}
 /* 表・箇条書き・注記の中のリンクまでボタンにすると読みにくい。 */
-.ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"]{
+.ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"],
+.ftbody :is(table,li,.note,small,footer) a[data-ftplay]{
   display:inline; background:none; color:var(--color-accent);
   padding:0; border-radius:0; font-weight:inherit; font-size:inherit; margin:0;
 }
@@ -422,6 +425,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .ftcta h2{margin:0 0 6px;border:0;padding:0;font-size:20px}
 .ftcta p{margin:0 0 16px;color:var(--color-text-sub);font-size:15px}
 .ftcta__price{display:block;margin-top:10px;font-size:13px;color:var(--color-text-mute)}
+/* App Store と Google Play の両方で配信しているときは2つ並ぶ。狭い画面では折り返す */
+.ftcta__btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+/* App Store 側はリンク先の規則（下の「App Store 導線」）で丸いピルになる。
+   Play のボタンだけ角丸の四角にならないよう、2つを同じ形に揃える */
+.ftcta__btns .cta{margin:0;padding:13px 26px;border-radius:999px;
+  font-size:16px;line-height:1.4}
 
 /* ダークではブランド色が面と同化する（64本中46本が #1c1c1e と 3:1 未満。
    trero #1d1d1f は 1.01:1 でボタンが完全に消える）。
@@ -429,11 +438,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 @media (prefers-color-scheme:dark){
   .ftbody .cta,
   .ftbody a[href*="apps.apple.com"],
+  .ftbody a[data-ftplay],
   .nav__cta{
     background:var(--brand-bg-dark,var(--color-accent));
     color:var(--brand-fg-dark,#fff);
   }
-  .ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"]{
+  .ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"],
+  .ftbody :is(table,li,.note,small,footer) a[data-ftplay]{
     background:none; color:var(--color-accent);
   }
 }
@@ -454,9 +465,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .ftshot figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--color-text-sub)}
 @media (max-width:520px){.ftshot{width:158px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SakuLog", "description": "SakuLog support. Frequently asked questions and how to get in touch.", "inLanguage": "en", "operatingSystem": "iOS", "applicationCategory": "PhotoVideoApplication", "url": "https://freetokyolabs.com/sakulog/en/support.html", "image": "https://freetokyolabs.com/sakulog/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6791827004"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SakuLog", "description": "SakuLog support. Frequently asked questions and how to get in touch.", "inLanguage": "en", "operatingSystem": "iOS 26.0+, Android 9.0+", "applicationCategory": "PhotoVideoApplication", "url": "https://freetokyolabs.com/sakulog/en/support.html", "image": "https://freetokyolabs.com/sakulog/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6791827004", "sameAs": ["https://apps.apple.com/app/id6791827004", "https://play.google.com/store/apps/details?id=com.chen.sakulog"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/en/"}, {"@type": "ListItem", "position": 2, "name": "SakuLog", "item": "https://freetokyolabs.com/sakulog/en/"}, {"@type": "ListItem", "position": 3, "name": "Support", "item": "https://freetokyolabs.com/sakulog/en/support.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "The camera doesn't open when I tap capture", "acceptedAnswer": {"@type": "Answer", "text": "Check that iOS Settings &gt; SakuLog &gt; Camera is enabled. Note that the document camera isn't available on the Simulator and on some devices — use \"Choose from Photos\" instead."}}, {"@type": "Question", "name": "An artwork is filed under the wrong age", "acceptedAnswer": {"@type": "Answer", "text": "Check both your child's birth month and the artwork's date . Age is calculated as how old the child was on the artwork's date. You can change the date any time from the artwork detail screen. Artworks dated before the birth month are grouped under \"Other\"."}}, {"@type": "Question", "name": "My artworks don't appear on my other device", "acceptedAnswer": {"@type": "Answer", "text": "Make sure both devices are signed in to the same Apple Account with iCloud enabled. The Settings screen shows the current state under \"iCloud sync\" (On / This device only). If it says \"This device only\", sign in to iCloud from iOS Settings."}}, {"@type": "Question", "name": "I want to share with family", "acceptedAnswer": {"@type": "Answer", "text": "Sharing between different Apple Accounts isn't supported. Export a yearly PDF (full access) and send that to family who live elsewhere."}}, {"@type": "Question", "name": "I want to undo releasing an artwork", "acceptedAnswer": {"@type": "Answer", "text": "Open the artwork from the gallery and set \"The original\" back to Kept — the release date is cleared too. If you're still in organize mode, use Undo to reverse the last decision."}}, {"@type": "Question", "name": "I purchased but nothing unlocked", "acceptedAnswer": {"@type": "Answer", "text": "Try Restore purchase on the paywall or in Settings. You must be signed in with the Apple Account you purchased with. If your purchase needs family approval (Ask to Buy), full access unlocks automatically once it's approved."}}, {"@type": "Question", "name": "I want to use less storage", "acceptedAnswer": {"@type": "Answer", "text": "By default photos are resized to 3,000px on the long edge. If \"Save at original quality\" is on in Settings, photos are saved without resizing and use more space. Settings shows how much you're currently using."}}, {"@type": "Question", "name": "Can I back up my data?", "acceptedAnswer": {"@type": "Answer", "text": "Your artworks live in your own iCloud, so they carry over when you replace your device as long as iCloud is enabled. We also recommend exporting a yearly PDF as a keepsake copy of the years that matter most."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "The camera doesn't open when I tap capture", "acceptedAnswer": {"@type": "Answer", "text": "Check that iOS Settings &gt; SakuLog &gt; Camera is enabled. Note that the document camera isn't available on the Simulator and on some devices — use \"Choose from Photos\" instead."}}, {"@type": "Question", "name": "An artwork is filed under the wrong age", "acceptedAnswer": {"@type": "Answer", "text": "Check both your child's birth month and the artwork's date . Age is calculated as how old the child was on the artwork's date. You can change the date any time from the artwork detail screen. Artworks dated before the birth month are grouped under \"Other\"."}}, {"@type": "Question", "name": "My artworks don't appear on my other device", "acceptedAnswer": {"@type": "Answer", "text": "Make sure both devices are signed in to the same Apple Account with iCloud enabled. The Settings screen shows the current state under \"iCloud sync\" (On / This device only). If it says \"This device only\", sign in to iCloud from iOS Settings."}}, {"@type": "Question", "name": "I want to share with family", "acceptedAnswer": {"@type": "Answer", "text": "Sharing between different Apple Accounts isn't supported. Export a yearly PDF (full access) and send that to family who live elsewhere."}}, {"@type": "Question", "name": "I want to undo releasing an artwork", "acceptedAnswer": {"@type": "Answer", "text": "Open the artwork from the gallery and set \"The original\" back to Kept — the release date is cleared too. If you're still in organize mode, use Undo to reverse the last decision."}}, {"@type": "Question", "name": "I purchased but nothing unlocked", "acceptedAnswer": {"@type": "Answer", "text": "Try Restore purchase on the paywall or in Settings. You must be signed in with the Apple Account you purchased with. If your purchase needs family approval (Ask to Buy), full access unlocks automatically once it's approved."}}, {"@type": "Question", "name": "I want to use less storage", "acceptedAnswer": {"@type": "Answer", "text": "By default photos are resized to 3,000px on the long edge. If \"Save at original quality\" is on in Settings, photos are saved without resizing and use more space. Settings shows how much you're currently using."}}, {"@type": "Question", "name": "Can I back up my data?", "acceptedAnswer": {"@type": "Answer", "text": "Your artworks live in your own iCloud, so they carry over when you replace your device as long as iCloud is enabled. We also recommend exporting a yearly PDF as a keepsake copy of the years that matter most."}}, {"@type": "Question", "name": "Is there an Android version?", "acceptedAnswer": {"@type": "Answer", "text": "The Android version supports Android 9.0 and later. Download it from Google Play . To move to a new phone, export a backup from inside the app and import it on the new device. Cloud backup is disabled in the Android version. For questions, use the contact address below. Telling us whether you are on the iOS or the Android version gets you a faster answer."}}]}</script>
 </head>
 <body>
 
@@ -514,12 +525,10 @@ and what you were doing on which screen when it happened.</p>
 </div></section>
 <section class="ftlegal">
 <h2 id="android-support">About the Android version</h2>
-<p>The Android version supports Android 9.0 and later. It is being prepared for Google Play and cannot be downloaded yet.</p>
+<p>The Android version supports Android 9.0 and later. Download it from <a href="https://play.google.com/store/apps/details?id=com.chen.sakulog" target="_blank" rel="noopener">Google Play</a>.</p>
 <p>To move to a new phone, export a backup from inside the app and import it on the new device. Cloud backup is disabled in the Android version.</p>
 <p>For questions, use the contact address below. Telling us whether you are on the iOS or the Android version gets you a faster answer.</p>
 </section>
-
-
 </main>
 <footer class="footer">
   <div class="container">

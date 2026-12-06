@@ -1,10 +1,10 @@
 # Freetokyo Labs
 
-> Freetokyo Labs がリリースしているアプリ群の紹介ページ集約サイト。各アプリのプロダクト紹介、サポート、利用規約、プライバシーポリシーをホストする。健康（Health）・くらし（Life）・おかね（Money）・しごと（Work）の 4 カテゴリで、合計 51 本（配信中 48 本・近日公開 3 本）。現在は App Store（iOS / iPadOS / watchOS）で配信し、うち 35 本は Google Play でも配信し、2 本は Android 版を準備している。多くが完全オフライン・アカウント不要・買い切り。
+> Freetokyo Labs がリリースしているアプリ群の紹介ページ集約サイト。各アプリのプロダクト紹介、サポート、利用規約、プライバシーポリシーをホストする。健康（Health）・くらし（Life）・おかね（Money）・しごと（Work）の 4 カテゴリで、合計 51 本（配信中 48 本・近日公開 3 本）。現在は App Store（iOS / iPadOS / watchOS）で配信し、うち 42 本は Google Play でも配信している。多くが完全オフライン・アカウント不要・買い切り。
 
 サイト: https://freetokyolabs.com/ （日本語） / https://freetokyolabs.com/en/ （English）
 アプリ数: 51（健康 9 / くらし 21 / おかね 5 / しごと 16）
-配信: App Store 48 本 / Google Play 35 本（Android 版を 2 本準備中）
+配信: App Store 48 本 / Google Play 42 本
 
 ## Apps
 
@@ -16,7 +16,7 @@
   - 詳細: https://freetokyolabs.com/recoverysync/llms.txt
 - [SaunaFlow](https://freetokyolabs.com/saunaflow/): Apple Watch で使うサウナ・水風呂・休憩タイマー。ととのいスコア、履歴、プリセット、買い切りプレミアム、完全オフライン。
   - App Store: https://apps.apple.com/app/id6761906547
-  - Google Play: 準備中 / in preparation（Android 9.0 以降）
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.saunaflow（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/saunaflow/llms.txt
 - [Trero](https://freetokyolabs.com/trero/): iPhone / Apple Watch 向け筋トレ・ワークアウト記録アプリ。前回値の再利用、目標管理、進捗分析、体組成連動。34 言語対応のフラッグシップアプリ。
   - App Store: https://apps.apple.com/app/id6760746164
@@ -39,7 +39,7 @@
   - 詳細: https://freetokyolabs.com/atamalog/llms.txt
 - [Hadalog（ハダログ）](https://freetokyolabs.com/hadalog/): 天気と生活習慣の重なりから「明日の肌」を見通す iOS / watchOS アプリ。突っ張り・ベタつき・ゆらぎの 3 問を 15 秒タップするだけで、湿度・気温・UV・風と睡眠などの生活習慣との関係を可視化する。使ったコスメを記録すれば、使った日と使わなかった日で指数の平均がどう違ったかも見比べられる。肌を撮影する必要はない。診断・医療目的ではない。アカウント不要・買い切り。
   - App Store: https://apps.apple.com/app/id6793892712
-  - Google Play: 準備中 / in preparation（Android 9.0 以降）
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.hadalog（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/hadalog/llms.txt
 - [نسمة / Nasma（ナスマ）](https://freetokyolabs.com/nasma/): 紙巻きたばこと水たばこ（シーシャ）を別々の単位で記録するアプリ。セッション・時間・フレーバー・場所まで残し、単一換算は行わない。ラマダンの断食時間中に吸わなかった時間を集計でき、開始日は地域の発表に合わせて調整できる。完全オフライン・アカウント不要・買い切り。8 言語対応（アラビア語は RTL）。
   - App Store: https://apps.apple.com/app/id6797344961
@@ -50,6 +50,7 @@
 
 - [IeKan（家看）](https://freetokyolabs.com/iekan/): 離れて暮らす家族で実家を見守る iOS アプリ。写真タイムライン、季節のチェックリスト、登記・税のチェック、書類スキャン、帰省の報告と記録の受け渡し、シンプルモード。
   - App Store: https://apps.apple.com/app/id6764244913
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.iekan（Android 8.0 以降）
   - 詳細: https://freetokyolabs.com/iekan/llms.txt
 - [PrintSummary / プリサマ](https://freetokyolabs.com/printmemo/): 学校プリントを撮るだけで OCR が読み取り、締切と提出状況をまとめて管理する iOS アプリ。家族カレンダー連携対応。
   - App Store: https://apps.apple.com/app/id6761879860
@@ -82,6 +83,7 @@
   - 詳細: https://freetokyolabs.com/lifeweeks/llms.txt
 - [Jamalog](https://freetokyolabs.com/jamalog/): ラクダの飼い主のための完全オフラインの台帳 iOS アプリ。プロフィール・健康記録・血統・レース・書類・リマインダーを端末内で一元管理。アカウント不要・データ収集なし。45言語対応（アラビア語は RTL）。
   - App Store: https://apps.apple.com/app/id6788732648
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.jamalog（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/jamalog/llms.txt
 - [Saqrlog（サクルログ）](https://freetokyolabs.com/saqrlog/): 鷹匠のための完全オフライン台帳 iOS アプリ。1 羽ごとに体重・給餌・訓練・狩りを日々記録し、飛翔前のコンディションを数字で管理。アカウント不要・データ収集なし。العربية（RTL）/ اردو / English / 日本語 / Deutsch / Español / Français 対応。
   - App Store: https://apps.apple.com/app/id6789535072
@@ -101,12 +103,13 @@
   - 詳細: https://freetokyolabs.com/hazelog/llms.txt
 - [SakuLog（サクログ）](https://freetokyolabs.com/sakulog/): こどもの絵や工作を撮るだけでまっすぐ補正し、年齢べつに自動整理する iOS アプリ。残す・手放すをスワイプで決める整理モードで、現物を納得して手放せる。データはユーザー本人の iCloud のみ・アカウント不要・買い切り。
   - App Store: https://apps.apple.com/app/id6791827004
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.sakulog（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/sakulog/llms.txt
 - [Khaylog（ハイログ）](https://freetokyolabs.com/khaylog/): 馬主のための完全オフライン馬管理台帳 iOS アプリ。装蹄・ワクチンの期限通知、費用の通貨別集計、5 代血統・ショー・繁殖まで一台で管理。アカウント不要・買い切り。35 言語対応（アラビア語は RTL）。
   - App Store: https://apps.apple.com/app/id6792197271
   - Google Play: https://play.google.com/store/apps/details?id=com.chen.khaylog（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/khaylog/llms.txt
-- [Unelog（ウネログ）](https://freetokyolabs.com/unelog/): 市民農園・貸し農園の「区画」に特化した区画栽培カルテ iOS アプリ。記録は端末に保存し、iCloud 同期は任意。畝ごとの作付け、訪園ログ、契約更新リマインド、連作チェックを契約から収穫まで一つで管理。買い切り。
+- [Unelog（ウネログ）](https://freetokyolabs.com/unelog/): 市民農園・貸し農園の「区画」に特化した区画栽培カルテ iPhone アプリ（Apple Watch 対応）。畝ごとの作付け、訪園ログ、契約更新リマインド、連作チェックを契約から収穫まで一つで管理。農地・樹園地向けのファームモード（追加の買い切り）では複数の圃場、GPS の作業記録、農場の地図、水槽と井戸、木の台帳、点検、記録簿の PDF。記録は端末に保存し、iCloud 同期は任意。開発者はデータを受け取らない。買い切り（サブスクなし）。
   - App Store: https://apps.apple.com/app/id6792154276
   - Google Play: https://play.google.com/store/apps/details?id=com.chen.unelog（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/unelog/llms.txt
@@ -137,6 +140,7 @@
   - 詳細: https://freetokyolabs.com/mochiru/llms.txt
 - [ザイチョウ（Zaicho）](https://freetokyolabs.com/zaicho/): 完全オフラインの財産目録 iOS アプリ。金融資産・不動産・富裕層資産クラスを台帳で管理し、純資産の推移から相続税の概算・財産目録 PDF まで端末内で完結。データ収集なし・口座連携なし・買い切り 3,000 円・広告なし。
   - App Store: https://apps.apple.com/app/id6788175241
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.zaicho（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/zaicho/llms.txt
 - [ケイヒバ（Keihiba）](https://freetokyolabs.com/keihiba/): 個人事業主・フリーランス向けの経費レシート整理 iOS アプリ。レシート撮影と電子取引データ取り込みから端末内 OCR で日付・金額・取引先を抽出し、月次集計と CSV / PDF 書き出し。電子帳簿保存法への対応を支援。完全オフライン・買い切り。
   - App Store: https://apps.apple.com/app/id6779895529
@@ -150,6 +154,7 @@
 
 - [アラリ（Arari）](https://freetokyolabs.com/arari/): フリーランス・一人法人のための業務アプリ。案件ごとの粗利と実質時給を、工数と経費を差し引いたうえで表示する。見積・納品・請求の PDF は税率ごとの内訳と源泉徴収に対応し、顧客ごとの言語で出力できる。消費税の端数処理は伝票につき税率ごとに1回。為替レートは手入力で通信は行わない（iCloud 同期のみ任意）。iPhone / iPad / Mac ネイティブの3ペイン、ユニバーサル購入。
   - App Store: https://apps.apple.com/app/id6797534182
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.arari（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/arari/llms.txt
 - [CareHours](https://freetokyolabs.com/carehours/): 訪問介護ヘルパー向けの給与管理 iOS アプリ。訪問記録、夜間・休日の割増自動計算、月次 PDF レポート出力。
   - App Store: https://apps.apple.com/app/id6769304063
@@ -191,7 +196,7 @@
   - App Store: https://apps.apple.com/app/id6792252166
   - Google Play: https://play.google.com/store/apps/details?id=com.chen.inkarte（Android 8.0 以降）
   - 詳細: https://freetokyolabs.com/inkarte/llms.txt
-- [テマログ（Temalog）](https://freetokyolabs.com/temalog/): 建設業の一人親方（個人事業主）向けの出面・立替材料記録 iOS アプリ。人工（にんく）を単位に現場ごとの単価で金額を出し、立て替えた材料をレシート写真つきで残す。単価改定は履歴として積み、締め確定時に金額をスナップショットで凍結するため、すでに元請へ出した請求根拠が後から書き換わらない。締め日は現場ごとに設定でき、支払サイトから入金予定日を生成する。完全ローカル・アカウント不要・買い切り。iPhone（iOS 18 以降）と Android。アプリは日本語・英語を含む 34 言語。
+- [テマログ（Temalog）](https://freetokyolabs.com/temalog/): 建設業の一人親方（個人事業主）向けの出面・立替材料記録 iOS アプリ。人工（にんく）を単位に現場ごとの単価で金額を出し、立て替えた材料をレシート写真つきで残す。単価改定は履歴として積み、締め確定時に金額をスナップショットで凍結するため、すでに元請へ出した請求根拠が後から書き換わらない。締め日は現場ごとに設定でき、支払サイトから入金予定日を生成する。完全ローカル・アカウント不要・買い切り。日本語 / English。
   - App Store: https://apps.apple.com/app/id6799075773
   - Google Play: https://play.google.com/store/apps/details?id=com.chen.temalog（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/temalog/llms.txt

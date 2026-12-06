@@ -388,7 +388,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
    素の青いテキストリンクとして出ていた（trero のヒーローで実測。
    background: rgba(0,0,0,0) で、二次導線のほうがボタンとして目立っていた）。
    クラス名ではなくリンク先で拾えば、本文に触らず全アプリ・全ロケールで直る。 */
-.ftbody a[href*="apps.apple.com"]{
+.ftbody a[href*="apps.apple.com"],
+.ftbody a[data-ftplay]{
   display:inline-block;
   background:var(--brand-bg,var(--color-accent));
   color:var(--brand-fg,#fff);
@@ -397,9 +398,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
   text-align:center; text-decoration:none;
   max-width:100%; margin:6px 6px 6px 0;
 }
-.ftbody a[href*="apps.apple.com"]:hover{opacity:.9;text-decoration:none}
+.ftbody a[href*="apps.apple.com"]:hover,
+.ftbody a[data-ftplay]:hover{opacity:.9;text-decoration:none}
 /* 表・箇条書き・注記の中のリンクまでボタンにすると読みにくい。 */
-.ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"]{
+.ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"],
+.ftbody :is(table,li,.note,small,footer) a[data-ftplay]{
   display:inline; background:none; color:var(--color-accent);
   padding:0; border-radius:0; font-weight:inherit; font-size:inherit; margin:0;
 }
@@ -423,6 +426,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .ftcta h2{margin:0 0 6px;border:0;padding:0;font-size:20px}
 .ftcta p{margin:0 0 16px;color:var(--color-text-sub);font-size:15px}
 .ftcta__price{display:block;margin-top:10px;font-size:13px;color:var(--color-text-mute)}
+/* App Store と Google Play の両方で配信しているときは2つ並ぶ。狭い画面では折り返す */
+.ftcta__btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+/* App Store 側はリンク先の規則（下の「App Store 導線」）で丸いピルになる。
+   Play のボタンだけ角丸の四角にならないよう、2つを同じ形に揃える */
+.ftcta__btns .cta{margin:0;padding:13px 26px;border-radius:999px;
+  font-size:16px;line-height:1.4}
 
 /* ダークではブランド色が面と同化する（64本中46本が #1c1c1e と 3:1 未満。
    trero #1d1d1f は 1.01:1 でボタンが完全に消える）。
@@ -430,11 +439,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 @media (prefers-color-scheme:dark){
   .ftbody .cta,
   .ftbody a[href*="apps.apple.com"],
+  .ftbody a[data-ftplay],
   .nav__cta{
     background:var(--brand-bg-dark,var(--color-accent));
     color:var(--brand-fg-dark,#fff);
   }
-  .ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"]{
+  .ftbody :is(table,li,.note,small,footer) a[href*="apps.apple.com"],
+  .ftbody :is(table,li,.note,small,footer) a[data-ftplay]{
     background:none; color:var(--color-accent);
   }
 }
@@ -455,7 +466,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .ftshot figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--color-text-sub)}
 @media (max-width:520px){.ftshot{width:158px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ザイチョウ（Zaicho）", "description": "ザイチョウは、完全オフライン・買い切りの財産目録アプリ。金融資産・不動産・富裕層資産クラスを台帳で管理し、純資産の推移から相続税の概算・財産目録PDFまで、すべて端末内で完結。口座連携なし・データ収集なし・広告なし。", "inLanguage": "ja", "operatingSystem": "iOS", "applicationCategory": "FinanceApplication", "url": "https://freetokyolabs.com/zaicho/", "image": "https://freetokyolabs.com/zaicho/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6788175241", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ザイチョウ（Zaicho）", "description": "ザイチョウは、完全オフライン・買い切りの財産目録アプリ。金融資産・不動産・富裕層資産クラスを台帳で管理し、純資産の推移から相続税の概算・財産目録PDFまで、すべて端末内で完結。口座連携なし・データ収集なし・広告なし。", "inLanguage": "ja", "operatingSystem": "iOS 18.0+, Android 9.0+", "applicationCategory": "FinanceApplication", "url": "https://freetokyolabs.com/zaicho/", "image": "https://freetokyolabs.com/zaicho/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6788175241", "sameAs": ["https://apps.apple.com/app/id6788175241", "https://play.google.com/store/apps/details?id=com.chen.zaicho"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/"}, {"@type": "ListItem", "position": 2, "name": "ザイチョウ（Zaicho）", "item": "https://freetokyolabs.com/zaicho/"}]}</script>
 </head>
 <body>
@@ -487,6 +498,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
       <span class="badge">iOS 18.0+</span>
     </div>
     <a class="cta" href="https://apps.apple.com/app/id6788175241">App Store で見る</a>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.chen.zaicho" target="_blank" rel="noopener" data-ftplay>Google Play で見る</a>
     <span class="price-note">無料で利用開始 ／ フルアクセスは買い切り ¥3,000</span>
   </div>
 </section>
@@ -550,22 +562,22 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
     <p class="note" style="margin-top:24px">本アプリは一般的な情報提供・学習目的のツールであり、特定の金融商品の推奨・勧誘や、税務・投資の助言を行うものではありません。相続税の試算は「相続税の総額」の概算であり、実際の申告・納税額とは異なります。</p>
   </div>
 </section>
-<section class="ftshots" aria-label="アプリの画面">
-<h2>アプリの画面</h2>
-<div class="ftshot-row"><figure class="ftshot"><img src="shots/ja/01.webp" alt="ホーム。純資産 ¥181,500,000 と前月比 +¥500,000、資産合計と負債合計、カテゴリ別の内訳（現金預金・上場株式・債券・不動産・非上場株式・貴金属・美術品・負債）" width="360" height="782" loading="lazy" decoding="async"><figcaption>資産の全体像を ひと画面で</figcaption></figure><figure class="ftshot"><img src="shots/ja/02.webp" alt="資産の一覧。現金預金・上場株式投資信託・債券保険・不動産（時価）・非上場株式・貴金属が、銘柄名と金額つきで並ぶ" width="360" height="782" loading="lazy" decoding="async"><figcaption>預金・株式・不動産を ひとつの台帳に</figcaption></figure><figure class="ftshot"><img src="shots/ja/03.webp" alt="純資産の推移。今月の純資産と、月次スナップショットを記録するボタン、推移の折れ線グラフと記録一覧" width="360" height="782" loading="lazy" decoding="async"><figcaption>純資産の推移を 月ごとに記録</figcaption></figure></div>
-</section>
+
 
 <section class="ftlegal">
 <h2 id="android-about">Android 版について</h2>
-<p>Zaicho は Android 版を準備しています。Android 9.0 以降に対応し、Google Play での公開を予定しています。</p>
+<p>Zaicho の Android 版は <a href="https://play.google.com/store/apps/details?id=com.chen.zaicho" target="_blank" rel="noopener">Google Play</a> で配信しています。Android 9.0 以降に対応しています。</p>
 <p>iOS 版と同じ計算・同じ判定になるよう、両方の実装を同じ検証データで突き合わせて作っています。保存先とバックアップの扱いは<a href="privacy.html#android-privacy">プライバシーポリシー</a>に書いてあります。</p>
-<p>公開まではリンクを掲載していません。公開時にこのページと<a href="support.html#android-support">サポートページ</a>でお知らせします。</p>
+<p>Android 版についてのご質問は<a href="support.html#android-support">サポートページ</a>をご覧ください。</p>
 </section>
-
+<section class="ftshots" aria-label="アプリの画面">
+<h2>アプリの画面</h2>
+<div class="ftshot-row"><figure class="ftshot"><img src="shots/ja/01.webp" alt="ホーム。純資産 ¥181,500,000 と前月比 +¥500,000、資産合計と負債合計、カテゴリ別の内訳（現金預金・上場株式・債券・不動産・非上場株式・貴金属・美術品・負債）" width="360" height="782" loading="lazy" decoding="async"><figcaption>買い切り・広告なし 完全オフライン</figcaption></figure><figure class="ftshot"><img src="shots/ja/02.webp" alt="資産の一覧。現金預金・上場株式投資信託・債券保険・不動産（時価）・非上場株式・貴金属が、銘柄名と金額つきで並ぶ" width="360" height="782" loading="lazy" decoding="async"><figcaption>預金・株式・不動産を ひとつの台帳に</figcaption></figure><figure class="ftshot"><img src="shots/ja/03.webp" alt="純資産の推移。今月の純資産と、月次スナップショットを記録するボタン、推移の折れ線グラフと記録一覧" width="360" height="782" loading="lazy" decoding="async"><figcaption>純資産の推移を 月ごとに記録</figcaption></figure></div>
+</section>
 <section class="ftcta">
 <h2>ザイチョウ（Zaicho）</h2>
-<p>App Store から入手できます。iPhone / iPad でそのまま使えます。</p>
-<a class="cta" href="https://apps.apple.com/app/id6788175241" target="_blank" rel="noopener">App Store で見る</a><span class="ftcta__price">無料（アプリ内課金あり）</span>
+<p>App Store と Google Play から入手できます。iPhone / iPad でも Android でも使えます。</p>
+<div class="ftcta__btns"><a class="cta" href="https://apps.apple.com/app/id6788175241" target="_blank" rel="noopener">App Store で見る</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.chen.zaicho" target="_blank" rel="noopener">Google Play で見る</a></div><span class="ftcta__price">無料（アプリ内課金あり）</span>
 </section>
 </main>
 <footer class="footer">
