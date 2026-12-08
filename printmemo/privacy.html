@@ -30,7 +30,7 @@
 <meta name="apple-itunes-app" content="app-id=6761879860">
 <style>:root{--brand-1:#f59e0b;--brand-2:#fde047;--brand-bg:#cc850d;--brand-fg:#111114;--brand-bg-dark:#f59e0b;--brand-fg-dark:#111114}</style>
 <link rel="stylesheet" href="../assets/base.css?v=ccd6470af4">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PrintSummary / プリサマ", "description": "プリサマ（PrintSummary）（学校プリント整理アプリ）のプライバシーポリシーです。アプリが収集する情報の種類、利用目的、第三者提供の有無、データの保存と削除方法について説明します。本アプリは端末内で動作し、プリント画像を外部に無断送信しません。", "inLanguage": "ja", "operatingSystem": "iOS 17.6+", "applicationCategory": "LifestyleApplication", "url": "https://freetokyolabs.com/printmemo/", "image": "https://freetokyolabs.com/printmemo/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6761879860", "sameAs": ["https://apps.apple.com/app/id6761879860"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PrintSummary / プリサマ", "description": "プリサマ（PrintSummary）（学校プリント整理アプリ）のプライバシーポリシーです。アプリが収集する情報の種類、利用目的、第三者提供の有無、データの保存と削除方法について説明します。本アプリは端末内で動作し、プリント画像を外部に無断送信しません。", "inLanguage": "ja", "operatingSystem": "iOS 17.6+, Android 9.0+", "applicationCategory": "LifestyleApplication", "url": "https://freetokyolabs.com/printmemo/", "image": "https://freetokyolabs.com/printmemo/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6761879860", "sameAs": ["https://apps.apple.com/app/id6761879860", "https://play.google.com/store/apps/details?id=com.chen.printmemo"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/"}, {"@type": "ListItem", "position": 2, "name": "PrintSummary / プリサマ", "item": "https://freetokyolabs.com/printmemo/"}, {"@type": "ListItem", "position": 3, "name": "プライバシー", "item": "https://freetokyolabs.com/printmemo/privacy.html"}]}</script>
 </head>
 <body>
@@ -127,6 +127,21 @@
 
       
     </div>
+
+<section class="ftlegal">
+<h2 id="android-privacy">Android 版でのデータの扱い</h2>
+<p>以下は Android 版（Android 9.0 以降）についての説明です。iOS 版の記述は上のとおりで、Android 版はここに書いた点だけが異なります。</p>
+<p>記録したデータは端末内のローカルデータベース（Room）に保存され、開発者のサーバーへ送られることはありません。</p>
+<p>撮影・取り込んだプリントの画像は、端末内のアプリ専用の領域に保存されます。お子さまの名前や追加した語彙などの設定も端末内に置きます。上の「4. 保存場所」に書いた保存先の名前（Application Support・UserDefaults）は iOS 版のもので、Android 版ではここに書いた場所になります。</p>
+<p>クラウドバックアップと端末間移行はどちらも無効にしてあります（<code>allowBackup="false"</code> と <code>data_extraction_rules.xml</code>）。端末を替えるときは、アプリ内の書き出し機能でご自身でバックアップしてください。</p>
+<p>書き出しは設定の「バックアップ」から JSON ファイルで行い、新しい端末で読み込めます（無料）。画像を含めるかどうかは書き出すときに選べます。書き出したファイルは、利用者が選んだ保存先に置かれます。</p>
+<p>利用している外部サービスは Google Play Billing（購入）と Google Play In-app Review（評価の依頼）だけです。決済はすべて Google が処理し、カード番号などの決済情報が開発者に渡ることはありません。</p>
+<p>Android 版はネットワーク権限（<code>INTERNET</code>）そのものを持ちません。撮影した画像の文字認識（OCR）はアプリに同梱した ML Kit のモデルで端末内で行い、締切の整理・通知・バックアップの書き出しも端末内で完結します。アプリ自身が外部へ通信することはありません（購入のときに通信するのは Google Play ストアアプリの側です）。</p>
+<p>アプリが求める端末の権限は通知の表示と端末の再起動後に通知を組み直すことだけです。いずれも該当する機能を使うときにのみ要求され、断っても他の機能は使えます。</p>
+<p>上の「3. 権限」に書いたカメラと写真の許可は、Android 版では求めません。撮影は端末のカメラアプリで行い、撮った写真だけを本アプリが受け取ります。写真やファイルから取り込む場合も、利用者が選んだものだけを読み取ります。</p>
+<p>アプリをアンインストールすると、端末内のデータは削除されます。バックアップも移行も無効なので、端末の外にコピーは残りません。</p>
+</section>
+
 <section class="ftlegal">
 <h2>事業者・お問い合わせ・権利について</h2>
 <p>本アプリの提供者（データ管理者）は Freetokyo Labs です。 本ポリシーおよび個人データの取り扱いに関するお問い合わせは support@freetokyolabs.com までご連絡ください。 通常5営業日以内に返信します。</p>

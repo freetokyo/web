@@ -29,7 +29,7 @@
 <meta name="apple-itunes-app" content="app-id=6761879860">
 <style>:root{--brand-1:#f59e0b;--brand-2:#fde047;--brand-bg:#cc850d;--brand-fg:#111114;--brand-bg-dark:#f59e0b;--brand-fg-dark:#111114}</style>
 <link rel="stylesheet" href="../../assets/base.css?v=ccd6470af4">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PrintSummary", "description": "Privacy policy for PrintSummary, the school handout organizer. What the app handles — handout images, OCR text, deadlines, notification settings, purchase status — where it is stored, and what is never transmitted externally.", "inLanguage": "en", "operatingSystem": "iOS 17.6+", "applicationCategory": "LifestyleApplication", "url": "https://freetokyolabs.com/printmemo/en/", "image": "https://freetokyolabs.com/printmemo/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6761879860", "sameAs": ["https://apps.apple.com/app/id6761879860"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PrintSummary", "description": "Privacy policy for PrintSummary, the school handout organizer. What the app handles — handout images, OCR text, deadlines, notification settings, purchase status — where it is stored, and what is never transmitted externally.", "inLanguage": "en", "operatingSystem": "iOS 17.6+, Android 9.0+", "applicationCategory": "LifestyleApplication", "url": "https://freetokyolabs.com/printmemo/en/", "image": "https://freetokyolabs.com/printmemo/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6761879860", "sameAs": ["https://apps.apple.com/app/id6761879860", "https://play.google.com/store/apps/details?id=com.chen.printmemo"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/en/"}, {"@type": "ListItem", "position": 2, "name": "PrintSummary", "item": "https://freetokyolabs.com/printmemo/en/"}, {"@type": "ListItem", "position": 3, "name": "Privacy", "item": "https://freetokyolabs.com/printmemo/en/privacy.html"}]}</script>
 </head>
 <body>
@@ -120,6 +120,21 @@
         </div>
       </section>
     </div>
+
+<section class="ftlegal">
+<h2 id="android-privacy">How the Android version handles your data</h2>
+<p>The following describes the Android version (Android 9.0 and later). Everything above applies to iOS; only the points below differ on Android.</p>
+<p>Your records are stored in a local database (Room) on your device. They are never sent to the developer's servers.</p>
+<p>The handout images you capture or import are stored in the app's private storage on your device. Settings such as your child's name and the words you add also stay on your device. The storage locations named in the policy above (Application Support, UserDefaults) are those of the iOS version; on Android the data is kept where described here.</p>
+<p>Both cloud backup and device-to-device transfer are disabled (<code>allowBackup="false"</code> plus <code>data_extraction_rules.xml</code>). To move to a new device, export a backup yourself from inside the app.</p>
+<p>The export is a JSON file made from Backup in Settings, which you can import on the new device (free). You choose whether to include images when you export. The exported file is saved wherever you choose.</p>
+<p>The only external services used are Google Play Billing (purchases) and Google Play In-app Review (rating prompt). Google processes all payments; card details never reach the developer.</p>
+<p>The Android version does not hold the network permission (<code>INTERNET</code>) at all. Text recognition (OCR) runs on your device with the ML Kit model bundled in the app, and deadline sorting, reminders and backup export all happen on your device too. The app itself never communicates externally — when you buy, it is the Google Play Store app that talks to the network.</p>
+<p>The only device permissions the app requests are showing notifications and re-arming reminders after a reboot. Each is asked for only when you use the matching feature, and declining leaves the rest of the app usable.</p>
+<p>The Android version does not request the camera or photo permissions that the iOS version uses. Photos are taken with your device's camera app, and only the photo you take is handed to the app. When you import from your photos or files, only the items you choose are read.</p>
+<p>Uninstalling the app deletes the data on your device. With backup and transfer disabled, no copy remains outside it.</p>
+</section>
+
 <section class="ftlegal">
 <h2>Controller, contact and your rights</h2>
 <p>This app is provided by Freetokyo Labs, which acts as the data controller. For any question about this policy or about personal data, contact support@freetokyolabs.com. We normally reply within five business days.</p>

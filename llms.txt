@@ -1,10 +1,10 @@
 # Freetokyo Labs
 
-> Freetokyo Labs がリリースしているアプリ群の紹介ページ集約サイト。各アプリのプロダクト紹介、サポート、利用規約、プライバシーポリシーをホストする。健康（Health）・くらし（Life）・おかね（Money）・しごと（Work）の 4 カテゴリで、合計 51 本（配信中 48 本・近日公開 3 本）。現在は App Store（iOS / iPadOS / watchOS）で配信し、うち 42 本は Google Play でも配信している。多くが完全オフライン・アカウント不要・買い切り。
+> Freetokyo Labs がリリースしているアプリ群の紹介ページ集約サイト。各アプリのプロダクト紹介、サポート、利用規約、プライバシーポリシーをホストする。健康（Health）・くらし（Life）・おかね（Money）・しごと（Work）の 4 カテゴリで、合計 51 本（配信中 48 本・近日公開 3 本）。現在は App Store（iOS / iPadOS / watchOS）で配信し、うち 47 本は Google Play でも配信している。多くが完全オフライン・アカウント不要・買い切り。
 
 サイト: https://freetokyolabs.com/ （日本語） / https://freetokyolabs.com/en/ （English）
 アプリ数: 51（健康 9 / くらし 21 / おかね 5 / しごと 16）
-配信: App Store 48 本 / Google Play 42 本
+配信: App Store 48 本 / Google Play 47 本
 
 ## Apps
 
@@ -36,6 +36,7 @@
   - 詳細: https://freetokyolabs.com/yuralog/llms.txt
 - [Atamalog（アタマログ）](https://freetokyolabs.com/atamalog/): 頭痛などの体調を、気圧の変化・睡眠・心拍といった「条件」と重ねて可視化する iOS / watchOS アプリ。その日の条件の重なりを 0〜100 の指数で示し、条件別の傾向は日数で表示する。分析はすべて端末内（外部送信は Apple の天気サービスのみ）。診断・予測は行わない非医療アプリ。アカウント不要・買い切り。
   - App Store: https://apps.apple.com/app/id6793514760
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.atamalog（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/atamalog/llms.txt
 - [Hadalog（ハダログ）](https://freetokyolabs.com/hadalog/): 天気と生活習慣の重なりから「明日の肌」を見通す iOS / watchOS アプリ。突っ張り・ベタつき・ゆらぎの 3 問を 15 秒タップするだけで、湿度・気温・UV・風と睡眠などの生活習慣との関係を可視化する。使ったコスメを記録すれば、使った日と使わなかった日で指数の平均がどう違ったかも見比べられる。肌を撮影する必要はない。診断・医療目的ではない。アカウント不要・買い切り。
   - App Store: https://apps.apple.com/app/id6793892712
@@ -54,6 +55,7 @@
   - 詳細: https://freetokyolabs.com/iekan/llms.txt
 - [PrintSummary / プリサマ](https://freetokyolabs.com/printmemo/): 学校プリントを撮るだけで OCR が読み取り、締切と提出状況をまとめて管理する iOS アプリ。家族カレンダー連携対応。
   - App Store: https://apps.apple.com/app/id6761879860
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.printmemo（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/printmemo/llms.txt
 - [Miawell](https://freetokyolabs.com/miawell/): 猫専用の健康記録 iOS アプリ。体重・食事・トイレ・水分・症状を1タップで記録し、いつもと違う変化を通知。動物病院で見せられるPDFと行動改善コーチング付き。
   - App Store: https://apps.apple.com/app/id6774019571
@@ -65,6 +67,7 @@
   - 詳細: https://freetokyolabs.com/sukushori/llms.txt
 - [ヘヤログ（Heyalog）](https://freetokyolabs.com/heyalog/): 賃貸住宅の入居・退去時の部屋状態を写真で記録し、国土交通省「原状回復をめぐるトラブルとガイドライン」準拠のチェックリストと PDF 報告書を作成。同アングル比較撮影で敷金トラブルを防ぐ。完全オフライン・買い切り 600 円・広告なし。
   - App Store: https://apps.apple.com/app/id6778713193
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.heyalog（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/heyalog/llms.txt
 - [ジツヒロ（Jitsuhiro）](https://freetokyolabs.com/jitsuhiro/): 中古マンションの間取り図を取り込み、柱・梁を引いた「純・有効面積」と帖差を算出。家具配置で動線・クリアランスも検証でき、内見・住み替えの意思決定を図面の数字だけに頼らず確かめられる。完全オフライン・買い切り。
   - App Store: https://apps.apple.com/app/id6779472712
@@ -144,6 +147,7 @@
   - 詳細: https://freetokyolabs.com/zaicho/llms.txt
 - [ケイヒバ（Keihiba）](https://freetokyolabs.com/keihiba/): 個人事業主・フリーランス向けの経費レシート整理 iOS アプリ。レシート撮影と電子取引データ取り込みから端末内 OCR で日付・金額・取引先を抽出し、月次集計と CSV / PDF 書き出し。電子帳簿保存法への対応を支援。完全オフライン・買い切り。
   - App Store: https://apps.apple.com/app/id6779895529
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.keihiba（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/keihiba/llms.txt
 - [キメカブ（Kimekabu）](https://freetokyolabs.com/kimekabu/): 株の「売買判断」を記録し、決済時に自分の計画と照合するトレードノート iOS アプリ。損益ではなく「判断の質」を振り返り、売買ルールの再現性を高める。投資助言ではなく自分の記録・振り返り用。口座連携なし・完全オフライン・買い切り。日本語 / English 対応。
   - App Store: https://apps.apple.com/app/id6789459452
@@ -202,6 +206,7 @@
   - 詳細: https://freetokyolabs.com/temalog/llms.txt
 - [Hemlog（ヘムログ）](https://freetokyolabs.com/hemlog/): 洋服のお直し職人向けの iOS / iPadOS アプリ。記録の単位を「顧客の体」ではなく「一着ごとの直し」に置き、元寸法・仕上がり寸法・測定条件（基準点/ヒール高/姿勢）・折り返し代の残量・仕上がり写真を1枚のカードにまとめる。各寸法は実測/指示/算出を区別し、実測が足りない記録には再現の根拠が不足と表示する。inch は 1/8 刻みの分数入力。通信を行わずアカウント登録もない。
   - App Store: https://apps.apple.com/app/id6800742261
+  - Google Play: https://play.google.com/store/apps/details?id=com.chen.hemlog（Android 8.0 以降）
   - 詳細: https://freetokyolabs.com/hemlog/llms.txt
 - [وقتين / Waqtain（ワクタイン）](https://freetokyolabs.com/waqtain/): 礼拝と礼拝のあいだの「実際に使える作業時間」を可視化し、会議とタスクをその枠に収める iOS アプリ。礼拝前後のバッファを差し引いた作業ウィンドウを毎日生成し、長時間タスクは礼拝で分割する。礼拝時刻は端末内の天文計算による推定値（地元モスクの告知が基準）。完全オフライン・アカウント不要・買い切り。アラビア語（RTL）/ 英語 / 日本語。
   - App Store: https://apps.apple.com/app/id6799283353
