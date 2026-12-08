@@ -63,7 +63,7 @@
 <h2 id="android-privacy">How the Android version handles your data</h2>
 <p>The following describes the Android version (Android 9.0 and later). Everything above applies to iOS; only the points below differ on Android.</p>
 <p>Your records are stored in a local database (Room) on your device. They are never sent to the developer's servers.</p>
-<p>Google cloud backup is disabled (<code>allowBackup="false"</code>). Direct device-to-device transfer when you change phones follows the Android default. If you do not want a copy to leave the device, exclude this app during transfer.</p>
+<p>Google cloud backup is disabled (<code>allowBackup="false"</code>). Direct device-to-device transfer when you change phones carries only part of the app's data, as limited in <code>data_extraction_rules.xml</code>. If you do not want a copy to leave the device, exclude this app during transfer.</p>
 <p>When you move to a new phone by direct device-to-device transfer (cable or wireless), only the record database, the receipt and daily-report photos, and your settings are carried over. Your purchase record and scheduled notifications are not: the new device asks Google Play for your purchase status again and reschedules notifications. The transfer happens between your two devices and never passes through the developer's servers.</p>
 <p>The only external services used are Google Play Billing (purchases) and Google Play In-app Review (rating prompt). Google processes all payments; card details never reach the developer.</p>
 <p>The only device permissions the app requests are showing notifications and re-arming reminders after a reboot. Each is asked for only when you use the matching feature, and declining leaves the rest of the app usable.</p>
