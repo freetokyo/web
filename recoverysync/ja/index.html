@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RecoverySync — HRV・睡眠・安静時心拍数から毎朝の回復スコア</title>
+<meta name="description" content="心拍変動（HRV）・安静時心拍数・睡眠から、毎朝ひとつの回復スコアを。iPhone はヘルスケア、Android は Health Connect の記録を使います。無料で始められ、フルアクセスは買い切り。サブスクなし・アカウント不要で、データは端末の外に出ません。">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<link rel="canonical" href="https://freetokyolabs.com/recoverysync/ja/">
+<link rel="alternate" type="text/plain" href="https://freetokyolabs.com/recoverysync/llms.txt" title="llms.txt">
+<link rel="alternate" hreflang="en" href="https://freetokyolabs.com/recoverysync/">
+<link rel="alternate" hreflang="ar" href="https://freetokyolabs.com/recoverysync/ar/">
+<link rel="alternate" hreflang="bn" href="https://freetokyolabs.com/recoverysync/bn/">
+<link rel="alternate" hreflang="ca" href="https://freetokyolabs.com/recoverysync/ca/">
+<link rel="alternate" hreflang="cs" href="https://freetokyolabs.com/recoverysync/cs/">
+<link rel="alternate" hreflang="da" href="https://freetokyolabs.com/recoverysync/da/">
+<link rel="alternate" hreflang="de" href="https://freetokyolabs.com/recoverysync/de/">
+<link rel="alternate" hreflang="el" href="https://freetokyolabs.com/recoverysync/el/">
+<link rel="alternate" hreflang="es" href="https://freetokyolabs.com/recoverysync/es/">
+<link rel="alternate" hreflang="fi" href="https://freetokyolabs.com/recoverysync/fi/">
+<link rel="alternate" hreflang="fr" href="https://freetokyolabs.com/recoverysync/fr/">
+<link rel="alternate" hreflang="gu" href="https://freetokyolabs.com/recoverysync/gu/">
+<link rel="alternate" hreflang="he" href="https://freetokyolabs.com/recoverysync/he/">
+<link rel="alternate" hreflang="hi" href="https://freetokyolabs.com/recoverysync/hi/">
+<link rel="alternate" hreflang="hr" href="https://freetokyolabs.com/recoverysync/hr/">
+<link rel="alternate" hreflang="hu" href="https://freetokyolabs.com/recoverysync/hu/">
+<link rel="alternate" hreflang="id" href="https://freetokyolabs.com/recoverysync/id/">
+<link rel="alternate" hreflang="it" href="https://freetokyolabs.com/recoverysync/it/">
+<link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/recoverysync/ja/">
+<link rel="alternate" hreflang="kn" href="https://freetokyolabs.com/recoverysync/kn/">
+<link rel="alternate" hreflang="ko" href="https://freetokyolabs.com/recoverysync/ko/">
+<link rel="alternate" hreflang="ml" href="https://freetokyolabs.com/recoverysync/ml/">
+<link rel="alternate" hreflang="mr" href="https://freetokyolabs.com/recoverysync/mr/">
+<link rel="alternate" hreflang="ms" href="https://freetokyolabs.com/recoverysync/ms/">
+<link rel="alternate" hreflang="nb" href="https://freetokyolabs.com/recoverysync/nb/">
+<link rel="alternate" hreflang="nl" href="https://freetokyolabs.com/recoverysync/nl/">
+<link rel="alternate" hreflang="or" href="https://freetokyolabs.com/recoverysync/or/">
+<link rel="alternate" hreflang="pa" href="https://freetokyolabs.com/recoverysync/pa/">
+<link rel="alternate" hreflang="pl" href="https://freetokyolabs.com/recoverysync/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://freetokyolabs.com/recoverysync/pt-BR/">
+<link rel="alternate" hreflang="pt-PT" href="https://freetokyolabs.com/recoverysync/pt-PT/">
+<link rel="alternate" hreflang="ro" href="https://freetokyolabs.com/recoverysync/ro/">
+<link rel="alternate" hreflang="ru" href="https://freetokyolabs.com/recoverysync/ru/">
+<link rel="alternate" hreflang="sk" href="https://freetokyolabs.com/recoverysync/sk/">
+<link rel="alternate" hreflang="sl" href="https://freetokyolabs.com/recoverysync/sl/">
+<link rel="alternate" hreflang="sv" href="https://freetokyolabs.com/recoverysync/sv/">
+<link rel="alternate" hreflang="ta" href="https://freetokyolabs.com/recoverysync/ta/">
+<link rel="alternate" hreflang="te" href="https://freetokyolabs.com/recoverysync/te/">
+<link rel="alternate" hreflang="th" href="https://freetokyolabs.com/recoverysync/th/">
+<link rel="alternate" hreflang="tr" href="https://freetokyolabs.com/recoverysync/tr/">
+<link rel="alternate" hreflang="uk" href="https://freetokyolabs.com/recoverysync/uk/">
+<link rel="alternate" hreflang="ur" href="https://freetokyolabs.com/recoverysync/ur/">
+<link rel="alternate" hreflang="vi" href="https://freetokyolabs.com/recoverysync/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://freetokyolabs.com/recoverysync/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://freetokyolabs.com/recoverysync/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/recoverysync/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Freetokyo Labs">
+<meta property="og:title" content="RecoverySync — HRV・睡眠・安静時心拍数から毎朝の回復スコア">
+<meta property="og:description" content="心拍変動（HRV）・安静時心拍数・睡眠から、毎朝ひとつの回復スコアを。iPhone はヘルスケア、Android は Health Connect の記録を使います。無料で始められ、フルアクセスは買い切り。サブスクなし・アカウント不要で、データは端末の外に出ません。">
+<meta property="og:url" content="https://freetokyolabs.com/recoverysync/ja/">
+<meta property="og:image" content="https://freetokyolabs.com/recoverysync/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RecoverySync — 睡眠・HRV リカバリースコア">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="bn_IN">
+<meta property="og:locale:alternate" content="ca_ES">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta property="og:locale:alternate" content="da_DK">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fi_FI">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="gu_IN">
+<meta property="og:locale:alternate" content="he_IL">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="hr_HR">
+<meta property="og:locale:alternate" content="hu_HU">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="kn_IN">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ml_IN">
+<meta property="og:locale:alternate" content="mr_IN">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="nb_NO">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="or_IN">
+<meta property="og:locale:alternate" content="pa_IN">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="ro_RO">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="sk_SK">
+<meta property="og:locale:alternate" content="sl_SI">
+<meta property="og:locale:alternate" content="sv_SE">
+<meta property="og:locale:alternate" content="ta_IN">
+<meta property="og:locale:alternate" content="te_IN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="ur_PK">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RecoverySync — HRV・睡眠・安静時心拍数から毎朝の回復スコア">
+<meta name="twitter:description" content="心拍変動（HRV）・安静時心拍数・睡眠から、毎朝ひとつの回復スコアを。iPhone はヘルスケア、Android は Health Connect の記録を使います。無料で始められ、フルアクセスは買い切り。サブスクなし・アカウント不要で、データは端末の外に出ません。">
+<meta name="twitter:image" content="https://freetokyolabs.com/recoverysync/ogp.png">
+<meta name="theme-color" content="#5e60ce">
+<meta name="apple-itunes-app" content="app-id=6770408873">
+<style>:root{--brand-1:#5e60ce;--brand-2:#64dfdf;--brand-bg:#5e60ce;--brand-fg:#ffffff;--brand-bg-dark:#5e60ce;--brand-fg-dark:#ffffff}</style>
+<link rel="stylesheet" href="../../assets/base.css?v=ccd6470af4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RecoverySync", "description": "心拍変動（HRV）・安静時心拍数・睡眠から、毎朝ひとつの回復スコアを。iPhone はヘルスケア、Android は Health Connect の記録を使います。無料で始められ、フルアクセスは買い切り。サブスクなし・アカウント不要で、データは端末の外に出ません。", "inLanguage": "ja", "operatingSystem": "iOS 17.0+, watchOS, Android 9.0+", "applicationCategory": "HealthApplication", "url": "https://freetokyolabs.com/recoverysync/ja/", "image": "https://freetokyolabs.com/recoverysync/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6770408873", "sameAs": ["https://apps.apple.com/app/id6770408873", "https://play.google.com/store/apps/details?id=com.chen.recoverysync"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/"}, {"@type": "ListItem", "position": 2, "name": "RecoverySync", "item": "https://freetokyolabs.com/recoverysync/ja/"}]}</script>
+</head>
+<body>
+
+<a class="ftskip" href="#ftmain">本文へスキップ</a>
+<nav class="nav" aria-label="グローバル">
+  <div class="container nav__inner">
+    <a class="nav__brand" href="../../">
+      <span class="nav__logo" aria-hidden="true"><svg viewBox="0 0 2048 2048" width="28" height="28"><g fill="none" stroke="#fff" stroke-linecap="round"><path stroke-width="250" d="M900 1640V800A255 255 0 0 1 1282 579"/><path stroke-width="210" d="M640 1000H1190"/></g><circle cx="1480" cy="1480" r="150" fill="#FF9F0A"/></svg></span>
+      Freetokyo Labs
+    </a>
+    <a class="nav__here" href="../../recoverysync/ja/">RecoverySync</a>
+    <div class="nav__links">
+      <div class="nav__item"><a href="../../#health">健康</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../atamalog/">Atamalog<span>頭痛 × 気圧の記録と分析</span></a><a href="../../calmgraph/">Calmgraph<span>ストレスを1つの数字に</span></a><a href="../../hadalog/">Hadalog<span>天気と生活から明日の肌を予測</span></a><a href="../../nasma/">نسمة / Nasma<span>禁煙とシーシャの記録（GCC）</span></a><a href="../../recoverysync/ja/">RecoverySync<span>睡眠・HRV リカバリースコア</span></a><a href="../../saunaflow/">SaunaFlow<span>Apple Watch サウナタイマー</span></a><a href="../../trero/">Trero<span>筋トレ・ワークアウト管理</span></a><a href="../../tsukilift/">TsukiLift<span>生理周期 × 筋トレ</span></a><a href="../../yuralog/">Yuralog<span>更年期の症状記録</span></a></div></div></div><div class="nav__item"><a href="../../#life">くらし</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../hazelog/">ハゼログ<span>コーヒー焙煎の記録</span></a><a href="../../heyalog/">ヘヤログ<span>賃貸原状回復の記録</span></a><a href="../../hitorilog/">HitoriLog<span>ひとり介護のケア記録</span></a><a href="../../iekan/">IeKan（家看）<span>実家を家族で見守る</span></a><a href="../../jamalog/ja/">Jamalog<span>ラクダのための台帳</span></a><a href="../../jitsuhiro/">ジツヒロ<span>間取り図の有効面積</span></a><a href="../../kajimieru/">カジミエル<span>名もなき家事の分担診断</span></a><a href="../../kedgelog/">Kedgelog<span>艇の安全装備の期限管理</span></a><a href="../../khaylog/">Khaylog<span>馬主のための馬管理台帳</span></a><a href="../../lifeweeks/ja/">Weekwise<span>人生を週で記録</span></a><a href="../../miawell/">Miawell<span>猫専用ヘルスケア</span></a><a href="../../muddah/">Muddah<span>駐在家族の書類期限（GCC）</span></a><a href="../../printmemo/">PrintSummary<span>学校プリント整理 × OCR</span></a><a href="../../qamari/">قمري / Qamari<span>ヒジュラ暦のカレンダー</span></a><a href="../../sakulog/">SakuLog<span>こどもの作品アーカイブ</span></a><a href="../../saqrlog/">Saqrlog<span>鷹匠のための記録</span></a><a href="../../sonalog/">ソナログ<span>家庭防災 × 備蓄</span></a><a href="../../sukushori/">スクショリ<span>スクショ自動仕分け</span></a><a href="../../unelog/">Unelog<span>市民農園の区画栽培カルテ</span></a><a href="../../vatlog/">Vatlog<span>自家醸造のバッチ記録と年間集計</span></a><a href="../../yuzuri/">Yuzuri<span>終活ノート</span></a></div></div></div><div class="nav__item"><a href="../../#money">おかね</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../homenetnavi/">世帯手取ナビ<span>年収の壁シミュレーター</span></a><a href="../../keihiba/">Keihiba<span>経費レシート整理</span></a><a href="../../kimekabu/">キメカブ<span>株の売買判断ノート</span></a><a href="../../mochiru/">Mochiru<span>資産寿命シミュレーター</span></a><a href="../../zaicho/">Zaicho<span>財産目録・相続税概算</span></a></div></div></div><div class="nav__item"><a href="../../#work">しごと</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../arari/">アラリ<span>案件の粗利と実質時給</span></a><a href="../../carehours/">CareHours<span>訪問介護ヘルパー給与</span></a><a href="../../chezlog/">Chezlog<span>出張シェフの案件・献立台帳</span></a><a href="../../dartrack/ja/">Dartrack<span>家事使用人の記録（UAE）</span></a><a href="../../genbalog/">Genbalog<span>60秒で現場報告書</span></a><a href="../../hanro/">hanro<span>配達ドライバー収支</span></a><a href="../../hemlog/">Hemlog<span>一着ごとの直し寸法カルテ</span></a><a href="../../inkarte/">Inkarte<span>彫師の顧客カルテ・同意書</span></a><a href="../../koegaki/">Koegaki<span>オンデバイス議事メモ</span></a><a href="../../lessonreport/">指導レポート<span>保護者へ渡す1枚を数タップで</span></a><a href="../../nailog/">ネイログ<span>ネイリストの顧客カルテ</span></a><a href="../../otolog/">オトログ<span>音楽教室の生徒カルテ</span></a><a href="../../temalog/">テマログ<span>一人親方の出面・立替</span></a><a href="../../torekarte/">シドノート<span>トレーナーの顧客カルテ</span></a><a href="../../toscore/">Toscore<span>ミニバス スコアシート</span></a><a href="../../waqtain/">وقتين / Waqtain<span>礼拝時間で区切る作業計画</span></a></div></div></div>
+    </div>
+    <a class="nav__cta" href="https://apps.apple.com/app/id6770408873?ct=web-app" target="_blank" rel="noopener">App Store で見る</a>
+  </div>
+</nav>
+<script>(function(){var de=document.documentElement;function place(d){if(!d)return;var vw=de.clientWidth;d.style.left='';var i=d.querySelector('.nav__drop-inner')||d,r=i.getBoundingClientRect();if(!r.width)return;var x=0;if(r.right>vw-12)x=vw-12-r.right;if(r.left+x<12)x=12-r.left;if(x)d.style.left=x+'px';}document.querySelectorAll('.nav__item').forEach(function(it){var a=it.firstElementChild,d=it.querySelector('.nav__drop');a.setAttribute('aria-expanded','false');it.addEventListener('focusin',function(){if(it.dataset.esc){delete it.dataset.esc;return;}it.classList.remove('is-closed');a.setAttribute('aria-expanded','true');place(d);});it.addEventListener('focusout',function(e){if(!it.contains(e.relatedTarget)){it.classList.remove('is-closed');a.setAttribute('aria-expanded','false');}});it.addEventListener('mouseenter',function(){it.classList.remove('is-closed');place(d);});it.addEventListener('keydown',function(e){if(e.key==='Escape'){it.classList.add('is-closed');a.setAttribute('aria-expanded','false');if(document.activeElement!==a){it.dataset.esc='1';a.focus();}}});});})();</script>
+<main class="ftbody" id="ftmain">
+<!-- Hero -->
+  <section class="hero">
+    <p class="hero__eyebrow">iPhone 用 · ヘルスケア連携</p>
+    <h1 class="hero__title">睡眠と HRV から、毎朝の回復スコア</h1>
+<p class="lead">RecoverySync</p>
+    <p class="hero__tagline">RecoverySync は、心拍変動（HRV）・安静時心拍数・睡眠をもとに、毎朝ひとつの回復スコアをお届けします。今日は追い込む日か、休む日か。トレーニングの強さを決めるときの目安になります。</p>
+    <div class="hero__cta">
+      <a href="https://apps.apple.com/app/id6770408873?ct=web-app" class="btn--primary" target="_blank" rel="noopener">App Store でダウンロード</a>
+<a class="btn--primary" href="https://play.google.com/store/apps/details?id=com.chen.recoverysync" target="_blank" rel="noopener" data-ftplay>Google Play でダウンロード</a>
+      <a href="#how-it-works" class="btn--ghost">詳しく見る</a>
+    </div>
+  </section>
+
+  <!-- Score section -->
+  <section class="score-section">
+    <div class="score-section__inner">
+      <h2 class="score-section__title">スコアはひとつ。もとになる指標は 3 つ。</h2>
+      <p class="score-section__subtitle">回復スコアは、ウェアラブル（たとえば Apple Watch）がヘルスケアに書き込んだ睡眠・心拍変動・安静時心拍数から算出します。</p>
+
+      <div class="score-levels">
+        <div class="score-level score-level--high">
+          <div class="score-level__range">76–100</div>
+          <div class="score-level__label">HIGH — 追い込める日</div>
+        </div>
+        <div class="score-level score-level--mod">
+          <div class="score-level__range">51–75</div>
+          <div class="score-level__label">MODERATE — 体の声を聴きながら</div>
+        </div>
+        <div class="score-level score-level--low">
+          <div class="score-level__range">0–50</div>
+          <div class="score-level__label">LOW — 休養を優先する日</div>
+        </div>
+      </div>
+
+      <div class="metrics">
+        <div class="metric-chip">
+          <span>心拍変動（HRV）</span>
+          <span class="metric-chip__pct">50%</span>
+        </div>
+        <div class="metric-chip">
+          <span>安静時心拍数</span>
+          <span class="metric-chip__pct">30%</span>
+        </div>
+        <div class="metric-chip">
+          <span>睡眠時間</span>
+          <span class="metric-chip__pct">20%</span>
+        </div>
+      </div>
+      <p class="score-section__subtitle">心拍変動と安静時心拍数はあなた自身の 28 日間のベースラインと、睡眠はあなたが決めた睡眠目標と比べます。指標ごとの重みは、トレーニングのスタイルに合わせて設定で調整できます。</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features-section">
+    <div class="features-section__inner">
+      <div class="section-header">
+        <h2>RecoverySync の考え方</h2>
+        <p>サブスクなし。アカウント不要。データは端末の外に出ません。</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-card__icon">&#x1F512;</div>
+          <h3 class="feature-card__title">プライバシーを最優先</h3>
+          <p class="feature-card__desc">データの収集はありません。健康データは端末の中にとどまります。サーバーも、トラッキングも、広告もありません。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#x231A;</div>
+          <h3 class="feature-card__title">ヘルスケアから読み取り</h3>
+          <p class="feature-card__desc">心拍変動・安静時心拍数・睡眠をヘルスケアから読み取ります。Apple Watch でも、これらをヘルスケアに書き込むほかのウェアラブルでも使えます。ウィジェットと Apple Watch のコンプリケーションにも対応しています。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#x1F305;</div>
+          <h3 class="feature-card__title">毎朝のスコア</h3>
+          <p class="feature-card__desc">あなたに合わせた回復スコアを、毎朝確認できます。朝の通知をオンにしておけば、一日を始める前に届きます（任意）。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#x1F4C8;</div>
+          <h3 class="feature-card__title">基準はあなた自身</h3>
+          <p class="feature-card__desc">短い学習期間のあとは、世の中の平均ではなく、あなた自身の 28 日間の移動平均を基準にスコアを出します。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#x1F4B3;</div>
+          <h3 class="feature-card__title">買い切り</h3>
+          <p class="feature-card__desc">無料で始められます。フルアクセスは一度きりの購入で、サブスクも繰り返しの請求もありません。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#x1F4CA;</div>
+          <h3 class="feature-card__title">トレンドを見る</h3>
+          <p class="feature-card__desc">回復の推移をグラフで確かめられます。7 日間のトレンドは無料。フルアクセスでは 28 日間のトレンドと、履歴の CSV エクスポートが使えます。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#x1F525;</div>
+          <h3 class="feature-card__title">昨日の運動負荷</h3>
+          <p class="feature-card__desc">無料で使えます。昨日のアクティブエネルギーをあなた自身の直前 28 日と比べ、回復スコアのすぐ隣に表示します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="steps-section" id="how-it-works">
+    <div class="steps-section__inner">
+      <div class="section-header">
+        <h2>使い方</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step__num">1</div>
+          <div>
+            <p class="step__title">ウェアラブルを着けて眠る</p>
+            <p class="step__desc">Apple Watch などのウェアラブルが、睡眠と心拍変動をヘルスケアに記録します。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__num">2</div>
+          <div>
+            <p class="step__title">朝、アプリを開く</p>
+            <p class="step__desc">目が覚めたときには、回復スコアができています。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__num">3</div>
+          <div>
+            <p class="step__title">スコアを見る</p>
+            <p class="step__desc">HIGH・MODERATE・LOW の 3 段階と、指標ごとの内訳がわかります。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__num">4</div>
+          <div>
+            <p class="step__title">その日の状態に合わせて動く</p>
+            <p class="step__desc">トレーニングの強さを決めるときの目安にしてください。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Free / Full Access -->
+  <section class="features-section">
+    <div class="features-section__inner">
+      <div class="section-header">
+        <h2>無料でできること、フルアクセスでできること</h2>
+        <p>無料で始められます。フルアクセスは買い切りで、サブスクはありません。</p>
+      </div>
+      <table>
+        <thead>
+          <tr><th>機能</th><th>無料</th><th>フルアクセス</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>毎朝の回復スコア</td><td>✓</td><td>✓</td></tr>
+          <tr><td>7 日間のトレンド</td><td>✓</td><td>✓</td></tr>
+          <tr><td>昨日の運動負荷</td><td>✓</td><td>✓</td></tr>
+          <tr><td>スコアの重み付けの調整</td><td>✓</td><td>✓</td></tr>
+          <tr><td>バックアップ</td><td>✓</td><td>✓</td></tr>
+          <tr><td>今日の指針（トレーニング強度と今夜の睡眠目標）</td><td>—</td><td>✓</td></tr>
+          <tr><td>28 日間のトレンド</td><td>—</td><td>✓</td></tr>
+          <tr><td>履歴の CSV エクスポート</td><td>—</td><td>✓</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Privacy promise -->
+  <section class="privacy-promise">
+    <div class="privacy-promise__inner">
+      <h2>データは、あなたの端末の中に。</h2>
+      <p>RecoverySync の App Store でのプライバシー表示は「データの収集なし」です。解析も、クラッシュ情報の送信も、広告もありません。健康データが iPhone の外に出ることはありません。</p>
+      <a href="privacy.html" class="btn--ghost">プライバシーポリシーを読む</a>
+    </div>
+  </section>
+
+  <!-- Download CTA -->
+  <section class="product-cta">
+    <h2>回復の記録を、今日から</h2>
+    <p>App Store で配信中です。iPhone 用のアプリで、Apple Watch アプリも使えます（任意）。</p>
+    <span class="price-tag">無料で始められます · フルアクセスは買い切り</span>
+    <div>
+      <a href="https://apps.apple.com/app/id6770408873?ct=web-app" class="btn--primary" target="_blank" rel="noopener">App Store でダウンロード</a>
+<a class="btn--primary" href="https://play.google.com/store/apps/details?id=com.chen.recoverysync" target="_blank" rel="noopener" data-ftplay>Google Play でダウンロード</a>
+    </div>
+    <div style="margin-top: 2rem;">
+      <p style="font-size: .875rem; color: var(--color-text-muted); margin-bottom: .5rem;">動作条件</p>
+      <ul class="compat-list" style="justify-content: center;">
+        <li>iOS 17.0 以降</li>
+        <li>睡眠・心拍変動・安静時心拍数がヘルスケアに記録されていること</li>
+        <li>任意: Apple Watch Series 4 以降（watchOS 10.0 以降）</li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="max-width:720px;margin:0 auto;padding:8px 24px 28px"><p style="font-size:13px;line-height:1.8;opacity:.75;border:1px solid rgba(128,128,128,.35);border-radius:10px;padding:12px 16px;margin:0"><strong>ご注意:</strong> 回復スコアは一般的なウェルネス情報であり、医療上の助言や診断ではありません。RecoverySync は医療機器ではありません。体調に不安があるときは、医師にご相談ください。</p></section>
+
+
+<section class="ftlegal">
+<h2 id="android-about">Android 版について</h2>
+<p>RecoverySync の Android 版は <a href="https://play.google.com/store/apps/details?id=com.chen.recoverysync" target="_blank" rel="noopener">Google Play</a> で配信しています。Android 9.0 以降に対応しています。</p>
+<p>iOS 版と同じ計算・同じ判定になるよう、両方の実装を同じ検証データで突き合わせて作っています。保存先とバックアップの扱いは<a href="privacy.html#android-privacy">プライバシーポリシー</a>に書いてあります。</p>
+<p>Android 版についてのご質問は<a href="support.html#android-support">サポートページ</a>をご覧ください。</p>
+</section>
+
+<section class="ftcta">
+<h2>RecoverySync</h2>
+<p>App Store と Google Play から入手できます。iPhone / iPad でも Android でも使えます。</p>
+<div class="ftcta__btns"><a class="cta" href="https://apps.apple.com/app/id6770408873?ct=web-app" target="_blank" rel="noopener">App Store で見る</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.chen.recoverysync" target="_blank" rel="noopener">Google Play で見る</a></div><span class="ftcta__price">無料（アプリ内課金あり）</span><span class="ftcta__req">iOS 17.0+ · Android 9.0+</span>
+</section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <p><a href="index.html">ホーム</a><a href="support.html">サポート</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシー</a><a href="../../">← Freetokyo Labs（アプリ一覧）</a></p>
+    <p class="ftlangs" style="margin-top:8px"><a href="../index.html" hreflang="en" lang="en">English</a> · <a href="../ar/index.html" hreflang="ar" lang="ar">العربية</a> · <a href="../bn/index.html" hreflang="bn" lang="bn">বাংলা</a> · <a href="../ca/index.html" hreflang="ca" lang="ca">Català</a> · <a href="../cs/index.html" hreflang="cs" lang="cs">Čeština</a> · <a href="../da/index.html" hreflang="da" lang="da">Dansk</a> · <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="../el/index.html" hreflang="el" lang="el">Ελληνικά</a> · <a href="../es/index.html" hreflang="es" lang="es">Español</a> · <a href="../fi/index.html" hreflang="fi" lang="fi">Suomi</a> · <a href="../fr/index.html" hreflang="fr" lang="fr">Français</a> · <a href="../gu/index.html" hreflang="gu" lang="gu">ગુજરાતી</a> · <a href="../he/index.html" hreflang="he" lang="he">עברית</a> · <a href="../hi/index.html" hreflang="hi" lang="hi">हिन्दी</a> · <a href="../hr/index.html" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../hu/index.html" hreflang="hu" lang="hu">Magyar</a> · <a href="../id/index.html" hreflang="id" lang="id">Indonesia</a> · <a href="../it/index.html" hreflang="it" lang="it">Italiano</a> · <strong lang="ja">日本語</strong> · <a href="../kn/index.html" hreflang="kn" lang="kn">ಕನ್ನಡ</a> · <a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a> · <a href="../ml/index.html" hreflang="ml" lang="ml">മലയാളം</a> · <a href="../mr/index.html" hreflang="mr" lang="mr">मराठी</a> · <a href="../ms/index.html" hreflang="ms" lang="ms">Melayu</a> · <a href="../nb/index.html" hreflang="nb" lang="nb">Norsk</a> · <a href="../nl/index.html" hreflang="nl" lang="nl">Nederlands</a> · <a href="../or/index.html" hreflang="or" lang="or">ଓଡ଼ିଆ</a> · <a href="../pa/index.html" hreflang="pa" lang="pa">ਪੰਜਾਬੀ</a> · <a href="../pl/index.html" hreflang="pl" lang="pl">Polski</a> · <a href="../pt-BR/index.html" hreflang="pt-BR" lang="pt-BR">Português (BR)</a> · <a href="../pt-PT/index.html" hreflang="pt-PT" lang="pt-PT">Português</a> · <a href="../ro/index.html" hreflang="ro" lang="ro">Română</a> · <a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a> · <a href="../sk/index.html" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../sl/index.html" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../sv/index.html" hreflang="sv" lang="sv">Svenska</a> · <a href="../ta/index.html" hreflang="ta" lang="ta">தமிழ்</a> · <a href="../te/index.html" hreflang="te" lang="te">తెలుగు</a> · <a href="../th/index.html" hreflang="th" lang="th">ไทย</a> · <a href="../tr/index.html" hreflang="tr" lang="tr">Türkçe</a> · <a href="../uk/index.html" hreflang="uk" lang="uk">Українська</a> · <a href="../ur/index.html" hreflang="ur" lang="ur">اردو</a> · <a href="../vi/index.html" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../zh-Hans/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-Hant/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
+    <p style="margin-top:8px"><a href="mailto:support@freetokyolabs.com">お問い合わせ: support@freetokyolabs.com</a></p>
+    <p style="margin-top:8px">&copy; 2026 Freetokyo Labs</p>
+  </div>
+</footer>
+</body>
+</html>
