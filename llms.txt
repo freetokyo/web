@@ -184,7 +184,7 @@
   - App Store: https://apps.apple.com/app/id6788604524
   - Google Play: https://play.google.com/store/apps/details?id=com.chen.dartrack（Android 9.0 以降）
   - 詳細: https://freetokyolabs.com/dartrack/llms.txt
-- [ネイログ（Nailog）](https://freetokyolabs.com/nailog/): ネイリスト向けの顧客カルテアプリ。施術履歴・写真・注意事項・使用アイテムを完全オフラインで管理し、写真への手書きメモ・無料のバックアップ・売上集計・CSV / PDF 出力・iPad に対応。登録不要・データ収集ゼロ。
+- [ネイログ（Nailog）](https://freetokyolabs.com/nailog/): ネイリスト向けの顧客カルテアプリ。施術履歴・写真・注意事項・使用アイテムを完全オフラインで管理し、写真への手書きメモ・反応の記録・連絡先 / CSV からの顧客の取り込み・アイテムからの逆引き・ホーム画面のウィジェット・アプリのロック・無料のバックアップ・売上集計・CSV / PDF 出力・iPad に対応。登録不要・データ収集ゼロ。
   - App Store: https://apps.apple.com/app/id6790943773
   - Google Play: https://play.google.com/store/apps/details?id=com.chen.nailog（Android 8.0 以降）
   - 詳細: https://freetokyolabs.com/nailog/llms.txt
