@@ -1,21 +1,23 @@
 # Mochiru
 
-> 完全オフラインの資産寿命シミュレーターアプリ。積立から取り崩しまでの全ライフサイクルを Monte Carlo で試算、株安×円高の同時クラッシュ相関を保持。買い切り 500 円・口座連携なし・データ収集ゼロ。
+> 資産寿命シミュレーターアプリ。積立から取り崩しまでを Monte Carlo で試算し、一直線の見通しではなく暴落も含めた分布で示す。主要20通貨・危機シナリオ9種（1本無料）・FIREの逆算（無料）。計算と入力は端末内で完結・口座連携なし・データ収集ゼロ・買い切り。
 
 Web: https://freetokyolabs.com/mochiru/
 App Store: https://apps.apple.com/app/id6778235888
 Google Play: https://play.google.com/store/apps/details?id=com.chen.mochiru（Android 8.0 以降）
 開発: Freetokyo Labs
-バージョン: 1.6 / 対応: iOS 17.0 以降
+バージョン: 1.7 / 対応: iOS 17.0 以降
 価格: 無料（アプリ内課金あり）
 対応言語（Webページ）: ja / ar / ca / cs / da / de / el / en / es / fi / fr / he / hi / hr / hu / id / it / ko / ms / nb / nl / pl / pt-BR / pt-PT / ro / ru / sk / sv / th / tr / uk / vi / zh-Hans / zh-Hant
 
 ## 主な機能
 - 積立から取り崩しまでの資産寿命試算
 - モンテカルロ・シミュレーション
-- 株安×円高の相関を保持
-- 感応度分析
-- 完全オフライン動作
+- 主要20通貨（通貨ごとに暴落時の為替の向きを変える）
+- 危機シナリオ9種（暴落の1本は無料）
+- FIREの逆算（無料）・感応度分析
+- アプリの表示言語 34
+- 計算・入力・記録は端末内で完結
 - 口座連携なし・買い切り
 
 ## 使い方

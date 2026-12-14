@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mochiru 资产寿命模拟器</title>
-<meta name="description" content="你的养老钱还能撑多少年？用 Monte Carlo 从积累推算到提取，并计入养老金。可从目标成功率反推可用金额，并比较固定金额、固定比率、动态护栏、下限上限四种提取策略。完全离线，零数据收集。">
+<meta name="description" content="不是一条直线，而是把暴跌也算进去的分布：看看你的钱可能用到几岁。首次打开即以所在地区的货币试算，支持20种主要货币。9种危机情景中的暴跌1项与 FIRE 倒推可免费使用，并可选择13个国家和地区的养老金设定。无需注册，输入的数据只保存在设备上。高级版一次性买断，没有订阅。">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <link rel="canonical" href="https://freetokyolabs.com/mochiru/zh-Hans/">
 <link rel="alternate" type="text/plain" href="https://freetokyolabs.com/mochiru/llms.txt" title="llms.txt">
@@ -46,7 +46,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Freetokyo Labs">
 <meta property="og:title" content="Mochiru 资产寿命模拟器">
-<meta property="og:description" content="你的养老钱还能撑多少年？用 Monte Carlo 从积累推算到提取，并计入养老金。可从目标成功率反推可用金额，并比较固定金额、固定比率、动态护栏、下限上限四种提取策略。完全离线，零数据收集。">
+<meta property="og:description" content="不是一条直线，而是把暴跌也算进去的分布：看看你的钱可能用到几岁。首次打开即以所在地区的货币试算，支持20种主要货币。9种危机情景中的暴跌1项与 FIRE 倒推可免费使用，并可选择13个国家和地区的养老金设定。无需注册，输入的数据只保存在设备上。高级版一次性买断，没有订阅。">
 <meta property="og:url" content="https://freetokyolabs.com/mochiru/zh-Hans/">
 <meta property="og:image" content="https://freetokyolabs.com/mochiru/ogp.png">
 <meta property="og:image:width" content="1200">
@@ -87,13 +87,13 @@
 <meta property="og:locale:alternate" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mochiru 资产寿命模拟器">
-<meta name="twitter:description" content="你的养老钱还能撑多少年？用 Monte Carlo 从积累推算到提取，并计入养老金。可从目标成功率反推可用金额，并比较固定金额、固定比率、动态护栏、下限上限四种提取策略。完全离线，零数据收集。">
+<meta name="twitter:description" content="不是一条直线，而是把暴跌也算进去的分布：看看你的钱可能用到几岁。首次打开即以所在地区的货币试算，支持20种主要货币。9种危机情景中的暴跌1项与 FIRE 倒推可免费使用，并可选择13个国家和地区的养老金设定。无需注册，输入的数据只保存在设备上。高级版一次性买断，没有订阅。">
 <meta name="twitter:image" content="https://freetokyolabs.com/mochiru/ogp.png">
 <meta name="theme-color" content="#1e6091">
 <meta name="apple-itunes-app" content="app-id=6778235888">
 <style>:root{--brand-1:#1e6091;--brand-2:#5ac8fa;--brand-bg:#1e6091;--brand-fg:#ffffff;--brand-bg-dark:#306d9a;--brand-fg-dark:#ffffff}</style>
 <link rel="stylesheet" href="../../assets/base.css?v=ccd6470af4">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mochiru", "description": "你的养老钱还能撑多少年？用 Monte Carlo 从积累推算到提取，并计入养老金。可从目标成功率反推可用金额，并比较固定金额、固定比率、动态护栏、下限上限四种提取策略。完全离线，零数据收集。", "inLanguage": "zh-Hans", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "FinanceApplication", "url": "https://freetokyolabs.com/mochiru/zh-Hans/", "image": "https://freetokyolabs.com/mochiru/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6778235888", "sameAs": ["https://apps.apple.com/app/id6778235888", "https://play.google.com/store/apps/details?id=com.chen.mochiru"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mochiru", "description": "不是一条直线，而是把暴跌也算进去的分布：看看你的钱可能用到几岁。首次打开即以所在地区的货币试算，支持20种主要货币。9种危机情景中的暴跌1项与 FIRE 倒推可免费使用，并可选择13个国家和地区的养老金设定。无需注册，输入的数据只保存在设备上。高级版一次性买断，没有订阅。", "inLanguage": "zh-Hans", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "FinanceApplication", "url": "https://freetokyolabs.com/mochiru/zh-Hans/", "image": "https://freetokyolabs.com/mochiru/ogp.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6778235888", "sameAs": ["https://apps.apple.com/app/id6778235888", "https://play.google.com/store/apps/details?id=com.chen.mochiru"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Mochiru", "item": "https://freetokyolabs.com/mochiru/zh-Hans/"}]}</script>
 </head>
 <body>
@@ -109,7 +109,7 @@
     <div class="nav__links">
       <div class="nav__item"><a href="../../en/#health">健康</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../atamalog/en/">Atamalog<span lang="en">Headache × pressure log</span></a><a href="../../calmgraph/en/">Calmgraph<span lang="en">Stress as one number</span></a><a href="../../hadalog/en/">Hadalog<span lang="en">Tomorrow’s skin, known today</span></a><a href="../../nasma/en/">Nasma<span lang="en">Quit smoking &amp; shisha (GCC)</span></a><a href="../../recoverysync/zh-Hans/">RecoverySync<span lang="en">Sleep &amp; HRV recovery score</span></a><a href="../../saunaflow/zh-Hans/">SaunaFlow<span lang="en">Apple Watch sauna timer</span></a><a href="../../trero/zh-Hans/">Trero<span lang="en">Strength &amp; workout tracking</span></a><a href="../../tsukilift/en/">TsukiLift<span lang="en">Menstrual cycle × training</span></a><a href="../../yuralog/en/">Yuralog<span lang="en">Menopause symptom log</span></a></div></div></div><div class="nav__item"><a href="../../en/#life">生活</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../hazelog/en/">HazeLog<span lang="en">Coffee roast-curve log</span></a><a href="../../heyalog/zh-Hans/">Heyalog<span lang="en">Rental move-in/out records</span></a><a href="../../hitorilog/zh-Hans/">HitoriLog<span lang="en">Solo-caregiver records</span></a><a href="../../iekan/zh-Hans/">IeKan<span lang="en">Watch over your family home</span></a><a href="../../jamalog/zh-Hans/">Jamalog<span lang="en">A logbook for camels</span></a><a href="../../jitsuhiro/zh-Hans/">Jitsuhiro<span lang="en">Floor-plan effective area</span></a><a href="../../kajimieru/en/">Kajimieru<span lang="en">Split 130 invisible chores</span></a><a href="../../kedgelog/en/">Kedgelog<span lang="en">Boat safety gear expiry tracker</span></a><a href="../../khaylog/en/">Khaylog<span lang="en">Horse care &amp; records</span></a><a href="../../lifeweeks/zh-Hans/">Weekwise<span lang="en">Your life in weeks</span></a><a href="../../miawell/zh-Hans/">Miawell<span lang="en">Cat-only healthcare</span></a><a href="../../muddah/">Muddah<span lang="en">GCC family document vault</span></a><a href="../../printmemo/en/">PrintSummary<span lang="en">School printouts × OCR</span></a><a href="../../qamari/en/">Qamari<span lang="en">Hijri-first calendar</span></a><a href="../../sakulog/en/">SakuLog<span lang="en">Kids’ artwork archive</span></a><a href="../../saqrlog/">Saqrlog<span lang="en">Records for falconers</span></a><a href="../../sonalog/en/">Sonalog<span lang="en">Home disaster-prep × supplies</span></a><a href="../../sukushori/zh-Hans/">Sukushori<span lang="en">Automatic screenshot triage</span></a><a href="../../unelog/en/">Unelog<span lang="en">Allotment garden log</span></a><a href="../../vatlog/en/">Vatlog<span lang="en">Homebrew batch log &amp; annual volume</span></a><a href="../../yuzuri/zh-Hans/">Yuzuri<span lang="en">End-of-life notebook</span></a></div></div></div><div class="nav__item"><a href="../../en/#money">理财</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../homenetnavi/zh-Hans/">HomeNet Navi<span lang="en">“Income wall” simulator</span></a><a href="../../keihiba/zh-Hans/">Keihiba<span lang="en">Expense receipts</span></a><a href="../../kimekabu/en/">Kimekabu<span lang="en">Stock trade-decision journal</span></a><a href="../../mochiru/zh-Hans/">Mochiru<span lang="en">Asset-longevity simulator</span></a><a href="../../zaicho/en/">Zaicho<span lang="en">Estate inventory</span></a></div></div></div><div class="nav__item"><a href="../../en/#work">工作</a><div class="nav__drop"><div class="nav__drop-inner"><a href="../../arari/en/">Arari<span lang="en">Real hourly rate per job</span></a><a href="../../carehours/zh-Hans/">CareHours<span lang="en">Home-care helper payroll</span></a><a href="../../chezlog/en/">Chezlog<span lang="en">Private chef job &amp; menu log</span></a><a href="../../dartrack/">Dartrack<span lang="en">Household-staff records (UAE)</span></a><a href="../../genbalog/zh-Hans/">Genbalog<span lang="en">On-site reports in 60s</span></a><a href="../../hanro/zh-Hans/">hanro<span lang="en">Delivery-driver income</span></a><a href="../../hemlog/en/">Hemlog<span lang="en">Per-garment alteration log</span></a><a href="../../inkarte/en/">Inkarte<span lang="en">Tattoo-artist client &amp; consent</span></a><a href="../../koegaki/zh-Hans/">Koegaki<span lang="en">On-device meeting notes</span></a><a href="../../lessonreport/en/">Lesson Report<span lang="en">A one-page report for the parent</span></a><a href="../../nailog/en/">Nailog<span lang="en">Nail-tech client charts</span></a><a href="../../otolog/en/">Otolog<span lang="en">Music-lesson student charts</span></a><a href="../../temalog/en/">Temalog<span lang="en">Day rate &amp; site log</span></a><a href="../../torekarte/en/">Shidonote<span lang="en">Personal-trainer client charts</span></a><a href="../../toscore/zh-Hans/">Toscore<span lang="en">Mini-basketball scoresheet</span></a><a href="../../waqtain/en/">Waqtain<span lang="en">Plan the hours between prayers</span></a></div></div></div>
     </div>
-    <a class="nav__cta" href="https://apps.apple.com/app/id6778235888" target="_blank" rel="noopener">在 App Store 查看</a>
+    <a class="nav__cta" href="https://apps.apple.com/app/id6778235888?ct=web-mochiru-zh-Hans" target="_blank" rel="noopener">在 App Store 查看</a>
   </div>
 </nav>
 <script>(function(){var de=document.documentElement;function place(d){if(!d)return;var vw=de.clientWidth;d.style.left='';var i=d.querySelector('.nav__drop-inner')||d,r=i.getBoundingClientRect();if(!r.width)return;var x=0;if(r.right>vw-12)x=vw-12-r.right;if(r.left+x<12)x=12-r.left;if(x)d.style.left=x+'px';}document.querySelectorAll('.nav__item').forEach(function(it){var a=it.firstElementChild,d=it.querySelector('.nav__drop');a.setAttribute('aria-expanded','false');it.addEventListener('focusin',function(){if(it.dataset.esc){delete it.dataset.esc;return;}it.classList.remove('is-closed');a.setAttribute('aria-expanded','true');place(d);});it.addEventListener('focusout',function(e){if(!it.contains(e.relatedTarget)){it.classList.remove('is-closed');a.setAttribute('aria-expanded','false');}});it.addEventListener('mouseenter',function(){it.classList.remove('is-closed');place(d);});it.addEventListener('keydown',function(e){if(e.key==='Escape'){it.classList.add('is-closed');a.setAttribute('aria-expanded','false');if(document.activeElement!==a){it.dataset.esc='1';a.focus();}}});});})();</script>
@@ -118,21 +118,25 @@
     <img class="app-icon" src="../apple-touch-icon.png" alt="Mochiru 资产寿命模拟器" width="96" height="96"/>
     <h1>Mochiru 资产寿命模拟器</h1>
     <p class="subtitle">从积累到提取·推算资产寿命</p>
-    <a class="btn-dl" href="https://apps.apple.com/app/id6778235888" rel="noopener" target="_blank">在 App Store 下载</a>
+    <a class="btn-dl" href="https://apps.apple.com/app/id6778235888?ct=web-mochiru-zh-Hans" rel="noopener" target="_blank">在 App Store 下载</a>
 <a class="btn-dl" href="https://play.google.com/store/apps/details?id=com.chen.mochiru" target="_blank" rel="noopener" data-ftplay>Google Play</a>
   </section>
   <section class="desc">
 <p>Mochiru（モチル）是一款完全离线的资产寿命模拟器，涵盖从积累到退休提取的资产全生命周期。用Monte Carlo模拟回答&quot;我的钱能撑到最后吗&quot;这一核心问题。</p>
+<p>和“一条直线”的试算有什么不同</p>
+<p>假设每年收益率都相同的试算，只会得到一条线。Mochiru 会改变上涨、下跌和暴跌年份的先后顺序，计算数千条路径，再显示资金撑到最后的比例（成功率），并用分布带显示余额的范围。</p>
+<p>即使平均收益率相同，暴跌是否发生在刚退休之后，结果也会不同。这种差别，一条直线看不出来。</p>
+<p>所有假设都显示在屏幕上，可以自行修改。结果是基于你输入的前提所做的计算，不是对未来的承诺。</p>
 <p>主要功能</p>
 <ul>
 <li>以扇形图可视化成功率、枯竭概率、资产寿命及终末资产分布</li>
 <li>切换并比较多种提取策略：固定金额、固定比率、动态护栏、地板-天花板策略</li>
 <li>感应度分析：调整提取率、退休年龄、股票比例，观察成功率变化</li>
-<li>高级功能（一次性买断）：收益序列风险、汇率对冲比较、历史回测、无限场景保存与横向对比、PDF报告输出</li>
+<li>高级功能（一次性买断）：收益序列风险、汇率对冲比较、历史回测、无限场景保存与横向对比、危机情景、PDF报告输出</li>
 </ul>
 <p>特色</p>
 <ul>
-<li>以日元计价的投资者持有美元资产时，股市下跌与日元升值会同步侵蚀资产——本应用保留这一双重冲击的相关性，揭示一般&quot;预期收益±风险&quot;工具容易忽视的风险。</li>
+<li>以你自己的基准货币计算，并保留暴跌与汇率之间的相关性：视你的货币而定，暴跌时本币可能走强也可能走弱，外币计价股票对你而言的价值也随之改变——这是一般“预期收益±风险”工具容易忽视的风险。</li>
 <li>除参数化假设外，还支持历史区块自助法（Historical Block Bootstrap）。</li>
 </ul>
 <p>隐私保护</p>
@@ -141,13 +145,13 @@
 </ul>
 <p>本版本包含</p>
 <ul>
-<li>除日元外，还可以用欧元、美元为基准货币测算。基准货币不同，暴跌时汇率的方向也不同</li>
+<li>可用 20 种主要货币测算：日元、欧元、美元，以及英镑、瑞士法郎、加元、澳元、人民币、韩元等。基准货币不同，暴跌时汇率的方向也不同</li>
 <li>可以独立于系统设置应用的语言（34 种语言）</li>
 <li>「FIRE」：按当前方案倒推你最早能在几岁退休（免费）</li>
-<li>「危机情景」：2008 年式暴跌、失去的十年、高通胀等 8 种前提可逐一比较（高级版）</li>
+<li>「危机情景」：2008 年式暴跌、股价下跌与货币贬值同时发生、失去的十年、高通胀等 9 种前提可逐一比较（1 种免费，其余为高级版）</li>
 <li>新增前提预设「保守／标准／乐观」</li>
 <li>新增一次性收入（继承、出售房产、退休金）与更多一次性支出类别：住房翻修、购车、赡养家人、自费医疗、搬迁、旅行、入住养老机构</li>
-<li>公共养老金支持随物价调整与每年发放 12 次／14 次。国家选择「西班牙」后，货币、养老金形态与用语随之切换（仍不计算税费）</li>
+<li>公共养老金支持随物价调整，以及每年 12／13／14 次的发放次数。从日本、美国、英国、德国、西班牙等 13 个国家和地区中选择，货币、养老金起领年龄和发放次数会随之切换（不计算税金）</li>
 <li>新增 Apple Watch 应用与复杂功能，在手腕上查看最近一次结果</li>
 <li>在 iOS 26 的支持机型上，由设备端模型为结果写一段简短说明。不会发送到任何地方</li>
 </ul>
@@ -165,7 +169,7 @@
 <section class="ftcta">
 <h2>Mochiru</h2>
 <p>已在 App Store 和 Google Play 上架，适用于 iPhone、iPad 和 Android。</p>
-<div class="ftcta__btns"><a class="cta" href="https://apps.apple.com/app/id6778235888" target="_blank" rel="noopener">在 App Store 查看</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.chen.mochiru" target="_blank" rel="noopener">在 Google Play 上获取</a></div><span class="ftcta__price">免费，含 App 内购买项目</span><span class="ftcta__req">iOS 17.0+ · Android 8.0+</span>
+<div class="ftcta__btns"><a class="cta" href="https://apps.apple.com/app/id6778235888?ct=web-mochiru-zh-Hans" target="_blank" rel="noopener">在 App Store 查看</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.chen.mochiru" target="_blank" rel="noopener">在 Google Play 上获取</a></div><span class="ftcta__price">免费，含 App 内购买项目</span><span class="ftcta__req">iOS 17.0+ · Android 8.0+</span>
 </section>
 </main>
 <footer class="footer">
