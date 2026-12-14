@@ -25,6 +25,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/torekarte/en/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/torekarte/support.html" />
   </url>
+  <url>
+    <loc>https://freetokyolabs.com/torekarte/switch.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/torekarte/switch.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/torekarte/en/switch.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/torekarte/switch.html" />
+  </url>
   <url><loc>https://freetokyolabs.com/torekarte/llms.txt</loc></url>
   <url>
     <loc>https://freetokyolabs.com/torekarte/en/</loc>
@@ -49,5 +55,11 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/torekarte/support.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/torekarte/en/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/torekarte/support.html" />
+  </url>
+  <url>
+    <loc>https://freetokyolabs.com/torekarte/en/switch.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://freetokyolabs.com/torekarte/switch.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://freetokyolabs.com/torekarte/en/switch.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://freetokyolabs.com/torekarte/switch.html" />
   </url>
 </urlset>
