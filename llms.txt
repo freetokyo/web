@@ -188,7 +188,7 @@
   - App Store: https://apps.apple.com/app/id6790943773
   - Google Play: https://play.google.com/store/apps/details?id=com.chen.nailog（Android 8.0 以降）
   - 詳細: https://freetokyolabs.com/nailog/llms.txt
-- [オトログ（Otolog）](https://freetokyolabs.com/otolog/): ピアノ・音楽教室の個人講師向け生徒カルテアプリ。教則本の進度・課題曲・月謝メモを完全オフラインで記録し、生徒の情報を端末の外に出さない。買い切り。
+- [オトログ（Otolog）](https://freetokyolabs.com/otolog/): ピアノ・音楽教室の個人講師向け生徒カルテアプリ。教則本の進度・課題曲・月謝（年間集計）・出欠と振替を完全オフラインで記録し、生徒の情報を端末の外に出さない。買い切り。
   - App Store: https://apps.apple.com/app/id6791038062
   - Google Play: https://play.google.com/store/apps/details?id=com.chen.otolog（Android 8.0 以降）
   - 詳細: https://freetokyolabs.com/otolog/llms.txt
