@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ToScore Mini Basquete Placar</title>
-<meta name="description" content="Proteja os oficiais de mesa TO de erros de registro. Registre pontos, faltas e tempo de jogo rapidamente, validando automaticamente conforme as regras JBA. Totalmente off">
+<meta name="description" content="Proteja a súmula do minibasquete contra erros. Registre pontos, faltas e minutagem rapidamente, com verificação automática das regras. Totalmente offline.">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <link rel="canonical" href="https://freetokyolabs.com/toscore/pt-BR/">
 <link rel="alternate" type="text/plain" href="https://freetokyolabs.com/toscore/llms.txt" title="llms.txt">
@@ -46,7 +46,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Freetokyo Labs">
 <meta property="og:title" content="ToScore Mini Basquete Placar">
-<meta property="og:description" content="Proteja os oficiais de mesa TO de erros de registro. Registre pontos, faltas e tempo de jogo rapidamente, validando automaticamente conforme as regras JBA. Totalmente off">
+<meta property="og:description" content="Proteja a súmula do minibasquete contra erros. Registre pontos, faltas e minutagem rapidamente, com verificação automática das regras. Totalmente offline.">
 <meta property="og:url" content="https://freetokyolabs.com/toscore/pt-BR/">
 <meta property="og:image" content="https://freetokyolabs.com/toscore/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -87,13 +87,13 @@
 <meta property="og:locale:alternate" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ToScore Mini Basquete Placar">
-<meta name="twitter:description" content="Proteja os oficiais de mesa TO de erros de registro. Registre pontos, faltas e tempo de jogo rapidamente, validando automaticamente conforme as regras JBA. Totalmente off">
+<meta name="twitter:description" content="Proteja a súmula do minibasquete contra erros. Registre pontos, faltas e minutagem rapidamente, com verificação automática das regras. Totalmente offline.">
 <meta name="twitter:image" content="https://freetokyolabs.com/toscore/og-image.png">
 <meta name="theme-color" content="#ff6b35">
 <meta name="apple-itunes-app" content="app-id=6776913396">
 <style>:root{--brand-1:#ff6b35;--brand-2:#ffb84d;--brand-bg:#f56734;--brand-fg:#111114;--brand-bg-dark:#ff6b35;--brand-fg-dark:#111114}</style>
 <link rel="stylesheet" href="../../assets/base.css?v=ccd6470af4">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Toscore", "description": "Proteja os oficiais de mesa TO de erros de registro. Registre pontos, faltas e tempo de jogo rapidamente, validando automaticamente conforme as regras JBA. Totalmente off", "inLanguage": "pt-BR", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "SportsApplication", "url": "https://freetokyolabs.com/toscore/pt-BR/", "image": "https://freetokyolabs.com/toscore/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6776913396", "sameAs": ["https://apps.apple.com/app/id6776913396", "https://play.google.com/store/apps/details?id=com.chen.toscore"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Toscore", "description": "Proteja a súmula do minibasquete contra erros. Registre pontos, faltas e minutagem rapidamente, com verificação automática das regras. Totalmente offline.", "inLanguage": "pt-BR", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "SportsApplication", "url": "https://freetokyolabs.com/toscore/pt-BR/", "image": "https://freetokyolabs.com/toscore/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6776913396", "sameAs": ["https://apps.apple.com/app/id6776913396", "https://play.google.com/store/apps/details?id=com.chen.toscore"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Toscore", "item": "https://freetokyolabs.com/toscore/pt-BR/"}]}</script>
 </head>
 <body>
@@ -128,28 +128,31 @@
 <li>Registre pontos, faltas, tempos e tempo de jogo com o mínimo de toques</li>
 <li>Gerencie os times A e B lado a lado</li>
 <li>Registro incremental com exclusão lógica, sempre seguro para desfazer</li>
+<li>Adicione vários jogadores de uma vez pelo número da camisa e pratique com uma partida de amostra</li>
 </ul>
 <p>◆ Verificação automática a cada registro</p>
 <ul>
 <li>Aviso imediato ao atingir faltas pessoais/cumulativas T·U e limite de faltas de equipe</li>
-<li>Avaliação de infrações como falta técnica do técnico e desqualificação imediata (D/F)</li>
+<li>Toque em um aviso para ver o motivo (nos presets japoneses, também o artigo do regulamento)</li>
+<li>Avaliação de infrações como falta técnica do técnico e desqualificação imediata (D/F); suporte às regras de 2027 (DI/FL, categorias de falta técnica)</li>
 <li>Lembrete para inverter a seta de posse (não automático)</li>
 </ul>
 <p>◆ Verificação de tempo de jogo no minibasquete</p>
 <ul>
-<li>Verifique antecipadamente se todos os jogadores terão a chance de jogar</li>
+<li>Planeje antes da partida quem joga em cada quarto e verifique a regra de participação de todos; durante a partida, veja a previsão</li>
 <li>Aviso antecipado sobre jogadores que ainda não jogaram ou quando o objetivo é difícil de alcançar</li>
 </ul>
 <p>◆ Configurações de regras flexíveis</p>
 <ul>
-<li>Presets (Geral / U15 / Minibasquete Básico / Minibasquete Nacional Especial)</li>
+<li>Presets (Geral / U15 / Minibasquete Básico / Minibasquete Nacional Especial / FIBA Padrão / FIBA Mini (U12))</li>
 <li>Duplique e crie perfis personalizados</li>
 <li>Ajuste fino de períodos, tempos, intervalos e limites de faltas</li>
 </ul>
 <p>◆ Histórico e correções</p>
 <ul>
 <li>Veja todos os eventos em ordem cronológica, desfaça ou restaure individualmente</li>
-<li>Corrija trocas de quarto em conjunto</li>
+<li>Toque em uma linha e troque ali mesmo o jogador, os pontos ou o tipo de falta</li>
+<li>Mova do histórico, um por um, os registros lançados no quarto errado para o quarto certo</li>
 </ul>
 <p>◆ Exportação (para referência)</p>
 <ul>
@@ -162,17 +165,30 @@
 </ul>
 <p>◆ Entrada automática por imagem (OCR)</p>
 <ul>
-<li>Digitalize súmulas ou listas de jogadores com a câmera ou biblioteca de fotos</li>
-<li>Números e nomes preenchidos automaticamente</li>
+<li>Digitalize súmulas ou listas de jogadores com a câmera ou biblioteca de fotos; números e nomes são preenchidos automaticamente (Pro)</li>
 <li>Reconhecimento de texto feito totalmente no dispositivo, nenhuma imagem é enviada</li>
+</ul>
+<p>◆ Mais praticidade ao registrar</p>
+<ul>
+<li>Placar na Tela Bloqueada e na Dynamic Island durante o registro</li>
+<li>Inicie «nova partida» ou «retomar última partida» pela Siri e Spotlight</li>
+<li>Backup de equipes, partidas e histórico (exportar/restaurar) entre dispositivos</li>
+<li>Estatísticas por equipe cadastrada (vitórias/derrotas, média de pontos, evolução) (Pro)</li>
 </ul>
 <p>◆ Privacidade</p>
 <ul>
 <li>Nenhuma comunicação externa. Tudo no dispositivo, sem coleta de dados.</li>
 </ul>
+<p>◆ Toscore Pro (compra única)</p>
+<ul>
+<li>Exportação em um layout próximo da súmula de papel (PDF / imagem)</li>
+<li>Exportação CSV (planilhas, envios)</li>
+<li>Retrospecto dos times cadastrados (resultados, média de pontos, evolução)</li>
+<li>Entrada por digitalização (preenche elenco e dados da partida)</li>
+</ul>
 <p>※ Os registros neste app são não oficiais (para referência). Registros oficiais e regulamentos de torneio têm prioridade.</p>
 <p>※ Este app não é afiliado nem aprovado pela Japan Basketball Association (JBA) ou outras organizações esportivas.</p>
-<p>※ As compras no app são &#x27;apoio ao desenvolvedor (gorjeta)&#x27; voluntário sem diferença funcional. Todos os recursos estão disponíveis sem compra.</p>
+<p>※ A compra no app é a compra única «Toscore Pro». Anotar, verificar as regras, checar a participação e os backups continuam grátis; o Pro acrescenta a súmula em formato de papel, a exportação CSV, o retrospecto dos times e a entrada por digitalização.</p>
   </section>
 
 <div class="legal-links">

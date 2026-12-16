@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ToScore Mini Basketball</title>
-<meta name="description" content="Protect your minibasket TO from recording errors. Log scores, fouls &amp; participation fast, with automatic JBA rule validation. Fully offline, zero data collection.">
+<meta name="description" content="Protect your minibasket TO from recording errors. Log scores, fouls &amp; participation fast, with automatic checks based on JBA rules. Fully offline, zero data collection.">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <link rel="canonical" href="https://freetokyolabs.com/toscore/en/">
 <link rel="alternate" type="text/plain" href="https://freetokyolabs.com/toscore/llms.txt" title="llms.txt">
@@ -46,7 +46,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Freetokyo Labs">
 <meta property="og:title" content="ToScore Mini Basketball">
-<meta property="og:description" content="Protect your minibasket TO from recording errors. Log scores, fouls &amp; participation fast, with automatic JBA rule validation. Fully offline, zero data collection.">
+<meta property="og:description" content="Protect your minibasket TO from recording errors. Log scores, fouls &amp; participation fast, with automatic checks based on JBA rules. Fully offline, zero data collection.">
 <meta property="og:url" content="https://freetokyolabs.com/toscore/en/">
 <meta property="og:image" content="https://freetokyolabs.com/toscore/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -87,13 +87,13 @@
 <meta property="og:locale:alternate" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ToScore Mini Basketball">
-<meta name="twitter:description" content="Protect your minibasket TO from recording errors. Log scores, fouls &amp; participation fast, with automatic JBA rule validation. Fully offline, zero data collection.">
+<meta name="twitter:description" content="Protect your minibasket TO from recording errors. Log scores, fouls &amp; participation fast, with automatic checks based on JBA rules. Fully offline, zero data collection.">
 <meta name="twitter:image" content="https://freetokyolabs.com/toscore/og-image.png">
 <meta name="theme-color" content="#ff6b35">
 <meta name="apple-itunes-app" content="app-id=6776913396">
 <style>:root{--brand-1:#ff6b35;--brand-2:#ffb84d;--brand-bg:#f56734;--brand-fg:#111114;--brand-bg-dark:#ff6b35;--brand-fg-dark:#111114}</style>
 <link rel="stylesheet" href="../../assets/base.css?v=ccd6470af4">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Toscore", "description": "Protect your minibasket TO from recording errors. Log scores, fouls & participation fast, with automatic JBA rule validation. Fully offline, zero data collection.", "inLanguage": "en", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "SportsApplication", "url": "https://freetokyolabs.com/toscore/en/", "image": "https://freetokyolabs.com/toscore/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6776913396", "sameAs": ["https://apps.apple.com/app/id6776913396", "https://play.google.com/store/apps/details?id=com.chen.toscore"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Toscore", "description": "Protect your minibasket TO from recording errors. Log scores, fouls & participation fast, with automatic checks based on JBA rules. Fully offline, zero data collection.", "inLanguage": "en", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "SportsApplication", "url": "https://freetokyolabs.com/toscore/en/", "image": "https://freetokyolabs.com/toscore/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6776913396", "sameAs": ["https://apps.apple.com/app/id6776913396", "https://play.google.com/store/apps/details?id=com.chen.toscore"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Toscore", "item": "https://freetokyolabs.com/toscore/en/"}]}</script>
 </head>
 <body>
@@ -122,38 +122,41 @@
 <a class="btn-dl" href="https://play.google.com/store/apps/details?id=com.chen.toscore" target="_blank" rel="noopener" data-ftplay>Get it on Google Play</a>
   </section>
   <section class="desc">
-<p>ToScore is a digital scoresheet + validation app for the Table Official (TO) of minibasketball. Built to minimize recording errors, it combines active JBA rule validation with participation-time checks — all running completely offline with zero data collection.</p>
+<p>ToScore is a digital scoresheet + validation app for the Table Official (TO) of minibasketball. Built to minimize recording errors, it combines active checks based on JBA rules with participation-time checks — all running completely offline with zero data collection.</p>
 <p>◆ Fast Recording</p>
 <ul>
 <li>Log points, fouls, timeouts, and player participation with minimal taps</li>
 <li>Manage two teams (A/B) side by side</li>
 <li>Safe undo via append-only logical deletion</li>
+<li>Add players in one go by jersey number, and practice with a sample game</li>
 </ul>
 <p>◆ Automatic Validation on Every Entry</p>
 <ul>
 <li>Instant alerts for personal fouls, accumulated T/U fouls, and team foul thresholds</li>
-<li>Detects coach technicals, disqualifying fouls (D/F), and other violations</li>
+<li>Tap an alert to see the reason (Japanese presets also show the rule number)</li>
+<li>Detects coach technicals, disqualifying fouls (D/F), and other violations — 2027 rules supported (DI/FL, technical categories)</li>
 <li>Possession arrow flip reminder (manual flip — no automatic reversal)</li>
 </ul>
 <p>◆ Minibasket Participation-Time Check</p>
 <ul>
-<li>Pre-game estimate of whether all players will see court time</li>
+<li>Plan who plays each quarter before tip-off and check the all-players-must-play rule; see the live estimate during the game</li>
 <li>Early warning when participation targets look difficult to meet</li>
 </ul>
 <p>◆ Flexible Rule Profiles</p>
 <ul>
-<li>Presets: General / U15 / Minibasket Basic / Minibasket National Special</li>
+<li>Presets: General / U15 / Minibasket Basic / Minibasket National Special / FIBA Standard / FIBA Mini (U12)</li>
 <li>Duplicate and customize any profile</li>
 <li>Fine-tune periods, durations, timeouts, foul limits, and more</li>
 </ul>
 <p>◆ Event History &amp; Corrections</p>
 <ul>
-<li>Chronological log of all events with individual undo/redo</li>
-<li>Batch correction for wrong-quarter entries</li>
+<li>Chronological log of all events with individual void/restore</li>
+<li>Tap a row to change the player, points, or foul type on the spot</li>
+<li>Move an entry logged in the wrong quarter to the right one from History, one at a time</li>
 </ul>
 <p>◆ Export (Reference Use)</p>
 <ul>
-<li>Share scoresheet-style image, PDF, or text</li>
+<li>Share scoresheet-style image, PDF, text, or CSV (Pro)</li>
 <li>Output is clearly labeled &quot;Unofficial Record / Reference Only&quot;</li>
 </ul>
 <p>◆ Team Registration</p>
@@ -162,16 +165,30 @@
 </ul>
 <p>◆ Auto-Entry from Image (OCR)</p>
 <ul>
-<li>Photograph or import a scoresheet or roster to auto-fill jersey numbers and names</li>
+<li>Photograph or import a scoresheet or roster to auto-fill jersey numbers and names (Pro)</li>
 <li>All text recognition happens on-device — images are never transmitted</li>
+</ul>
+<p>◆ More While You Record</p>
+<ul>
+<li>See the live score on the Lock Screen and Dynamic Island while recording</li>
+<li>Start a “new game” or “resume last game” from Siri and Spotlight</li>
+<li>Back up teams, games, and history (export/restore) to move between devices</li>
+<li>Season stats per registered team (wins/losses, average points, trend) (Pro)</li>
 </ul>
 <p>◆ Privacy</p>
 <ul>
 <li>No external communication. Everything runs on-device. No data collection.</li>
 </ul>
+<p>◆ Toscore Pro (one-time purchase)</p>
+<ul>
+<li>Export in a layout close to a paper scoresheet (PDF / image)</li>
+<li>CSV export (spreadsheets, submissions)</li>
+<li>Team records for registered teams (results, average points, trend)</li>
+<li>Scan input (auto-fill rosters and game details)</li>
+</ul>
 <p>※ Records produced by this app are unofficial (reference only). Official records and competition regulations take precedence.</p>
 <p>※ This app is not affiliated with, endorsed by, or officially recognized by the Japan Basketball Association (JBA) or any other sporting organization.</p>
-<p>※ In-app purchases are optional &quot;Support the Developer&quot; tips with no functional difference. All features are available without purchase.</p>
+<p>※ The in-app purchase is a one-time &quot;Toscore Pro&quot;. Recording, rule validation, participation checks and backups stay free; Pro adds the paper-style scoresheet, CSV export, team records and scan input.</p>
   </section>
 
 <div class="legal-links">

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ToScore 篮球比赛记录</title>
-<meta name="description" content="守护迷你篮球记录员，远离记录失误。快速记录得分、犯规与上场，依照JBA规则自动验证。完全离线，不收集任何数据。">
+<meta name="description" content="为迷你篮球的记录台而做。快速记录得分、犯规与上场，并按规则即时校验；比赛中即可确认全员上场的达成情况。规则预设有通用/U15/迷你篮球/FIBA 共 6 种。完全离线，不收集任何数据。纸质版式记录表与 CSV 属于 Toscore Pro。">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <link rel="canonical" href="https://freetokyolabs.com/toscore/zh-Hans/">
 <link rel="alternate" type="text/plain" href="https://freetokyolabs.com/toscore/llms.txt" title="llms.txt">
@@ -46,7 +46,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Freetokyo Labs">
 <meta property="og:title" content="ToScore 篮球比赛记录">
-<meta property="og:description" content="守护迷你篮球记录员，远离记录失误。快速记录得分、犯规与上场，依照JBA规则自动验证。完全离线，不收集任何数据。">
+<meta property="og:description" content="为迷你篮球的记录台而做。快速记录得分、犯规与上场，并按规则即时校验；比赛中即可确认全员上场的达成情况。规则预设有通用/U15/迷你篮球/FIBA 共 6 种。完全离线，不收集任何数据。纸质版式记录表与 CSV 属于 Toscore Pro。">
 <meta property="og:url" content="https://freetokyolabs.com/toscore/zh-Hans/">
 <meta property="og:image" content="https://freetokyolabs.com/toscore/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -87,13 +87,13 @@
 <meta property="og:locale:alternate" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ToScore 篮球比赛记录">
-<meta name="twitter:description" content="守护迷你篮球记录员，远离记录失误。快速记录得分、犯规与上场，依照JBA规则自动验证。完全离线，不收集任何数据。">
+<meta name="twitter:description" content="为迷你篮球的记录台而做。快速记录得分、犯规与上场，并按规则即时校验；比赛中即可确认全员上场的达成情况。规则预设有通用/U15/迷你篮球/FIBA 共 6 种。完全离线，不收集任何数据。纸质版式记录表与 CSV 属于 Toscore Pro。">
 <meta name="twitter:image" content="https://freetokyolabs.com/toscore/og-image.png">
 <meta name="theme-color" content="#ff6b35">
 <meta name="apple-itunes-app" content="app-id=6776913396">
 <style>:root{--brand-1:#ff6b35;--brand-2:#ffb84d;--brand-bg:#f56734;--brand-fg:#111114;--brand-bg-dark:#ff6b35;--brand-fg-dark:#111114}</style>
 <link rel="stylesheet" href="../../assets/base.css?v=ccd6470af4">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Toscore", "description": "守护迷你篮球记录员，远离记录失误。快速记录得分、犯规与上场，依照JBA规则自动验证。完全离线，不收集任何数据。", "inLanguage": "zh-Hans", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "SportsApplication", "url": "https://freetokyolabs.com/toscore/zh-Hans/", "image": "https://freetokyolabs.com/toscore/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6776913396", "sameAs": ["https://apps.apple.com/app/id6776913396", "https://play.google.com/store/apps/details?id=com.chen.toscore"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Toscore", "description": "为迷你篮球的记录台而做。快速记录得分、犯规与上场，并按规则即时校验；比赛中即可确认全员上场的达成情况。规则预设有通用/U15/迷你篮球/FIBA 共 6 种。完全离线，不收集任何数据。纸质版式记录表与 CSV 属于 Toscore Pro。", "inLanguage": "zh-Hans", "operatingSystem": "iOS 17.0+, Android 8.0+", "applicationCategory": "SportsApplication", "url": "https://freetokyolabs.com/toscore/zh-Hans/", "image": "https://freetokyolabs.com/toscore/og-image.png", "publisher": {"@type": "Organization", "name": "Freetokyo Labs", "url": "https://freetokyolabs.com/"}, "installUrl": "https://apps.apple.com/app/id6776913396", "sameAs": ["https://apps.apple.com/app/id6776913396", "https://play.google.com/store/apps/details?id=com.chen.toscore"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Freetokyo Labs", "item": "https://freetokyolabs.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Toscore", "item": "https://freetokyolabs.com/toscore/zh-Hans/"}]}</script>
 </head>
 <body>
@@ -122,34 +122,37 @@
 <a class="btn-dl" href="https://play.google.com/store/apps/details?id=com.chen.toscore" target="_blank" rel="noopener" data-ftplay>Google Play</a>
   </section>
   <section class="desc">
-<p>ToScore 是专为迷你篮球（minibasket）桌边裁判（TO）打造的数字计分表与验证应用。专注于减少记录失误，结合了符合JBA规则的「主动规则验证」与「上场时间验证」功能。仅使用Apple标准技术构建，完全离线运行，零数据收集。</p>
+<p>ToScore 是专为迷你篮球（minibasket）桌边裁判（TO）打造的数字计分表与验证应用。专注于减少记录失误，结合了基于JBA规则的「主动规则验证」与「上场时间验证」功能。仅使用Apple标准技术构建，完全离线运行，零数据收集。</p>
 <p>◆ 快速记录</p>
 <ul>
 <li>以最少点击记录得分、犯规、暂停及上场情况</li>
 <li>并排同时管理A/B两支球队</li>
 <li>追加式记录＋逻辑删除，随时安全撤销</li>
+<li>选择球衣号码批量登记球员，还可用样例比赛练习</li>
 </ul>
 <p>◆ 每次记录自动验证</p>
 <ul>
 <li>个人犯规/累积T·U及球队犯规达到阈值时立即警告</li>
-<li>判定教练技术犯规、即时取消资格（D/F）等违规行为</li>
+<li>点按警告即可查看原因（日本国内预设还会显示竞赛规则条文编号）</li>
+<li>判定教练技术犯规、即时取消资格（D/F）等违规行为，并支持 2027 规则（DI／FL、技术犯规分类）</li>
 <li>进攻箭头翻转提醒（不自动翻转）</li>
 </ul>
 <p>◆ 迷你篮球上场时间验证</p>
 <ul>
-<li>提前检查所有球员的上场预测情况</li>
+<li>赛前按节安排上场球员并检查全员上场规定，比赛中根据记录显示预测</li>
 <li>及早提示尚未上场的球员及难以达成的情况</li>
 </ul>
 <p>◆ 灵活的规则设置</p>
 <ul>
-<li>预设方案（通用／U15／迷你篮球基本／迷你篮球全国特别）</li>
+<li>预设方案（通用／U15／迷你篮球基本／迷你篮球全国特别／FIBA标准／FIBA迷你（U12））</li>
 <li>可复制创建自定义规则档案</li>
 <li>精细调整节数、时间、暂停次数、犯规上限等</li>
 </ul>
 <p>◆ 历史记录与纠错</p>
 <ul>
 <li>按时间顺序查看所有事件，单独撤销／恢复</li>
-<li>批量修正节次混淆问题</li>
+<li>轻点某一行，即可就地更改球员、得分或犯规类型</li>
+<li>记错节次的事件，也可在历史中逐条移到正确的节</li>
 </ul>
 <p>◆ 导出（仅供参考）</p>
 <ul>
@@ -162,16 +165,30 @@
 </ul>
 <p>◆ 从图片自动输入（OCR）</p>
 <ul>
-<li>拍摄或选取计分表／名单照片，自动填入号码及姓名等信息</li>
+<li>拍摄或选取计分表／名单照片，自动填入号码及姓名等信息（Pro）</li>
 <li>字符识别在设备本地完成，图片不会发送至外部</li>
+</ul>
+<p>◆ 让记录更便捷</p>
+<ul>
+<li>记录时在锁定屏幕和灵动岛常驻显示比分</li>
+<li>通过 Siri 和聚焦搜索「开始新比赛」「继续上一场比赛」</li>
+<li>备份球队、比赛与历史（导出/恢复），在设备间迁移</li>
+<li>汇总每支登记球队的战绩（胜负、平均得分、得分走势）（Pro）</li>
 </ul>
 <p>◆ 隐私保护</p>
 <ul>
 <li>无任何外部通信。所有操作在设备内完成，不收集数据。</li>
 </ul>
+<p>◆ Toscore Pro（一次性买断）</p>
+<ul>
+<li>以接近纸质记录表的版式导出（PDF／图片）</li>
+<li>CSV 导出（表格、报送）</li>
+<li>已登记球队的战绩（胜负、场均得分、走势）</li>
+<li>扫描录入（自动填写名单与比赛信息）</li>
+</ul>
 <p>※ 本应用的记录为非正式记录（仅供参考）。正式记录及赛事规程具有优先效力。</p>
 <p>※ 本应用为非官方应用，与日本篮球协会（JBA）等竞技团体无合作、关联或认证关系。</p>
-<p>※ 应用内购买为无功能差异的自愿「支持开发者（小费）」，不购买亦可使用全部功能。</p>
+<p>※ 应用内购买为一次性买断的「Toscore Pro」。记录、规则校验、出场时间校验与备份始终免费；Pro 增加纸质样式记录表、CSV 导出、球队战绩与扫描录入。</p>
   </section>
 
 <div class="legal-links">
